@@ -1,0 +1,24 @@
+{
+    "id": "fishtank-all-in-one",
+    "name": "Fishtank All-in-One",
+    "description": "Japanese Trains, Singaporean Trains, Strict Snap and Open Overlay for Subway Builder in one download.",
+    "version": "1.1.0",
+    "author": {
+        "name": "YellowAquarium",
+        "url": "https://github.com/YellowAquarium"
+    },
+    "main": "index.js",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/YellowAquarium/fishtank-all-in-one"
+    },
+    "keywords": [
+        "subway-builder",
+        "mod"
+    ],
+    "subwayBuilderVersion": ">=1.4.0",
+    "dependencies": {
+        "subway-builder": ">=1.4.0"
+    }
+}

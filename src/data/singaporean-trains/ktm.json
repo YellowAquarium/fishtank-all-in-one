@@ -1,0 +1,293 @@
+[
+  {
+    "id": "sg-ktm-class25-shuttle-tebrau",
+    "name": "SG KTM Class 25 Shuttle Tebrau 1000KT",
+    "description": "KTM Class 25 diesel locomotive hauling 4 air-conditioned second class coaches on the Shuttle Tebrau between Woodlands Train Checkpoint and JB Sentral. In service since 2015 and due to end once the RTS Link opens. Manufacturer: EMD.",
+    "stats": {
+      "maxAcceleration": 0.547,
+      "maxDeceleration": 0.95,
+      "accelerationCurve": {
+        "a0": 0.547,
+        "a1": 0.547,
+        "v1": 6.94,
+        "v2": 16.67,
+        "exponent": 1.5
+      },
+      "maxSpeed": 29.72,
+      "maxSpeedLocalStation": 29.72,
+      "capacityPerCar": 270,
+      "seatsPerCar": 60,
+      "doorsPerCarPerSide": 2,
+      "carLength": 20.0,
+      "minCars": 4,
+      "maxCars": 4,
+      "carsPerCarSet": 4,
+      "carCost": 2700000,
+      "trainWidth": 2.75,
+      "minStationLength": 100,
+      "maxStationLength": 110,
+      "baseTrackCost": 30000,
+      "baseStationCost": 42000000,
+      "trainOperationalCostPerHour": 190,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 12000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.8,
+      "stopTimeSeconds": 35,
+      "turnaroundTimeSeconds": 85,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 24,
+      "crossoverSpeed": 6.7
+    },
+    "appearance": {
+      "color": "#00205B"
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 3.8,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [
+      "EMD"
+    ],
+    "compatibleTrackTypes": [
+      "1000KT-120"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 280000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 7000000,
+    "rampCost": 3500000
+  },
+  {
+    "id": "sg-ktm-class22-intercity",
+    "name": "SG KTM Class 22 Intercity 1000KT",
+    "description": "KTM Class 22 diesel locomotive hauling KTM Intercity coaches on the West Coast Line, including services to Tanjong Pagar. In service from 1971 until its withdrawal in 2010. Manufacturer: English Electric / Metro-Cammell.",
+    "stats": {
+      "maxAcceleration": 0.27,
+      "maxDeceleration": 1.1,
+      "accelerationCurve": {
+        "a0": 0.27,
+        "a1": 0.27,
+        "v1": 6.94,
+        "v2": 16.67,
+        "exponent": 1.5
+      },
+      "maxSpeed": 26.94,
+      "maxSpeedLocalStation": 26.94,
+      "capacityPerCar": 60,
+      "seatsPerCar": 60,
+      "doorsPerCarPerSide": 2,
+      "carLength": 20.0,
+      "minCars": 6,
+      "maxCars": 12,
+      "carsPerCarSet": 1,
+      "carCost": 3200000,
+      "trainWidth": 2.75,
+      "minStationLength": 140,
+      "maxStationLength": 270,
+      "baseTrackCost": 45000,
+      "baseStationCost": 62000000,
+      "trainOperationalCostPerHour": 280,
+      "carOperationalCostPerHour": 32,
+      "scissorsCrossoverCost": 22000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.125,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 1400,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.8,
+      "stopTimeSeconds": 60,
+      "turnaroundTimeSeconds": 70,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 8,
+      "crossoverSpeed": 8.3
+    },
+    "appearance": {
+      "color": "#00205B"
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "English Electric",
+      "Metro-Cammell"
+    ],
+    "compatibleTrackTypes": [
+      "1000KT-120"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 350000,
+    "gradeCrossingMaintenancePerYear": 9000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 11000000,
+    "rampCost": 5500000
+  },
+  {
+    "id": "sg-ktm-class26-intercity",
+    "name": "SG KTM Class 26 Intercity 1000KT",
+    "description": "KTM Class 26 Blue Tiger diesel locomotive hauling KTM Intercity coaches on the West Coast Line, including services to Tanjong Pagar until the station closed in 2011. In service since 2003. Manufacturer: Bombardier / General Electric.",
+    "stats": {
+      "maxAcceleration": 0.567,
+      "maxDeceleration": 1.1,
+      "accelerationCurve": {
+        "a0": 0.567,
+        "a1": 0.567,
+        "v1": 6.94,
+        "v2": 16.67,
+        "exponent": 1.5
+      },
+      "maxSpeed": 33.33,
+      "maxSpeedLocalStation": 33.33,
+      "capacityPerCar": 60,
+      "seatsPerCar": 60,
+      "doorsPerCarPerSide": 2,
+      "carLength": 20.0,
+      "minCars": 6,
+      "maxCars": 12,
+      "carsPerCarSet": 1,
+      "carCost": 3200000,
+      "trainWidth": 2.75,
+      "minStationLength": 140,
+      "maxStationLength": 270,
+      "baseTrackCost": 45000,
+      "baseStationCost": 62000000,
+      "trainOperationalCostPerHour": 280,
+      "carOperationalCostPerHour": 32,
+      "scissorsCrossoverCost": 22000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.125,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 1400,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.8,
+      "stopTimeSeconds": 60,
+      "turnaroundTimeSeconds": 70,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 8,
+      "crossoverSpeed": 8.3
+    },
+    "appearance": {
+      "color": "#00205B"
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "Bombardier",
+      "General Electric"
+    ],
+    "compatibleTrackTypes": [
+      "1000KT-120"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 350000,
+    "gradeCrossingMaintenancePerYear": 9000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 11000000,
+    "rampCost": 5500000
+  },
+  {
+    "id": "1000KT-120",
+    "name": "1000KT-120",
+    "description": "1000mm 120kph track for KTM West Coast Line use, between Woodlands, Tanjong Pagar and Johor Bahru.",
+    "stats": {
+      "maxAcceleration": 9,
+      "maxDeceleration": 9,
+      "maxSpeed": 33.4,
+      "maxSpeedLocalStation": 33.4,
+      "capacityPerCar": 0,
+      "seatsPerCar": 0,
+      "doorsPerCarPerSide": 999,
+      "carLength": 20.0,
+      "minCars": 2,
+      "maxCars": 20,
+      "carsPerCarSet": 1,
+      "carCost": 3200000,
+      "trainWidth": 2.75,
+      "minStationLength": 50,
+      "maxStationLength": 410,
+      "baseTrackCost": 34000,
+      "baseStationCost": 62000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.8,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 90,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5
+    },
+    "appearance": {
+      "color": "#00205B"
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 3.8,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000
+  }
+]
