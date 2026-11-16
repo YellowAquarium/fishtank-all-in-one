@@ -8,6 +8,8 @@
  * demand (only for the area you are looking at), keeps a small in-memory
  * cache and rewrites every URL so MapLibre loads everything through here.
  *
+ * Based on Orbital Surveyor by BarKuperman (https://github.com/BarKuperman/orbital-surveyor).
+ *
  * Zero dependencies - needs Node.js 18 or newer.
  */
 import http from 'node:http';

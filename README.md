@@ -9,7 +9,7 @@ All Subway Builder mods I have created or contributed to, in one single download
 <details>
 <summary>Japanese Trains (v5.5.1)</summary>
 
-A train pack containing Japanese trains. Full train and track lists, the capacity formula and timing rules are in the original repo: https://github.com/kaicardenas0618/japanese-trains
+A train pack containing Japanese trains, by [kaicardenas0618](https://github.com/kaicardenas0618) and YellowAquarium. Full train and track lists, the capacity formula and timing rules are in the original repo: https://github.com/kaicardenas0618/japanese-trains
 
 </details>
 
@@ -33,7 +33,7 @@ Click the magnet button in the top toolbar to toggle a 10x increase in track and
 <details>
 <summary>Open Overlay (v1.0.0)</summary>
 
-Streams the full OpenRailwayMap vector dataset (tracks, platforms, stations, signals, speeds, electrification, gauges, operators, routes and more) from [openrailwaymap.app](https://openrailwaymap.app), plus optional satellite imagery, onto the game map through a small local proxy. Open the **Open Overlay** panel in game to switch it on. The full guide (panel sections, proxy settings, satellite providers, Google API key setup, fair use and troubleshooting) is in the original repo: https://github.com/YellowAquarium/open-overlay
+Streams the full OpenRailwayMap vector dataset (tracks, platforms, stations, signals, speeds, electrification, gauges, operators, routes and more) from [openrailwaymap.app](https://openrailwaymap.app), plus optional satellite imagery, onto the game map through a small local proxy. It is based on [Orbital Surveyor](https://github.com/BarKuperman/orbital-surveyor) by [BarKuperman](https://github.com/BarKuperman), whose local proxy streaming approach and satellite imagery it follows. Open the **Open Overlay** panel in game to switch it on. The full guide (panel sections, proxy settings, satellite providers, Google API key setup, fair use and troubleshooting) is in the original repo: https://github.com/YellowAquarium/open-overlay
 
 **The overlay needs its proxy running.** Install [Node.js](https://nodejs.org/) 18 or newer, then either:
 
@@ -81,4 +81,6 @@ pnpm build
 
 ## Credits
 
-YellowAquarium
+- [YellowAquarium](https://github.com/YellowAquarium): Fishtank All-in-One, Japanese Trains, Singaporean Trains, Strict Snap, Open Overlay
+- [kaicardenas0618](https://github.com/kaicardenas0618): [Japanese Trains](https://github.com/kaicardenas0618/japanese-trains)
+- [BarKuperman](https://github.com/BarKuperman): [Orbital Surveyor](https://github.com/BarKuperman/orbital-surveyor), the base for Open Overlay

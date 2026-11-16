@@ -1,3 +1,8 @@
+/**
+ * Open Overlay by YellowAquarium.
+ * Based on Orbital Surveyor by BarKuperman (https://github.com/BarKuperman/orbital-surveyor).
+ */
+
 import { MOD_ID, MOD_NAME, MOD_VERSION, TAG, type OverlaySettings } from './config';
 import { OrmLayerManager, type MapLike } from './OrmLayerManager';
 import { OverlayStore, type ProxyHealth } from './store';

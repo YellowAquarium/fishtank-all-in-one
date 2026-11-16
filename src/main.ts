@@ -2,6 +2,9 @@
  * Fishtank All-in-One for Subway Builder
  * Bundles Japanese Trains, Singaporean Trains, Strict Snap and Open Overlay in one mod.
  * Each part starts on its own, so one failing does not stop the others.
+ *
+ * Credits: Japanese Trains by kaicardenas0618 & YellowAquarium; Open Overlay is based on
+ * Orbital Surveyor by BarKuperman (https://github.com/BarKuperman/orbital-surveyor).
  */
 
 import { japaneseTrains, singaporeanTrains } from './data/trains';
