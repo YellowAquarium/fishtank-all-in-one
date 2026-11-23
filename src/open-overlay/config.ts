@@ -1,7 +1,7 @@
 // Kept as 'open-overlay' so map layer ids and saved settings match the standalone mod.
 export const MOD_ID = 'open-overlay';
 export const MOD_NAME = 'Open Overlay';
-export const MOD_VERSION = '1.0.0';
+export const MOD_VERSION = '1.2.11';
 export const TAG = '[Open Overlay]';
 
 export const DEFAULT_PROXY_BASE_URL = 'http://127.0.0.1:8788';

@@ -2,7 +2,7 @@
 # Open Overlay - start the proxy together with Subway Builder (macOS / Linux).
 #
 #   Steam (recommended): Subway Builder > Properties > Launch Options:
-#       "/full/path/to/fishtank-all-in-one/start-with-game.sh" %command%
+#       "/full/path/to/mods/fishtank-all-in-one/start-with-game.sh" %command%
 #   Then just play from Steam. The proxy runs in the background and stops when the game closes.
 #
 #   Or run this file directly (macOS: double-click start-with-game.command) to start the proxy and the game.

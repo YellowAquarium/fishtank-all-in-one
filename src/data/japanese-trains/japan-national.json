@@ -601,8 +601,8 @@
         "v2": 55.56,
         "exponent": 1.5
       },
-      "maxSpeed": 88.88,
-      "maxSpeedLocalStation": 88.88,
+      "maxSpeed": 100.0,
+      "maxSpeedLocalStation": 100.0,
       "capacityPerCar": 73,
       "seatsPerCar": 73,
       "doorsPerCarPerSide": 2,
@@ -767,8 +767,8 @@
         "v2": 55.56,
         "exponent": 1.5
       },
-      "maxSpeed": 88.88,
-      "maxSpeedLocalStation": 88.88,
+      "maxSpeed": 100.0,
+      "maxSpeedLocalStation": 100.0,
       "capacityPerCar": 73,
       "seatsPerCar": 73,
       "doorsPerCarPerSide": 2,
@@ -850,8 +850,8 @@
         "v2": 55.56,
         "exponent": 1.5
       },
-      "maxSpeed": 88.88,
-      "maxSpeedLocalStation": 88.88,
+      "maxSpeed": 100.0,
+      "maxSpeedLocalStation": 100.0,
       "capacityPerCar": 48,
       "seatsPerCar": 48,
       "doorsPerCarPerSide": 2,
@@ -905,7 +905,9 @@
       "1435JP-130",
       "1435JP-285",
       "1435JP-320",
-      "1435JP-360"
+      "1435JP-360",
+      "1067JP/1435JP-100",
+      "1067JP/1435JP-130"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 900000,
@@ -1155,7 +1157,9 @@
       "1435JP-130",
       "1435JP-285",
       "1435JP-320",
-      "1435JP-360"
+      "1435JP-360",
+      "1067JP/1435JP-100",
+      "1067JP/1435JP-130"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 900000,
@@ -1238,7 +1242,9 @@
       "1435JP-130",
       "1435JP-285",
       "1435JP-320",
-      "1435JP-360"
+      "1435JP-360",
+      "1067JP/1435JP-100",
+      "1067JP/1435JP-130"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 900000,
@@ -1477,7 +1483,9 @@
       "1435JP-130",
       "1435JP-285",
       "1435JP-320",
-      "1435JP-360"
+      "1435JP-360",
+      "1067JP/1435JP-100",
+      "1067JP/1435JP-130"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 900000,
@@ -1549,7 +1557,9 @@
       "1435JP-130",
       "1435JP-285",
       "1435JP-320",
-      "1435JP-360"
+      "1435JP-360",
+      "1067JP/1435JP-100",
+      "1067JP/1435JP-130"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 900000,
@@ -1621,7 +1631,9 @@
       "1435JP-100",
       "1435JP-285",
       "1435JP-320",
-      "1435JP-360"
+      "1435JP-360",
+      "1067JP/1435JP-100",
+      "1067JP/1435JP-130"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 900000,
@@ -1696,7 +1708,9 @@
       "1435JP-100",
       "1435JP-130",
       "1435JP-320",
-      "1435JP-360"
+      "1435JP-360",
+      "1067JP/1435JP-100",
+      "1067JP/1435JP-130"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 900000,
@@ -1768,7 +1782,9 @@
       "1435JP-100",
       "1435JP-130",
       "1435JP-285",
-      "1435JP-360"
+      "1435JP-360",
+      "1067JP/1435JP-100",
+      "1067JP/1435JP-130"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 900000,
@@ -1840,7 +1856,9 @@
       "1435JP-100",
       "1435JP-130",
       "1435JP-285",
-      "1435JP-320"
+      "1435JP-320",
+      "1067JP/1435JP-100",
+      "1067JP/1435JP-130"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 900000,
@@ -1873,7 +1891,7 @@
       "carCost": 9800000,
       "trainWidth": 2.9,
       "minStationLength": 210,
-      "maxStationLength": 210,
+      "maxStationLength": 450,
       "baseTrackCost": 145000,
       "baseStationCost": 340000000,
       "trainOperationalCostPerHour": 1650,
@@ -1992,7 +2010,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -2073,7 +2094,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -2155,7 +2179,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -2236,7 +2263,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -2318,7 +2348,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -2400,7 +2433,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -2482,7 +2518,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -2563,7 +2602,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -2586,7 +2628,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "stats": {
       "maxAcceleration": 0.611,
@@ -2726,7 +2771,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -2810,7 +2858,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
@@ -2833,7 +2884,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "stats": {
       "maxAcceleration": 0.417,
@@ -2977,7 +3031,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
@@ -3062,7 +3119,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
@@ -3146,7 +3206,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
@@ -3229,7 +3292,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
@@ -3313,7 +3379,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
@@ -3398,7 +3467,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -3483,7 +3555,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -3566,7 +3641,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -3650,7 +3728,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -3731,7 +3812,10 @@
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
-      "1067JP-130"
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
@@ -3771,7 +3855,7 @@
       "carCost": 3200000,
       "trainWidth": 2.95,
       "minStationLength": 60,
-      "maxStationLength": 210,
+      "maxStationLength": 2000,
       "baseTrackCost": 34000,
       "baseStationCost": 85000000,
       "trainOperationalCostPerHour": -300,
@@ -3815,7 +3899,10 @@
       "1067JP-120",
       "1067JP-130",
       "jp-jrf-ef510",
-      "jp-jrf-df200"
+      "jp-jrf-df200",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
@@ -3855,7 +3942,7 @@
       "carCost": 3200000,
       "trainWidth": 2.97,
       "minStationLength": 60,
-      "maxStationLength": 210,
+      "maxStationLength": 1980,
       "baseTrackCost": 34000,
       "baseStationCost": 85000000,
       "trainOperationalCostPerHour": -300,
@@ -3899,7 +3986,10 @@
       "1067JP-120",
       "1067JP-130",
       "jp-jrf-ef210",
-      "jp-jrf-df200"
+      "jp-jrf-df200",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
@@ -3939,7 +4029,7 @@
       "carCost": 3200000,
       "trainWidth": 2.94,
       "minStationLength": 60,
-      "maxStationLength": 210,
+      "maxStationLength": 1960,
       "baseTrackCost": 34000,
       "baseStationCost": 85000000,
       "trainOperationalCostPerHour": -300,
@@ -3982,7 +4072,10 @@
       "1067JP-120",
       "1067JP-130",
       "jp-jrf-ef210",
-      "jp-jrf-ef510"
+      "jp-jrf-ef510",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,

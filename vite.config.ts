@@ -39,6 +39,8 @@ export default defineConfig({
         { src: 'LICENSE', dest: '.' },
         // Open Overlay proxy and launchers sit next to index.js so the launchers find proxy.js and manifest.json.
         { src: 'proxy/proxy.js', dest: '.' },
+        { src: 'proxy/disk-cache.js', dest: '.' },
+        { src: 'proxy/mlt-convert.js', dest: '.' },
         { src: 'proxy/.env.example', dest: '.' },
         { src: 'proxy/start-proxy-windows.cmd', dest: '.' },
         { src: 'proxy/start-proxy-macos.command', dest: '.' },

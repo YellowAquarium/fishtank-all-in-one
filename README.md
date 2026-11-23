@@ -2,12 +2,12 @@
 
 All Subway Builder mods I have created or contributed to, in one single download.
 
-**Do not install this alongside the individual mods below.** Remove Japanese Trains, Singaporean Trains, Strict Snap and Open Overlay first, otherwise every train is registered twice and the game rules are applied twice. Saves built with the individual mods keep working, since all train and track ids are unchanged, and Open Overlay keeps its saved panel settings.
+**Do not install this alongside the individual mods below.** Remove Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns and Open Overlay first, otherwise every train is registered twice and the game rules are applied twice. Saves built with the individual mods keep working, since all train and track ids are unchanged, and Open Overlay keeps its saved panel settings.
 
 ## Included
 
 <details>
-<summary>Japanese Trains (v5.5.1)</summary>
+<summary>Japanese Trains (v5.5.6)</summary>
 
 A train pack containing Japanese trains, by [kaicardenas0618](https://github.com/kaicardenas0618) and YellowAquarium. Full train and track lists, the capacity formula and timing rules are in the original repo: https://github.com/kaicardenas0618/japanese-trains
 
@@ -31,7 +31,14 @@ Click the magnet button in the top toolbar to toggle a 10x increase in track and
 </details>
 
 <details>
-<summary>Open Overlay (v1.0.0)</summary>
+<summary>Search Dropdowns (v1.4.0)</summary>
+
+Makes long dropdowns usable: tall menus (such as the train type selector with train packs installed) get a scrollable height, and any menu with 8 or more options gets a search box pinned to the top so you can type to filter. On a route that already has stations, the "Change train type" panel gets a search box above its train cards; Enter switches to the first ready match and the arrow keys move between ready matches.
+
+</details>
+
+<details>
+<summary>Open Overlay (v1.2.11)</summary>
 
 Streams the full OpenRailwayMap vector dataset (tracks, platforms, stations, signals, speeds, electrification, gauges, operators, routes and more) from [openrailwaymap.app](https://openrailwaymap.app), plus optional satellite imagery, onto the game map through a small local proxy. It is based on [Orbital Surveyor](https://github.com/BarKuperman/orbital-surveyor) by [BarKuperman](https://github.com/BarKuperman), whose local proxy streaming approach and satellite imagery it follows. Open the **Open Overlay** panel in game to switch it on. The full guide (panel sections, proxy settings, satellite providers, Google API key setup, fair use and troubleshooting) is in the original repo: https://github.com/YellowAquarium/open-overlay
 
@@ -46,6 +53,16 @@ Streams the full OpenRailwayMap vector dataset (tracks, platforms, stations, sig
 
 The proxy listens on `http://127.0.0.1:8788`. Copy `.env.example` to `.env` next to `proxy.js` to change its settings.
 
+**Shortcuts:** Ctrl+T turns the railway overlay on or off, and Ctrl+M the satellite imagery (not while typing in a text box).
+
+**Disk cache:** tiles you have looked at are saved to disk (railway data up to 25 GB, keyless Google imagery up to 50 GB), so they load instantly next time and still show when the servers can't be reached. The cache is kept outside the mods folder, so updating the mod doesn't delete it:
+
+- Windows: `%LOCALAPPDATA%\OpenOverlay\cache`
+- macOS: `~/Library/Caches/OpenOverlay`
+- Linux: `~/.cache/open-overlay`
+
+The *Proxy* section of the panel shows how much is saved and has a *Clear* button for each cache. To keep the cache somewhere else, set `OPEN_OVERLAY_CACHE_DIR` in `.env`.
+
 Railway data © [OpenRailwayMap](https://openrailwaymap.app) and © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL). The credit line is shown on the map whenever the overlay is on.
 
 </details>
@@ -54,10 +71,15 @@ Railway data © [OpenRailwayMap](https://openrailwaymap.app) and © [OpenStreetM
 
 Besides the trains and the overlay, the mod changes these game settings:
 
-- delay recovery fraction 0.5 (late trains may cut their dwell to half)
-- max station grade 2.5%
-- route bullet display limit uncapped
-- toolbar button (or Alt hold) toggles 10x snapping strength
+- Delay recovery: late trains can cut their dwell time to half
+- Maximum station grade: 2.5%
+- Route bullets: the route bullet display limit at stations is uncapped
+- Snapping: a toolbar button toggles 10x snapping strength, or hold Alt to apply it while held (10 px to 100 px)
+- Waiting: waiting between trains is no longer weighted above riding time for passenger route choice (wait multiplier 1.37 to 1)
+- Departure shift: leaving later than requested no longer counts against a route for passenger route choice (departure shift multiplier 0.4 to 0)
+- Dropdown search: long dropdowns get a search box, and the train type panel of a route with stations can be searched
+
+Trains, tracks and these settings are applied as soon as the mod loads, before a save is opened, so modded values show correctly on the first load of a save.
 
 ## Building
 
@@ -68,19 +90,20 @@ pnpm test
 pnpm build
 ```
 
-`dist/` then holds the installable mod: `index.js`, `manifest.json`, the Open Overlay proxy (`proxy.js`, launchers, `.env.example`), `README.md` and `LICENSE`.
+`dist/` then holds the installable mod: `index.js`, `manifest.json`, the Open Overlay proxy (`proxy.js`, `disk-cache.js`, `mlt-convert.js`, launchers, `.env.example`), `README.md` and `LICENSE`.
 
 | Folder | Contents |
 | --- | --- |
 | `src/data/japanese-trains/` | Japanese Trains city JSON files |
 | `src/data/singaporean-trains/` | Singaporean Trains line JSON files |
 | `src/features/strict-snap.ts` | Strict Snap |
+| `src/features/search-dropdowns.ts` | Search Dropdowns |
 | `src/open-overlay/` | Open Overlay mod code |
-| `proxy/` | Open Overlay proxy and launchers |
+| `proxy/` | Open Overlay proxy, its disk cache and tile converter, and launchers (`proxy/converter/` holds the converter source) |
 | `tests/` | Open Overlay tests |
 
 ## Credits
 
-- [YellowAquarium](https://github.com/YellowAquarium): Fishtank All-in-One, Japanese Trains, Singaporean Trains, Strict Snap, Open Overlay
+- [YellowAquarium](https://github.com/YellowAquarium): Fishtank All-in-One, Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns, Open Overlay
 - [kaicardenas0618](https://github.com/kaicardenas0618): [Japanese Trains](https://github.com/kaicardenas0618/japanese-trains)
 - [BarKuperman](https://github.com/BarKuperman): [Orbital Surveyor](https://github.com/BarKuperman/orbital-surveyor), the base for Open Overlay
