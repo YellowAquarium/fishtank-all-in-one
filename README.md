@@ -104,6 +104,5 @@ pnpm build
 
 ## Credits
 
-- [YellowAquarium](https://github.com/YellowAquarium): Fishtank All-in-One, Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns, Open Overlay
 - [kaicardenas0618](https://github.com/kaicardenas0618): [Japanese Trains](https://github.com/kaicardenas0618/japanese-trains)
 - [BarKuperman](https://github.com/BarKuperman): [Orbital Surveyor](https://github.com/BarKuperman/orbital-surveyor), the base for Open Overlay
