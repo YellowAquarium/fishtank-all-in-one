@@ -2,7 +2,7 @@
 
 All Subway Builder mods I have created or contributed to, in one single download.
 
-**Do not install this alongside the individual mods below.** Remove Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns and Open Overlay first, otherwise every train is registered twice and the game rules are applied twice. Saves built with the individual mods keep working, since all train and track ids are unchanged, and Open Overlay keeps its saved panel settings.
+**Do not install this alongside the individual mods below.** Remove Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns, Layer Hotkeys and Open Overlay first, otherwise every train is registered twice and the game rules are applied twice. Saves built with the individual mods keep working, since all train and track ids are unchanged, and Open Overlay keeps its saved panel settings.
 
 ## Included
 
@@ -34,6 +34,28 @@ Click the magnet button in the top toolbar to toggle a 10x increase in track and
 <summary>Search Dropdowns (v1.4.0)</summary>
 
 Makes long dropdowns usable: tall menus (such as the train type selector with train packs installed) get a scrollable height, and any menu with 8 or more options gets a search box pinned to the top so you can type to filter. On a route that already has stations, the "Change train type" panel gets a search box above its train cards; Enter switches to the first ready match and the arrow keys move between ready matches.
+
+</details>
+
+<details>
+<summary>Layer Hotkeys (v1.0.0)</summary>
+
+Switch the Track Visualization map layer from the keyboard:
+
+<table style="width: auto">
+<tr><th>Hotkey</th><th>Layer</th></tr>
+<tr><td>Ctrl+1</td><td>Default Tracks</td></tr>
+<tr><td>Ctrl+2</td><td>Track Speeds</td></tr>
+<tr><td>Ctrl+3</td><td>Track Elevations</td></tr>
+<tr><td>Ctrl+4</td><td>Track Types</td></tr>
+<tr><td>Ctrl+5</td><td>Track TPH</td></tr>
+</table>
+
+- Only one layer shows at a time, the same as the game's own panel.
+- Pressing the hotkey of the layer already showing goes back to Default Tracks.
+- The number pad keys work too, and Cmd works instead of Ctrl on a Mac.
+- Keypresses are ignored while typing in a text box.
+- The speed, elevation and TPH colours are rebuilt through a game function that isn't part of the official mod API. If a game update renames it, the hotkeys still switch layers, but those colours may only appear after your next track edit.
 
 </details>
 
@@ -78,6 +100,7 @@ Besides the trains and the overlay, the mod changes these game settings:
 - Waiting: waiting between trains is no longer weighted above riding time for passenger route choice (wait multiplier 1.37 to 1)
 - Departure shift: leaving later than requested no longer counts against a route for passenger route choice (departure shift multiplier 0.4 to 0)
 - Dropdown search: long dropdowns get a search box, and the train type panel of a route with stations can be searched
+- Layer hotkeys: Ctrl+1 to Ctrl+5 switch the track visualization map layer
 
 Trains, tracks and these settings are applied as soon as the mod loads, before a save is opened, so modded values show correctly on the first load of a save.
 
@@ -98,6 +121,7 @@ pnpm build
 | `src/data/singaporean-trains/` | Singaporean Trains line JSON files |
 | `src/features/strict-snap.ts` | Strict Snap |
 | `src/features/search-dropdowns.ts` | Search Dropdowns |
+| `src/features/layer-hotkeys.ts` | Layer Hotkeys |
 | `src/open-overlay/` | Open Overlay mod code |
 | `proxy/` | Open Overlay proxy, its disk cache and tile converter, and launchers (`proxy/converter/` holds the converter source) |
 | `tests/` | Open Overlay tests |
