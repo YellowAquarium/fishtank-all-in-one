@@ -135,7 +135,7 @@ Besides the trains and the overlay, the mod changes these game settings:
 - Waiting: waiting between trains is no longer weighted above riding time for passenger route choice (wait multiplier 1.37 to 1)
 - Departure shift: leaving later than requested no longer counts against a route for passenger route choice (departure shift multiplier 0.4 to 0)
 - Dropdown search: long dropdowns get a search box, and the train type panel of a route with stations can be searched
-- Layer hotkeys: Ctrl+1 to Ctrl+5 switch the track visualization map layer
+- Layer hotkeys: Ctrl+1 to Ctrl+5 switch the track visualisation map layer
 - Track elevation editing: the Rise & Run panel raises, lowers or slopes a stretch of existing track
 
 Trains, tracks and these settings are applied as soon as the mod loads, before a save is opened, so modded values show correctly on the first load of a save.
