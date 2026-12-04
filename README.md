@@ -2,7 +2,7 @@
 
 All Subway Builder mods I have created or contributed to, in one single download.
 
-**Do not install this alongside the individual mods below.** Remove Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns, Layer Hotkeys and Open Overlay first, otherwise every train is registered twice and the game rules are applied twice. Saves built with the individual mods keep working, since all train and track ids are unchanged, and Open Overlay keeps its saved panel settings.
+**Do not install this alongside the individual mods below.** Remove Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns, Layer Hotkeys, Rise & Run and Open Overlay first, otherwise every train is registered twice and the game rules are applied twice. Saves built with the individual mods keep working, since all train and track ids are unchanged, and Open Overlay keeps its saved panel settings.
 
 ## Included
 
@@ -60,6 +60,41 @@ Switch the Track Visualization map layer from the keyboard:
 </details>
 
 <details>
+<summary>Rise & Run (v1.1.0)</summary>
+
+Raise, lower or slope a stretch of existing track, live in game. Track either side of the stretch is ramped to meet it, at one constant grade that spills over into the next segments until it fits the grade limit. Open it with the trending-up button in the top toolbar.
+
+1. **Select by**
+   - **Track:** pick a start and an end on one track (click near a joint between segments). With **Include parallel tracks** on, tracks of the same type running alongside (within 30 m) are edited too.
+   - **Stations:** pick two stations; every track running between them is edited, including both stations.
+2. **Edit**
+   - **One height:** the whole stretch goes to one height.
+   - **Slope start to end:** a height at each end with a constant slope between. In station mode both stations stay flat at their own end heights.
+3. Optionally set **Max grade (%)**. The track type's own limit (`maxSlopePercentage`) always applies; your value can only be stricter.
+4. Press **Preview**. The stretch is highlighted cyan and the ramps orange; warnings show as red dots and in the panel.
+5. Press **Apply**. If there are warnings, Apply stays greyed out until you tick **Apply anyway**. **Undo** reverts the last edit.
+
+While picking, clicks on the map go to Rise & Run only, so they never draw track or open panels. Press Esc to cancel a pick.
+
+**Ramps:** every track leaving the edited stretch gets a ramp. The ramp takes the next segment; if reaching that segment's far end would be steeper than the limit, it takes the next one too, and so on. The whole ramp then gets one constant grade from the new height to the existing height at its far end. Example: 8 m of change with a 3% limit does not fit on a 200 m segment, so the ramp also takes the following 600 m segment, and all 800 m run at 1%.
+
+**Checks:**
+- Too steep inside the stretch: refused; change the heights or pick a longer stretch.
+- Junctions and track ends: a ramp stops at a junction or the end of the track and warns if it is still steeper than the limit there.
+- Stations: stations that are flat stay flat unless you accept the warning; stations that are already sloped can be re-sloped freely.
+- Loops: a ramp that runs back into the stretch leaves that side unchanged and warns.
+
+**Notes:**
+- Heights are in metres, the unit the game stores, even when the game shows feet.
+- After an edit the game is refreshed so grade speed limits, speeds, stations and the simulation update. Nothing is built or charged.
+- The game's own Undo does not cover these edits; use the Undo in the panel.
+- Needs Subway Builder 1.8.4 or newer; tested against 1.8.4.
+- The panel grows with its content, up to 900 px or the bottom of the screen. The game offers mods no way to resize floating panels, so Rise & Run sets the height of the panel's box directly; the size shown in the panel header is the game's own number and does not follow these changes.
+- `PICK_RADIUS_PX`, `PARALLEL_MAX_M`, `PARALLEL_MAX_ANGLE`, `PARALLEL_SAME_TYPE`, `MAX_RAMP_M`, `PANEL_MAX_HEIGHT` and `BUTTON_ICON` at the top of `src/features/rise-and-run.js` change the pick distance, the parallel track search, the longest ramp, the tallest the panel grows and the button icon.
+
+</details>
+
+<details>
 <summary>Open Overlay (v1.2.11)</summary>
 
 Streams the full OpenRailwayMap vector dataset (tracks, platforms, stations, signals, speeds, electrification, gauges, operators, routes and more) from [openrailwaymap.app](https://openrailwaymap.app), plus optional satellite imagery, onto the game map through a small local proxy. It is based on [Orbital Surveyor](https://github.com/BarKuperman/orbital-surveyor) by [BarKuperman](https://github.com/BarKuperman), whose local proxy streaming approach and satellite imagery it follows. Open the **Open Overlay** panel in game to switch it on. The full guide (panel sections, proxy settings, satellite providers, Google API key setup, fair use and troubleshooting) is in the original repo: https://github.com/YellowAquarium/open-overlay
@@ -101,6 +136,7 @@ Besides the trains and the overlay, the mod changes these game settings:
 - Departure shift: leaving later than requested no longer counts against a route for passenger route choice (departure shift multiplier 0.4 to 0)
 - Dropdown search: long dropdowns get a search box, and the train type panel of a route with stations can be searched
 - Layer hotkeys: Ctrl+1 to Ctrl+5 switch the track visualization map layer
+- Track elevation editing: the Rise & Run panel raises, lowers or slopes a stretch of existing track
 
 Trains, tracks and these settings are applied as soon as the mod loads, before a save is opened, so modded values show correctly on the first load of a save.
 
@@ -122,9 +158,10 @@ pnpm build
 | `src/features/strict-snap.ts` | Strict Snap |
 | `src/features/search-dropdowns.ts` | Search Dropdowns |
 | `src/features/layer-hotkeys.ts` | Layer Hotkeys |
+| `src/features/rise-and-run.js` | Rise & Run |
 | `src/open-overlay/` | Open Overlay mod code |
 | `proxy/` | Open Overlay proxy, its disk cache and tile converter, and launchers (`proxy/converter/` holds the converter source) |
-| `tests/` | Open Overlay tests |
+| `tests/` | Open Overlay tests and the Rise & Run engine test |
 
 ## Credits
 

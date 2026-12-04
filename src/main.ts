@@ -1,6 +1,7 @@
 /**
  * Fishtank All-in-One for Subway Builder
- * Bundles Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns, Layer Hotkeys and Open Overlay in one mod.
+ * Bundles Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns, Layer Hotkeys, Rise & Run and Open Overlay
+ * in one mod.
  * Each part starts on its own, so one failing does not stop the others.
  *
  * Credits: Japanese Trains by kaicardenas0618 & YellowAquarium; Open Overlay is based on
@@ -11,11 +12,12 @@ import { japaneseTrains, singaporeanTrains } from './data/trains';
 import { initStrictSnap } from './features/strict-snap';
 import { initSearchDropdowns } from './features/search-dropdowns';
 import { initLayerHotkeys } from './features/layer-hotkeys';
+import { initRiseAndRun } from './features/rise-and-run';
 import { initOpenOverlay } from './open-overlay';
 import type { TrainTypeConfig } from './types/trains';
 
 const MOD_ID = 'fishtank-all-in-one';
-const MOD_VERSION = 'v1.3.0';
+const MOD_VERSION = 'v1.4.0';
 const TAG = '[Fishtank AIO]';
 
 const api = window.SubwayBuilderAPI;
@@ -24,6 +26,13 @@ if (!api) {
   console.error(`${TAG} SubwayBuilderAPI not found.`);
 } else {
   console.log(`${TAG} ${MOD_VERSION} | API v${api.version}`);
+
+  // Rise & Run registers its own map-ready hook and adds its panel then.
+  try {
+    initRiseAndRun();
+  } catch (err) {
+    console.error(`${TAG} Rise & Run failed to start:`, err);
+  }
 
   // Open Overlay registers its own map-ready and game-end hooks.
   try {
