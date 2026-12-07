@@ -18,6 +18,7 @@ import {
 } from '../config';
 import { featureKey, type OrmLayerManager } from '../OrmLayerManager';
 import type { InspectedFeature, OverlaySnapshot, OverlayStore } from '../store';
+import { STATION_NAME_RADIUS_M } from '../stationNaming';
 
 const api = window.SubwayBuilderAPI;
 type Component = (props: Record<string, unknown>) => unknown;
@@ -254,6 +255,14 @@ export function OverlayPanel({ store, layers }: Props) {
 
       <Section id="search" title="Find a station" subtitle="Search OpenRailwayMap by name or code" icon={SearchIcon ?? PinIcon} open={open} onToggle={toggleSection}>
         <StationSearch settings={settings} layers={layers} />
+      </Section>
+
+      <Section id="naming" title="Station naming" subtitle={settings.nameStations ? 'New stations take real station names' : 'Game names (nearest street)'} icon={PinIcon} open={open} onToggle={toggleSection}>
+        <div className="orm-row">
+          <span className="orm-label">Name new stations after real stations</span>
+          <Toggle on={settings.nameStations} onChange={(nameStations) => update({ nameStations })} />
+        </div>
+        <span className="orm-muted">When you place a station, it takes the English name (or the native name if there is none) of the nearest real station within {STATION_NAME_RADIUS_M} m. Names come from the railway overlay when it is loaded there, otherwise from OpenStreetMap through the proxy. Stations you already have, and ones you rename yourself, are left alone.</span>
       </Section>
 
       <Section id="display" title="Display" subtitle={`${settings.aboveTracks ? 'Above' : 'Below'} your tracks · ${settings.theme} theme · names ${effectiveLanguage(settings) || 'native'}`} icon={SettingsIcon} open={open} onToggle={toggleSection}>

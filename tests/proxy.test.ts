@@ -32,6 +32,17 @@ before(async () => {
     hits[url] = (hits[url] ?? 0) + 1;
     userAgents.add(String(req.headers['user-agent']));
     // Mirrors openrailwaymap.app's nginx: everything except style.json needs a Referer.
+    if (url.startsWith('/interpreter?')) {
+      // Fake Overpass API (no Referer needed).
+      const query = decodeURIComponent(url.slice('/interpreter?data='.length));
+      res.writeHead(200, { 'content-type': 'application/json' });
+      res.end(JSON.stringify({ query, elements: [
+        { type: 'node', lat: 35.6896, lon: 139.7006, tags: { railway: 'station', name: '新宿', 'name:en': 'Shinjuku' } },
+        { type: 'way', center: { lat: 35.69, lon: 139.701 }, tags: { railway: 'halt', name: '南口' } },
+        { type: 'node', lat: 35.69, lon: 139.7, tags: { railway: 'station' } },
+      ] }));
+      return;
+    }
     if (url !== '/style.json' && !url.startsWith('/api/') && !req.headers.referer) {
       res.writeHead(403);
       res.end('Forbidden');
@@ -96,7 +107,7 @@ before(async () => {
 
   proxy = spawn(process.execPath, [path.join(root, 'proxy', 'proxy.js')], {
     cwd: root,
-    env: { ...process.env, PROXY_PORT: String(PROXY_PORT), ORM_UPSTREAM: `http://127.0.0.1:${UPSTREAM_PORT}`, OPEN_OVERLAY_CACHE_DIR: fs.mkdtempSync(path.join(os.tmpdir(), 'open-overlay-test-')) },
+    env: { ...process.env, PROXY_PORT: String(PROXY_PORT), ORM_UPSTREAM: `http://127.0.0.1:${UPSTREAM_PORT}`, OVERPASS_URL: `http://127.0.0.1:${UPSTREAM_PORT}/interpreter`, OPEN_OVERLAY_CACHE_DIR: fs.mkdtempSync(path.join(os.tmpdir(), 'open-overlay-test-')) },
     stdio: ['ignore', 'pipe', 'pipe'],
   });
   await new Promise<void>((resolve, reject) => {
@@ -251,4 +262,20 @@ test('tiles are logged with their feature counts, and the mod can add its report
   const text = fs.readFileSync(health.tileLog, 'utf8');
   assert.match(text, /tile railway_line_high 14\/70\/70 200 \d+B \w[\w-]* \d+ms railway_line_high=1/);
   assert.match(text, /game zoom 9\.0 \| railway_line_high: loaded=12/);
+});
+
+test('nearby real stations are looked up through Overpass and trimmed to names and positions', async () => {
+  const response = await fetch(`${PROXY}/stations/near?lat=35.6896&lon=139.7005&radius=300`);
+  assert.equal(response.status, 200);
+  const payload = await response.json();
+  assert.deepEqual(payload.stations, [
+    { lat: 35.6896, lon: 139.7006, name: '新宿', nameEn: 'Shinjuku', railway: 'station' },
+    { lat: 35.69, lon: 139.701, name: '南口', nameEn: null, railway: 'halt' },
+  ]);
+  const hit = Object.keys(hits).find((url) => url.startsWith('/interpreter?'))!;
+  assert.match(decodeURIComponent(hit), /around:300,35\.68960,139\.70050/);
+  // Repeat lookups are served from the cache.
+  await fetch(`${PROXY}/stations/near?lat=35.6896&lon=139.7005&radius=300`);
+  assert.equal(hits[hit], 1);
+  assert.equal((await fetch(`${PROXY}/stations/near?lat=abc&lon=1`)).status, 400);
 });

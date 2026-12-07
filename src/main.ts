@@ -17,7 +17,7 @@ import { initOpenOverlay } from './open-overlay';
 import type { TrainTypeConfig } from './types/trains';
 
 const MOD_ID = 'fishtank-all-in-one';
-const MOD_VERSION = 'v1.4.0';
+const MOD_VERSION = 'v1.4.1';
 const TAG = '[Fishtank AIO]';
 
 const api = window.SubwayBuilderAPI;

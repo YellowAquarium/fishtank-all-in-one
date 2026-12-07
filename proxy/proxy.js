@@ -156,6 +156,7 @@ const TTL = {
   sprite: 24 * 60 * 60 * 1000,  // 1 day
   tile: 6 * 60 * 60 * 1000,     // 6 h (data is refreshed upstream roughly daily)
   api: 10 * 60 * 1000,          // 10 min
+  stations: 24 * 60 * 60 * 1000, // 1 day
   satellite: 24 * 60 * 60 * 1000, // 1 day
   error: 30 * 1000,             // retry failed fetches after 30 s
 };
@@ -182,6 +183,10 @@ const API_PATHS = [
   /^\/orm\/api\/replication_timestamp$/,
 ];
 const API_QUERY_KEYS = new Set(['q', 'name', 'ref', 'lang', 'limit', 'position']);
+// Real station names for the mod's station naming: the nearest OpenStreetMap stations to a point,
+// looked up through the Overpass API when the loaded railway tiles have none.
+const OVERPASS_URL = (process.env.OVERPASS_URL || 'https://overpass-api.de/api/interpreter').replace(/\/+$/, '');
+const STATIONS_NEAR_MAX_RADIUS_M = 1000;
 
 const startedAt = Date.now();
 const cache = new LruCache(CACHE_MB * 1024 * 1024);
@@ -747,6 +752,26 @@ async function handleRequest(request, response) {
     if (!isOk(result) && result.status !== 404) return sendUpstreamError(response, result, 'api');
     sendBody(response, result.status, result.contentType || 'application/json', result.body, CLIENT_CACHE_CONTROL.api);
     return;
+  }
+
+  if (pathname === '/stations/near') {
+    const lat = Number(url.searchParams.get('lat'));
+    const lon = Number(url.searchParams.get('lon'));
+    const radius = Math.round(clampNumber(Number(url.searchParams.get('radius')), 10, STATIONS_NEAR_MAX_RADIUS_M, 300));
+    if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) {
+      return sendJson(response, 400, { error: 'invalid_position' });
+    }
+    const result = await fetchCached(overpassStationsUrl(lat, lon, radius), TTL.stations, 'stations', {
+      headers: { 'user-agent': USER_AGENT, 'accept': 'application/json' },
+    });
+    if (!isOk(result)) return sendUpstreamError(response, result, 'stations');
+    let payload;
+    try {
+      payload = JSON.parse(result.body.toString('utf8'));
+    } catch {
+      return sendJson(response, 502, { error: 'invalid_overpass_response' });
+    }
+    return sendJson(response, 200, { stations: parseOverpassStations(payload) });
   }
 
   if (pathname === '/sat/google/viewport') {
@@ -1324,6 +1349,32 @@ function sanitizeLang(value) {
   if (!value) return '';
   const trimmed = value.trim();
   return /^[A-Za-z]{2,3}(?:[-_][A-Za-z0-9]{2,8})*(?:,[A-Za-z]{2,3}(?:[-_][A-Za-z0-9]{2,8})*)*$/.test(trimmed) ? trimmed : '';
+}
+
+/** Overpass query for named railway stations, halts and tram stops around a point (rounded, so nearby lookups share a cache entry). */
+function overpassStationsUrl(lat, lon, radius) {
+  const around = `around:${radius},${lat.toFixed(5)},${lon.toFixed(5)}`;
+  const query = `[out:json][timeout:20];nwr["railway"~"^(station|halt|tram_stop)$"]["name"](${around});out tags center;`;
+  return `${OVERPASS_URL}?data=${encodeURIComponent(query)}`;
+}
+
+/** Keeps only what the mod needs from an Overpass reply: position, native name and English name. */
+function parseOverpassStations(payload) {
+  const stations = [];
+  for (const element of Array.isArray(payload?.elements) ? payload.elements : []) {
+    const tags = element?.tags || {};
+    const lat = Number(element?.lat ?? element?.center?.lat);
+    const lon = Number(element?.lon ?? element?.center?.lon);
+    if (typeof tags.name !== 'string' || !tags.name.trim() || !Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+    stations.push({
+      lat,
+      lon,
+      name: tags.name.trim(),
+      nameEn: typeof tags['name:en'] === 'string' && tags['name:en'].trim() ? tags['name:en'].trim() : null,
+      railway: typeof tags.railway === 'string' ? tags.railway : null,
+    });
+  }
+  return stations;
 }
 
 function clampNumber(value, min, max, fallback) {
