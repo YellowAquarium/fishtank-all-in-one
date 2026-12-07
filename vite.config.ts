@@ -48,6 +48,9 @@ export default defineConfig({
         { src: 'proxy/start-with-game.vbs', dest: '.' },
         { src: 'proxy/start-with-game.sh', dest: '.' },
         { src: 'proxy/start-with-game.command', dest: '.' },
+        // Windows apps that work on saves outside the game; the game ignores this folder.
+        { src: 'tools/Metro Savefile Doctor/*', dest: 'tools/Metro Savefile Doctor' },
+        { src: 'tools/Line Tracer/*', dest: 'tools/Line Tracer' },
       ],
     }),
   ],

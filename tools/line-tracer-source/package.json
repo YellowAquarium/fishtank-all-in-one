@@ -1,0 +1,10 @@
+{
+  "name": "line-tracer-source",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "pnpm --filter @metro-savefile-doctor/core build && pnpm --filter line-tracer-app build",
+    "dev": "pnpm --filter @metro-savefile-doctor/core build && pnpm --filter line-tracer-app dev",
+    "tauri:build": "pnpm --filter @metro-savefile-doctor/core build && pnpm --filter line-tracer-app tauri build"
+  }
+}

@@ -95,7 +95,7 @@ While picking, clicks on the map go to Rise & Run only, so they never draw track
 </details>
 
 <details>
-<summary>Open Overlay (v1.2.11)</summary>
+<summary>Open Overlay (v1.2.12)</summary>
 
 Streams the full OpenRailwayMap vector dataset (tracks, platforms, stations, signals, speeds, electrification, gauges, operators, routes and more) from [openrailwaymap.app](https://openrailwaymap.app), plus optional satellite imagery, onto the game map through a small local proxy. It is based on [Orbital Surveyor](https://github.com/BarKuperman/orbital-surveyor) by [BarKuperman](https://github.com/BarKuperman), whose local proxy streaming approach and satellite imagery it follows. Open the **Open Overlay** panel in game to switch it on. The full guide (panel sections, proxy settings, satellite providers, Google API key setup, fair use and troubleshooting) is in the original repo: https://github.com/YellowAquarium/open-overlay
 
@@ -112,6 +112,8 @@ The proxy listens on `http://127.0.0.1:8788`. Copy `.env.example` to `.env` next
 
 **Shortcuts:** Ctrl+T turns the railway overlay on or off, and Ctrl+M the satellite imagery (not while typing in a text box).
 
+**Station naming:** new stations you build are renamed after the nearest real railway station, halt or tram stop in OpenStreetMap within 300 m, as soon as they are placed (blueprints included). The name comes from the OpenRailwayMap data already loaded on the map, or else from an [Overpass API](https://overpass-api.de) lookup made by the proxy and cached for a day. It uses the English name when there is one, otherwise the native name. Stations from your save, stations rebuilt where a station was deleted, pocket tracks and any station you rename before the lookup finishes are left alone. It is on by default; turn it off with *Name new stations after real stations* in the panel. Please follow the [Overpass API usage policy](https://dev.overpass-api.de/overpass-doc/en/preface/commons.html), or set `OVERPASS_URL` in `.env` to your own server.
+
 **Disk cache:** tiles you have looked at are saved to disk (railway data up to 25 GB, keyless Google imagery up to 50 GB), so they load instantly next time and still show when the servers can't be reached. The cache is kept outside the mods folder, so updating the mod doesn't delete it:
 
 - Windows: `%LOCALAPPDATA%\OpenOverlay\cache`
@@ -123,6 +125,17 @@ The *Proxy* section of the panel shows how much is saved and has a *Clear* butto
 Railway data © [OpenRailwayMap](https://openrailwaymap.app) and © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL). The credit line is shown on the map whenever the overlay is on.
 
 </details>
+
+## Tools
+
+Two Windows apps for working on Subway Builder saves outside the game. They are in the `tools` folder; the game ignores that folder. Keep each app's three files together in its own folder, and see its `README.txt` for the full guide.
+
+- **Metro Savefile Doctor (v1.7.0):** opens a `.metro` save to check and edit it. Shortcuts reset a save (remove running trains, set the clock to 0, clear the track-edit popup) and take routes out of a save and put them back into a newer version of it. Stations, routes and tracks export to CSV, and an editable CSV lets you change names, fares, owned trains and more in a spreadsheet and import them back. A modified version of ejfox's [Metro Savefile Doctor](https://github.com/ejfox/metro-savefile-doctor).
+- **Line Tracer (v1.4.0):** builds real railway lines from OpenStreetMap data into a save, either as a new save with only the line or added to an existing save: stations, bridges and tunnels, level crossings and junctions, one line or every line in the data. Its source is in `tools/line-tracer-source`.
+
+Windows may show a SmartScreen warning because the apps are not signed: choose *More info*, then *Run anyway*.
+
+Both apps contain code from EJ Fox's Metro Savefile Doctor, which is MIT licensed; its licence notice is in `LICENSE-metro-savefile-doctor.txt` in each app's folder and in `tools/line-tracer-source`.
 
 ## Game changes
 
@@ -136,6 +149,7 @@ Besides the trains and the overlay, the mod changes these game settings:
 - Departure shift: leaving later than requested no longer counts against a route for passenger route choice (departure shift multiplier 0.4 to 0)
 - Dropdown search: long dropdowns get a search box, and the train type panel of a route with stations can be searched
 - Layer hotkeys: Ctrl+1 to Ctrl+5 switch the track visualisation map layer
+- Station naming: new stations are named after the nearest real station (Open Overlay; on by default)
 - Track elevation editing: the Rise & Run panel raises, lowers or slopes a stretch of existing track
 
 Trains, tracks and these settings are applied as soon as the mod loads, before a save is opened, so modded values show correctly on the first load of a save.
@@ -149,7 +163,7 @@ pnpm test
 pnpm build
 ```
 
-`dist/` then holds the installable mod: `index.js`, `manifest.json`, the Open Overlay proxy (`proxy.js`, `disk-cache.js`, `mlt-convert.js`, launchers, `.env.example`), `README.md` and `LICENSE`.
+`dist/` then holds the installable mod: `index.js`, `manifest.json`, the Open Overlay proxy (`proxy.js`, `disk-cache.js`, `mlt-convert.js`, launchers, `.env.example`), the `tools` folder, `README.md` and `LICENSE`.
 
 | Folder | Contents |
 | --- | --- |
@@ -161,9 +175,11 @@ pnpm build
 | `src/features/rise-and-run.js` | Rise & Run |
 | `src/open-overlay/` | Open Overlay mod code |
 | `proxy/` | Open Overlay proxy, its disk cache and tile converter, and launchers (`proxy/converter/` holds the converter source) |
+| `tools/` | Metro Savefile Doctor and Line Tracer (Windows apps), and the Line Tracer source |
 | `tests/` | Open Overlay tests and the Rise & Run engine test |
 
 ## Credits
 
 - [kaicardenas0618](https://github.com/kaicardenas0618): [Japanese Trains](https://github.com/kaicardenas0618/japanese-trains)
 - [BarKuperman](https://github.com/BarKuperman): [Orbital Surveyor](https://github.com/BarKuperman/orbital-surveyor), the base for Open Overlay
+- [ejfox](https://github.com/ejfox): [Metro Savefile Doctor](https://github.com/ejfox/metro-savefile-doctor), the base for the modified Metro Savefile Doctor and the save file library in Line Tracer
