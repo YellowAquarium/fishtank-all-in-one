@@ -1,7 +1,7 @@
 {
   "name": "fishtank-all-in-one",
-  "version": "v1.4.1",
-  "description": "Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns, Layer Hotkeys, Rise & Run and Open Overlay for Subway Builder in one download.",
+  "version": "v1.4.2",
+  "description": "Japanese Trains, Singaporean Trains, Strict Snap, Layer Hotkeys, Rise & Run and Open Overlay for Subway Builder in one download.",
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
