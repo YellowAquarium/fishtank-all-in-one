@@ -34,7 +34,7 @@ test('Ctrl+T toggles the railway overlay and Ctrl+M the satellite imagery', asyn
   new Function(code)();
   const map = { on() {}, off() {}, getStyle: () => ({ layers: [] }), getSource() {}, getLayer() {}, getLayersOrder: () => [] };
   for (const fn of mapReady) {
-    try { fn(map); } catch { /* the AIO's own startup (Search Dropdowns) needs a real DOM */ }
+    try { fn(map); } catch { /* parts of the AIO's own startup need a real DOM */ }
   }
   await new Promise((resolve) => setTimeout(resolve, 50));
 

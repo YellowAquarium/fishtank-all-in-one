@@ -1,7 +1,6 @@
 /**
  * Fishtank All-in-One for Subway Builder
- * Bundles Japanese Trains, Singaporean Trains, Strict Snap, Search Dropdowns, Layer Hotkeys, Rise & Run and Open Overlay
- * in one mod.
+ * Bundles Japanese Trains, Singaporean Trains, Strict Snap, Layer Hotkeys, Rise & Run and Open Overlay in one mod.
  * Each part starts on its own, so one failing does not stop the others.
  *
  * Credits: Japanese Trains by kaicardenas0618 & YellowAquarium; Open Overlay is based on
@@ -10,14 +9,13 @@
 
 import { japaneseTrains, singaporeanTrains } from './data/trains';
 import { initStrictSnap } from './features/strict-snap';
-import { initSearchDropdowns } from './features/search-dropdowns';
 import { initLayerHotkeys } from './features/layer-hotkeys';
 import { initRiseAndRun } from './features/rise-and-run';
 import { initOpenOverlay } from './open-overlay';
 import type { TrainTypeConfig } from './types/trains';
 
 const MOD_ID = 'fishtank-all-in-one';
-const MOD_VERSION = 'v1.4.1';
+const MOD_VERSION = 'v1.4.2';
 const TAG = '[Fishtank AIO]';
 
 const api = window.SubwayBuilderAPI;
@@ -119,13 +117,6 @@ if (!api) {
     } catch (err) {
       console.error(`${TAG} Strict Snap failed to start:`, err);
       failed.add('Strict Snap');
-    }
-
-    try {
-      initSearchDropdowns();
-    } catch (err) {
-      console.error(`${TAG} Search Dropdowns failed to start:`, err);
-      failed.add('Search Dropdowns');
     }
 
     try {
