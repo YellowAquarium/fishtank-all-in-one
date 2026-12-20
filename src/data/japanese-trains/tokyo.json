@@ -38,12 +38,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F5A400",
@@ -113,12 +118,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F62E36",
@@ -149,7 +159,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-02-marunouchi",
@@ -190,12 +201,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F62E36",
@@ -228,7 +244,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "1435TM-75",
@@ -267,7 +284,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F62E36",
@@ -294,12 +316,13 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "tyo-13000-hibiya",
-    "name": "TYO 13000 Hibiya 1067JP/MB/MF/MH/MI/ST/TB/TQ",
-    "description": "Tokyo Metro 13000 series 7-car train. Used on the Hibiya Line. Can also run on Fukutoshin, Mita, Namboku, Sotetsu and Tokyu track. Manufacturer: Kinki Sharyo. C7",
+    "name": "TYO 13000 Hibiya 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyo Metro 13000 series 7-car train. Used on the Hibiya Line. Can also run on Fukutoshin, Hanzomon, Mita, Namboku, Sotetsu and Tokyu track. Manufacturer: Kinki Sharyo. C7",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.15,
@@ -335,12 +358,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B5B5AC",
@@ -367,6 +395,7 @@
       "1067MH-80",
       "1067TB-100",
       "1067TB-120",
+      "1067MZ-80",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -387,7 +416,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-15000-tozai",
@@ -428,12 +458,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A7DB",
@@ -472,7 +507,104 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-05-tozai",
+    "name": "TYO 05 Tozai 1067JP/MC/MT",
+    "description": "Tokyo Metro 05 series 3 to 10 car commuter train. Used on the Tozai Line and the Chiyoda Line Kita-Ayase Branch. Manufacturer: Kinki Sharyo / Hitachi / Nippon Sharyo / Kawasaki Heavy Industries / Tokyu Car. C7",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.912,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 33.0,
+      "maxSpeedLocalStation": 33.0,
+      "capacityPerCar": 378,
+      "seatsPerCar": 42,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.0,
+      "minCars": 3,
+      "maxCars": 10,
+      "carsPerCarSet": 1,
+      "carCost": 3000000,
+      "trainWidth": 2.85,
+      "minStationLength": 60,
+      "maxStationLength": 210,
+      "baseTrackCost": 32000,
+      "baseStationCost": 56000000,
+      "trainOperationalCostPerHour": 250,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 15000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.425,
+      "minTurnRadius": 35,
+      "minStationTurnRadius": 420,
+      "maxSlopePercentage": 3.8,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 30,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 36,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#00A7DB",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4,
+      "STANDARD_TUNNEL": 2,
+      "CUT_AND_COVER": 1,
+      "AT_GRADE": 0.3,
+      "ELEVATED": 0.8,
+      "TRENCHED": 0.54,
+      "RAMP": 0.53
+    },
+    "Manufacturer": [
+      "Kinki Sharyo",
+      "Hitachi",
+      "Nippon Sharyo",
+      "Kawasaki Heavy Industries",
+      "Tokyu Car"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MC-80",
+      "1067MT-100",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 350000,
+    "gradeCrossingMaintenancePerYear": 9000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 8000000,
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-16000-chiyoda",
@@ -513,12 +645,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009944",
@@ -559,12 +696,13 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-17000-yurakucho-fukutoshin",
-    "name": "TYO 17000 Yurakucho-Fukutoshin 1067JP/MF/MH/MZ/SB/TQ",
-    "description": "Tokyo Metro 17000 series 8/10-car train. Used on Yurakucho and Fukutoshin lines. Can also run on Hanzomon and Hibiya Line track. Manufacturer: Hitachi. C7",
+    "name": "TYO 17000 Yurakucho-Fukutoshin 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Tokyo Metro 17000 series 8/10-car train. Used on Yurakucho and Fukutoshin lines. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. Manufacturer: Hitachi. C7",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.15,
@@ -600,12 +738,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C1A470",
@@ -634,6 +777,11 @@
       "1067SB-105",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -649,12 +797,13 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-18000-hanzomon",
-    "name": "TYO 18000 Hanzomon 1067JP/MF/MH/MZ/TB/TQ",
-    "description": "Tokyo Metro 18000 series 10-car train. Used on the Hanzomon Line. Can also run on Yurakucho, Fukutoshin and Hibiya Line track. Manufacturer: Hitachi. C7",
+    "name": "TYO 18000 Hanzomon 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyo Metro 18000 series 10-car train. Used on the Hanzomon Line. Can also run on Fukutoshin, Hibiya, Mita, Namboku, Sotetsu and Yurakucho track. Manufacturer: Hitachi. C7",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.15,
@@ -690,12 +839,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#8F76D6",
@@ -725,6 +879,9 @@
       "1067TB-120",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -740,12 +897,13 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-9000-namboku",
-    "name": "TYO 9000 Namboku 1067JP/MB/MH/MI/TQ",
-    "description": "Tokyo Metro 9000 series 6/8-car train. Used on the Namboku Line. Can also run on Hibiya Line track. Manufacturer: Kawasaki Heavy Industries / Tokyu Car. C7",
+    "name": "TYO 9000 Namboku 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyo Metro 9000 series 6/8-car train. Used on the Namboku Line. Can also run on Fukutoshin, Hanzomon, Hibiya, Sotetsu and Tobu track. Manufacturer: Kawasaki Heavy Industries / Tokyu Car. C7",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.15,
@@ -781,12 +939,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00ADA9",
@@ -815,6 +978,11 @@
       "1067MI-75",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -830,7 +998,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-5500-asakusa",
@@ -871,12 +1040,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#E85298",
@@ -912,12 +1086,13 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-6500-mita",
-    "name": "TYO 6500 Mita 1067JP/MB/MH/MI/TQ",
-    "description": "Toei 6500 series 8-car train. Used on the Mita Line. Can also run on Hibiya Line track. Manufacturer: Kinki Sharyo. C7",
+    "name": "TYO 6500 Mita 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Toei 6500 series 8-car train. Used on the Mita Line. Can also run on Fukutoshin, Hanzomon, Hibiya, Sotetsu and Tobu track. Manufacturer: Kinki Sharyo. C7",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.15,
@@ -953,12 +1128,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0079C2",
@@ -986,6 +1166,11 @@
       "1067MI-75",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -1001,12 +1186,13 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-6300-mita",
-    "name": "TYO 6300 Mita 1067JP/MB/MH/MI/TQ",
-    "description": "Toei 6300 series 6-car train. Used on the Mita Line. Can also run on Hibiya Line track. Manufacturer: Kawasaki Heavy Industries / Kinki Sharyo. C7",
+    "name": "TYO 6300 Mita 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Toei 6300 series 6-car train. Used on the Mita Line. Can also run on Fukutoshin, Hanzomon, Hibiya, Sotetsu and Tobu track. Manufacturer: Kawasaki Heavy Industries / Kinki Sharyo. C7",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.15,
@@ -1042,12 +1228,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0079C2",
@@ -1076,6 +1267,11 @@
       "1067MI-75",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -1091,12 +1287,13 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-saitama-rapid-2000",
-    "name": "TYO Saitama Rapid 2000 1067JP/MB/MH/MI/TQ",
-    "description": "Saitama Rapid Railway 2000 series 6-car train. Used on the Saitama Rapid Railway Line with through services on the Namboku Line. Can also run on Hibiya Line track. Manufacturer: Kawasaki Heavy Industries / Kinki Sharyo. C7",
+    "name": "TYO Saitama Rapid 2000 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Saitama Rapid Railway 2000 series 6-car train. Used on the Saitama Rapid Railway Line with through services on the Namboku Line. Can also run on Fukutoshin, Hanzomon, Hibiya, Sotetsu and Tobu track. Manufacturer: Kawasaki Heavy Industries / Kinki Sharyo. C7",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.15,
@@ -1137,7 +1334,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A0E9",
@@ -1166,6 +1368,11 @@
       "1067MI-75",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -1181,7 +1388,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-10-300-shinjuku",
@@ -1222,12 +1430,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#6CBB5A",
@@ -1259,7 +1472,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-12-600-oedo-linear",
@@ -1300,12 +1514,17 @@
       "maxSlopePercentage": 5.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B6007A",
@@ -1376,12 +1595,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0070C0",
@@ -1413,7 +1637,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-yokohama-4000-blue",
@@ -1454,12 +1679,17 @@
       "maxSlopePercentage": 3.8,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0070C0",
@@ -1490,7 +1720,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "1435YB-80",
@@ -1529,7 +1760,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#093F86",
@@ -1556,7 +1792,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "tyo-yokohama-10000-green",
@@ -1597,12 +1834,17 @@
       "maxSlopePercentage": 5.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00AA5E",
@@ -1634,7 +1876,8 @@
       "minor": 999
     },
     "portalCost": 7000000,
-    "rampCost": 3500000
+    "rampCost": 3500000,
+    "invisible": "track"
   },
   {
     "id": "1435YG-80",
@@ -1673,7 +1916,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A15A",
@@ -1700,7 +1948,8 @@
       "minor": 999
     },
     "portalCost": 7000000,
-    "rampCost": 3500000
+    "rampCost": 3500000,
+    "invisible": "train"
   },
   {
     "id": "tyo-toden-8800-tram",
@@ -1746,7 +1995,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#43B02A",
@@ -1778,7 +2032,8 @@
       "minor": 999
     },
     "portalCost": 3500000,
-    "rampCost": 1750000
+    "rampCost": 1750000,
+    "invisible": "track"
   },
   {
     "id": "tyo-toden-9000-tram",
@@ -1824,7 +2079,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#8B1E2D",
@@ -1856,7 +2116,8 @@
       "minor": 999
     },
     "portalCost": 3500000,
-    "rampCost": 1750000
+    "rampCost": 1750000,
+    "invisible": "track"
   },
   {
     "id": "1372TD-40",
@@ -1895,7 +2156,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EE86A7",
@@ -1923,7 +2189,8 @@
       "minor": 999
     },
     "portalCost": 3500000,
-    "rampCost": 1750000
+    "rampCost": 1750000,
+    "invisible": "train"
   },
   {
     "id": "tyo-nippori-liner-330",
@@ -1969,7 +2236,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A3E0",
@@ -2044,7 +2316,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A3E0",
@@ -2120,7 +2397,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A7DB",
@@ -2195,7 +2477,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -2270,7 +2557,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C8102E",
@@ -2345,7 +2637,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A7E1",
@@ -2420,7 +2717,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A7E1",
@@ -2495,7 +2797,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#8DC21F",
@@ -2528,7 +2835,7 @@
   },
   {
     "id": "tyo-e235-yamanote",
-    "name": "TYO E235-0 1067JP",
+    "name": "JRE E235-0 1067JP",
     "description": "JR East E235-0 series 11-car commuter train. Used on the Yamanote Line. Manufacturer: J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.834,
@@ -2565,12 +2872,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#9ACD32",
@@ -2608,11 +2920,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e235-1000",
-    "name": "TYO E235-1000 1067JP",
+    "name": "JRE E235-1000 1067JP",
     "description": "JR East E235-1000 series 11/15-car commuter train. Used on the Yokosuka and Sobu Rapid lines. Manufacturer: J-TREC. C5",
     "stats": {
       "maxAcceleration": 0.69,
@@ -2654,7 +2967,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#9ACD32",
@@ -2692,11 +3010,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e233-commuter",
-    "name": "TYO E233 Commuter 1067JP",
+    "name": "JRE E233 Commuter 1067JP",
     "description": "JR East E233 series commuter train family. Used on major Tokyo-area lines. Manufacturer: J-TREC / Tokyu Car / Kawasaki Heavy Industries. C5",
     "stats": {
       "maxAcceleration": 0.655,
@@ -2738,7 +3057,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F15A24",
@@ -2778,11 +3102,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e331-keiyo",
-    "name": "TYO E331 Keiyo 1067JP",
+    "name": "JRE E331 Keiyo 1067JP",
     "description": "JR East E331 series 14-car articulated commuter train with direct-drive motors, used on the Keiyo Line from 2007 to 2011. Manufacturer: Kawasaki Heavy Industries / Tokyu Car. C5",
     "stats": {
       "maxAcceleration": 0.694,
@@ -2824,7 +3149,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C9252F",
@@ -2863,11 +3193,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e233-urban",
-    "name": "TYO E233 Urban 1067JP/ST",
+    "name": "JRE E233 Urban 1067JP/ST",
     "description": "JR East E233 series commuter train. Used on inner Tokyo commuter lines, including Saikyo Line through services onto Sotetsu (E233-7000). Manufacturer: J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.746,
@@ -2904,12 +3235,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#9ACD32",
@@ -2948,7 +3284,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-rinkai-70000",
@@ -2989,12 +3326,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A0E9",
@@ -3035,7 +3377,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-rinkai-71000",
@@ -3076,12 +3419,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A0E9",
@@ -3122,11 +3470,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e233-2000",
-    "name": "TYO E233-2000 Joban 1067JP/MC/OD",
+    "name": "JRE E233-2000 Joban 1067JP/MC/OD",
     "description": "JR East E233-2000 series 10-car narrow-body commuter train for Joban Local Line services with through-service to the Tokyo Metro Chiyoda Line and Odakyu Line. Manufacturer: J-TREC. C7",
     "stats": {
       "maxAcceleration": 0.917,
@@ -3168,7 +3517,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A040",
@@ -3208,11 +3562,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e231-commuter",
-    "name": "TYO E231 Suburban 1067JP",
+    "name": "JRE E231 Suburban 1067JP",
     "description": "JR East E231 series commuter train family. Used on major outer Tokyo-area lines. Manufacturer: Tokyu Car / Kawasaki Heavy Industries. C5",
     "stats": {
       "maxAcceleration": 0.673,
@@ -3254,7 +3609,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F15A24",
@@ -3293,11 +3653,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e231-urban",
-    "name": "TYO E231 Urban 1067JP",
+    "name": "JRE E231 Urban 1067JP",
     "description": "JR East E231 series commuter train family. Used on major Tokyo-area lines. Manufacturer: Tokyu Car / Kawasaki Heavy Industries. C6",
     "stats": {
       "maxAcceleration": 0.74,
@@ -3334,12 +3695,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F15A24",
@@ -3378,11 +3744,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e231-500-6-door",
-    "name": "TYO E231-500 6 Door 1067JP",
+    "name": "JRE E231-500 6 Door 1067JP",
     "description": "JR East E231-500 series 11-car Yamanote Line train, modelled with 6 doors per side and no seats on every car to represent rush-hour 6-door operation. Manufacturer: Tokyu Car / JR East Niitsu. C7",
     "stats": {
       "maxAcceleration": 0.74,
@@ -3419,12 +3786,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#9ACD32",
@@ -3463,11 +3835,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e231-800",
-    "name": "TYO E231-800 Tozai 1067JP/MT",
+    "name": "JRE E231-800 Tozai 1067JP/MT",
     "description": "JR East E231-800 series 10-car commuter train with a narrower body for Chuo-Sobu Line through services onto the Tokyo Metro Tozai Line, introduced in 2003. Manufacturer: Tokyu Car / Kawasaki Heavy Industries. C7",
     "stats": {
       "maxAcceleration": 0.917,
@@ -3504,12 +3877,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 60,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FFD400",
@@ -3549,11 +3927,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e217-commuter",
-    "name": "TYO E217 Commuter 1067JP",
+    "name": "JRE E217 Commuter 1067JP",
     "description": "JR East E217 series commuter train. Used on the Yokosuka and Sobu Rapid lines. Manufacturer: Tokyu Car / Kawasaki Heavy Industries. C5",
     "stats": {
       "maxAcceleration": 0.556,
@@ -3595,7 +3974,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F15A24",
@@ -3634,11 +4018,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-209-chiba",
-    "name": "TYO 209 Chiba 1067JP",
+    "name": "JRE 209 Chiba 1067JP",
     "description": "JR East 209-2000/2100 series 4/6/10-car commuter EMU, converted from former Keihin-Tohoku stock, for Chiba-area local services including the Narita and Kashima lines. Manufacturer: Kawasaki Heavy Industries / Tokyu Car / JR East. C5",
     "stats": {
       "maxAcceleration": 0.694,
@@ -3680,7 +4065,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F3D03E",
@@ -3720,11 +4110,104 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-209-suburban",
+    "name": "JRE 209 Suburban 1067JP",
+    "description": "JR East 209-500/3500 series 4/8/10-car wide-body commuter EMU, used on the Musashino and Keiyo lines and, as 4-car 3500 sets, on the Kawagoe and Hachiko lines. Manufacturer: JR East / Kawasaki Heavy Industries / Tokyu Car. C5",
+    "stats": {
+      "maxAcceleration": 0.694,
+      "maxDeceleration": 1.0,
+      "accelerationCurve": {
+        "a0": 0.694,
+        "a1": 0.693,
+        "v1": 12.42,
+        "v2": 22.81,
+        "exponent": 2.0
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 291,
+      "seatsPerCar": 52,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 4,
+      "maxCars": 10,
+      "carsPerCarSet": 2,
+      "carCost": 3200000,
+      "trainWidth": 2.95,
+      "minStationLength": 80,
+      "maxStationLength": 210,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 40,
+      "turnaroundTimeSeconds": 80,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#F3D03E",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "JR East",
+      "Kawasaki Heavy Industries",
+      "Tokyu Car"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-205-tsurumi",
-    "name": "TYO 205 Tsurumi 1067JP",
+    "name": "JRE 205 Tsurumi 1067JP",
     "description": "JR East 205-1100 series 3-car commuter EMU, rebuilt from 205-0 stock, for Tsurumi Line services in Kawasaki and Yokohama. Manufacturer: Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo / Tokyu Car. C6",
     "stats": {
       "maxAcceleration": 0.667,
@@ -3761,12 +4244,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 30,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -3808,11 +4296,192 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "jre-e131-1000-tsurumi",
+    "name": "JRE E131-1000 Tsurumi 1067JP",
+    "description": "JR East E131-1000 series 3-car one-man commuter EMU introduced in 2023 for the Tsurumi Line, replacing the 205-1100 series. Manufacturer: J-TREC. C5",
+    "stats": {
+      "maxAcceleration": 0.694,
+      "maxDeceleration": 1.0,
+      "accelerationCurve": {
+        "a0": 0.694,
+        "a1": 0.691,
+        "v1": 11.62,
+        "v2": 20.88,
+        "exponent": 2.0
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 268,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 19.55,
+      "minCars": 3,
+      "maxCars": 3,
+      "carsPerCarSet": 3,
+      "carCost": 3200000,
+      "trainWidth": 2.778,
+      "minStationLength": 59,
+      "maxStationLength": 69,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 40,
+      "turnaroundTimeSeconds": 80,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#2AA6DE",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "J-TREC"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "jre-e131-500-sagami",
+    "name": "JRE E131-500 Sagami 1067JP",
+    "description": "JR East E131-500 series 4-car commuter EMU for the Sagami Line, introduced in 2021. Manufacturer: J-TREC. C6",
+    "stats": {
+      "maxAcceleration": 0.694,
+      "maxDeceleration": 1.0,
+      "accelerationCurve": {
+        "a0": 0.694,
+        "a1": 0.691,
+        "v1": 11.62,
+        "v2": 20.88,
+        "exponent": 2.0
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 332,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 19.54,
+      "minCars": 4,
+      "maxCars": 4,
+      "carsPerCarSet": 4,
+      "carCost": 3200000,
+      "trainWidth": 2.95,
+      "minStationLength": 79,
+      "maxStationLength": 89,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#0099B0",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "J-TREC"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e531-commuter",
-    "name": "TYO E531 Commuter 1067JP",
+    "name": "JRE E531 Commuter 1067JP",
     "description": "JR East E531 series commuter train. Used on the Joban Rapid line. Manufacturer: J-TREC / Tokyu Car / Kawasaki Heavy Industries. C5",
     "stats": {
       "maxAcceleration": 0.69,
@@ -3854,7 +4523,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F15A24",
@@ -3894,11 +4568,12 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e257-limited-express",
-    "name": "TYO E257 Limited Express 1067JP",
+    "name": "JRE E257 Limited Express 1067JP",
     "description": "JR East E257 series 2 to 9 car limited express train. Used on Azusa, Kaiji, Odoriko, Shonan and more Express services. Manufacturer: Hitachi / Kinki Sharyo / Tokyu Car.",
     "stats": {
       "maxAcceleration": 0.599,
@@ -3940,7 +4615,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B50000",
@@ -3980,11 +4660,103 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-255-limited-express",
+    "name": "JRE 255 Limited Express 1067JP",
+    "description": "JR East 255 series 9-car limited express train. Used on Shiosai, Sazanami and Wakashio Boso and Joban express services. Manufacturer: Kinki Sharyo / Tokyu Car.",
+    "stats": {
+      "maxAcceleration": 0.599,
+      "maxDeceleration": 1.1,
+      "accelerationCurve": {
+        "a0": 0.599,
+        "a1": 0.59,
+        "v1": 16.61,
+        "v2": 26.78,
+        "exponent": 1.97
+      },
+      "maxSpeed": 36.0,
+      "maxSpeedLocalStation": 36.0,
+      "capacityPerCar": 60,
+      "seatsPerCar": 60,
+      "doorsPerCarPerSide": 1,
+      "carLength": 20.6,
+      "minCars": 9,
+      "maxCars": 9,
+      "carsPerCarSet": 9,
+      "carCost": 4300000,
+      "trainWidth": 2.946,
+      "minStationLength": 186,
+      "maxStationLength": 196,
+      "baseTrackCost": 45000,
+      "baseStationCost": 65000000,
+      "trainOperationalCostPerHour": 280,
+      "carOperationalCostPerHour": 32,
+      "scissorsCrossoverCost": 22000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.125,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 1200,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 50,
+      "turnaroundTimeSeconds": 70,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#B50000",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "Kinki Sharyo",
+      "Tokyu Car"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 350000,
+    "gradeCrossingMaintenancePerYear": 9000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 11000000,
+    "rampCost": 5500000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e259-narita-express",
-    "name": "TYO E259 Narita Express 1067JP",
+    "name": "JRE E259 Narita Express 1067JP",
     "description": "JR East E259 series 6/12-car airport limited express train. Used on Narita Express services. Manufacturer: Kinki Sharyo / Tokyu Car.",
     "stats": {
       "maxAcceleration": 0.556,
@@ -4026,7 +4798,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B50000",
@@ -4065,11 +4842,12 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
   },
   {
     "id": "tyo-e657-limited-express",
-    "name": "TYO E657 Limited Express 1067JP",
+    "name": "JRE E657 Limited Express 1067JP",
     "description": "JR East E657 series 10-car limited express train. Used on Hitachi and Tokiwa services on the Joban Line. Manufacturer: Hitachi / Kinki Sharyo / J-TREC.",
     "stats": {
       "maxAcceleration": 0.56,
@@ -4111,7 +4889,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B83A6B",
@@ -4151,7 +4934,8 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
   },
   {
     "id": "1067JP-95",
@@ -4190,7 +4974,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EF852B",
@@ -4243,7 +5032,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "train"
   },
   {
     "id": "1067JP-100",
@@ -4282,7 +5072,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EF852B",
@@ -4335,7 +5130,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "train"
   },
   {
     "id": "1067JP-110",
@@ -4374,7 +5170,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EF852B",
@@ -4427,7 +5228,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "train"
   },
   {
     "id": "1067JP-120",
@@ -4466,7 +5268,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EF852B",
@@ -4519,7 +5326,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "train"
   },
   {
     "id": "1067JP-130",
@@ -4558,7 +5366,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EF852B",
@@ -4611,7 +5424,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "train"
   },
   {
     "id": "1067JP/1435JP-100",
@@ -4629,15 +5443,15 @@
       "minCars": 2,
       "maxCars": 20,
       "carsPerCarSet": 1,
-      "carCost": 3200000,
+      "carCost": 3840000,
       "trainWidth": 2.95,
       "minStationLength": 50,
       "maxStationLength": 410,
-      "baseTrackCost": 32000,
-      "baseStationCost": 85000000,
-      "trainOperationalCostPerHour": 380,
-      "carOperationalCostPerHour": 26,
-      "scissorsCrossoverCost": 16000000,
+      "baseTrackCost": 38400,
+      "baseStationCost": 102000000,
+      "trainOperationalCostPerHour": 456,
+      "carOperationalCostPerHour": 31,
+      "scissorsCrossoverCost": 19200000,
       "trackClearance": 1,
       "maxLateralAcceleration": 1.275,
       "minTurnRadius": 70,
@@ -4650,7 +5464,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FBD7B0",
@@ -4667,12 +5486,6 @@
     },
     "Manufacturer": [],
     "compatibleTrackTypes": [
-      "1435JP-60",
-      "1435JP-100",
-      "1435JP-130",
-      "1435JP-285",
-      "1435JP-320",
-      "1435JP-360",
       "1067JP-95",
       "1067JP-100",
       "1067JP-110",
@@ -4681,16 +5494,17 @@
       "1067JP/1435JP-130"
     ],
     "allowGradeCrossing": true,
-    "gradeCrossingBaseCost": 300000,
-    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingBaseCost": 360000,
+    "gradeCrossingMaintenancePerYear": 9600,
     "gradeCrossingTphLimit": {
       "highway": 999,
       "major": 999,
       "medium": 999,
       "minor": 999
     },
-    "portalCost": 10000000,
-    "rampCost": 5000000
+    "portalCost": 12000000,
+    "rampCost": 6000000,
+    "invisible": "train"
   },
   {
     "id": "1067JP/1435JP-130",
@@ -4708,15 +5522,15 @@
       "minCars": 2,
       "maxCars": 20,
       "carsPerCarSet": 1,
-      "carCost": 3200000,
+      "carCost": 3840000,
       "trainWidth": 2.95,
       "minStationLength": 50,
       "maxStationLength": 410,
-      "baseTrackCost": 32000,
-      "baseStationCost": 85000000,
-      "trainOperationalCostPerHour": 380,
-      "carOperationalCostPerHour": 26,
-      "scissorsCrossoverCost": 16000000,
+      "baseTrackCost": 38400,
+      "baseStationCost": 102000000,
+      "trainOperationalCostPerHour": 456,
+      "carOperationalCostPerHour": 31,
+      "scissorsCrossoverCost": 19200000,
       "trackClearance": 1,
       "maxLateralAcceleration": 1.275,
       "minTurnRadius": 70,
@@ -4729,7 +5543,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FBD7B0",
@@ -4746,12 +5565,6 @@
     },
     "Manufacturer": [],
     "compatibleTrackTypes": [
-      "1435JP-60",
-      "1435JP-100",
-      "1435JP-130",
-      "1435JP-285",
-      "1435JP-320",
-      "1435JP-360",
       "1067JP-95",
       "1067JP-100",
       "1067JP-110",
@@ -4760,16 +5573,17 @@
       "1067JP/1435JP-100"
     ],
     "allowGradeCrossing": true,
-    "gradeCrossingBaseCost": 300000,
-    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingBaseCost": 360000,
+    "gradeCrossingMaintenancePerYear": 9600,
     "gradeCrossingTphLimit": {
       "highway": 999,
       "major": 999,
       "medium": 999,
       "minor": 999
     },
-    "portalCost": 10000000,
-    "rampCost": 5000000
+    "portalCost": 12000000,
+    "rampCost": 6000000,
+    "invisible": "train"
   },
   {
     "id": "1067JP/1435TK-60",
@@ -4787,15 +5601,15 @@
       "minCars": 2,
       "maxCars": 20,
       "carsPerCarSet": 1,
-      "carCost": 3200000,
+      "carCost": 3840000,
       "trainWidth": 2.95,
       "minStationLength": 50,
       "maxStationLength": 410,
-      "baseTrackCost": 32000,
-      "baseStationCost": 85000000,
-      "trainOperationalCostPerHour": 380,
-      "carOperationalCostPerHour": 26,
-      "scissorsCrossoverCost": 16000000,
+      "baseTrackCost": 38400,
+      "baseStationCost": 102000000,
+      "trainOperationalCostPerHour": 456,
+      "carOperationalCostPerHour": 31,
+      "scissorsCrossoverCost": 19200000,
       "trackClearance": 1,
       "maxLateralAcceleration": 1.275,
       "minTurnRadius": 70,
@@ -4808,7 +5622,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B5651D",
@@ -4830,23 +5649,21 @@
       "1067JP-110",
       "1067JP-120",
       "1067JP-130",
-      "1435TK-70",
-      "1435TK-120",
-      "1435TK-160",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
-    "gradeCrossingBaseCost": 300000,
-    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingBaseCost": 360000,
+    "gradeCrossingMaintenancePerYear": 9600,
     "gradeCrossingTphLimit": {
       "highway": 999,
       "major": 999,
       "medium": 999,
       "minor": 999
     },
-    "portalCost": 10000000,
-    "rampCost": 5000000
+    "portalCost": 12000000,
+    "rampCost": 6000000,
+    "invisible": "train"
   },
   {
     "id": "1067JP/1435TK-120",
@@ -4864,15 +5681,15 @@
       "minCars": 2,
       "maxCars": 20,
       "carsPerCarSet": 1,
-      "carCost": 3200000,
+      "carCost": 3840000,
       "trainWidth": 2.95,
       "minStationLength": 50,
       "maxStationLength": 410,
-      "baseTrackCost": 32000,
-      "baseStationCost": 85000000,
-      "trainOperationalCostPerHour": 380,
-      "carOperationalCostPerHour": 26,
-      "scissorsCrossoverCost": 16000000,
+      "baseTrackCost": 38400,
+      "baseStationCost": 102000000,
+      "trainOperationalCostPerHour": 456,
+      "carOperationalCostPerHour": 31,
+      "scissorsCrossoverCost": 19200000,
       "trackClearance": 1,
       "maxLateralAcceleration": 1.275,
       "minTurnRadius": 70,
@@ -4885,7 +5702,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B5651D",
@@ -4907,23 +5729,21 @@
       "1067JP-110",
       "1067JP-120",
       "1067JP-130",
-      "1435TK-70",
-      "1435TK-120",
-      "1435TK-160",
       "1067JP/1435TK-60",
       "1067JP/1435TK-160"
     ],
     "allowGradeCrossing": true,
-    "gradeCrossingBaseCost": 300000,
-    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingBaseCost": 360000,
+    "gradeCrossingMaintenancePerYear": 9600,
     "gradeCrossingTphLimit": {
       "highway": 999,
       "major": 999,
       "medium": 999,
       "minor": 999
     },
-    "portalCost": 10000000,
-    "rampCost": 5000000
+    "portalCost": 12000000,
+    "rampCost": 6000000,
+    "invisible": "train"
   },
   {
     "id": "1067JP/1435TK-160",
@@ -4941,15 +5761,15 @@
       "minCars": 2,
       "maxCars": 20,
       "carsPerCarSet": 1,
-      "carCost": 3200000,
+      "carCost": 3840000,
       "trainWidth": 2.95,
       "minStationLength": 50,
       "maxStationLength": 410,
-      "baseTrackCost": 32000,
-      "baseStationCost": 85000000,
-      "trainOperationalCostPerHour": 380,
-      "carOperationalCostPerHour": 26,
-      "scissorsCrossoverCost": 16000000,
+      "baseTrackCost": 38400,
+      "baseStationCost": 102000000,
+      "trainOperationalCostPerHour": 456,
+      "carOperationalCostPerHour": 31,
+      "scissorsCrossoverCost": 19200000,
       "trackClearance": 1,
       "maxLateralAcceleration": 1.275,
       "minTurnRadius": 70,
@@ -4962,7 +5782,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B5651D",
@@ -4984,23 +5809,21 @@
       "1067JP-110",
       "1067JP-120",
       "1067JP-130",
-      "1435TK-70",
-      "1435TK-120",
-      "1435TK-160",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120"
     ],
     "allowGradeCrossing": true,
-    "gradeCrossingBaseCost": 300000,
-    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingBaseCost": 360000,
+    "gradeCrossingMaintenancePerYear": 9600,
     "gradeCrossingTphLimit": {
       "highway": 999,
       "major": 999,
       "medium": 999,
       "minor": 999
     },
-    "portalCost": 10000000,
-    "rampCost": 5000000
+    "portalCost": 12000000,
+    "rampCost": 6000000,
+    "invisible": "train"
   },
   {
     "id": "1067MH-80",
@@ -5039,7 +5862,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B5B5AC",
@@ -5084,7 +5912,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "1067MT-100",
@@ -5123,7 +5952,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009BBF",
@@ -5159,7 +5993,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "1067MC-80",
@@ -5198,7 +6033,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00BB85",
@@ -5235,7 +6075,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "1067MF-80",
@@ -5274,7 +6115,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C1A470",
@@ -5304,6 +6150,8 @@
       "1067TB-120",
       "1067TQ-80",
       "1067TQ-110",
+      "1067MB-80",
+      "1067MI-75",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
@@ -5318,7 +6166,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "1067MZ-80",
@@ -5357,7 +6206,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#8F76D6",
@@ -5387,6 +6241,8 @@
       "1067TB-120",
       "1067TQ-80",
       "1067TQ-110",
+      "1067MB-80",
+      "1067MI-75",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
@@ -5401,7 +6257,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "1067MB-80",
@@ -5440,7 +6297,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00AC9B",
@@ -5466,6 +6328,10 @@
       "1067ST-100",
       "1067TQ-80",
       "1067TQ-110",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -5481,7 +6347,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "1067MI-75",
@@ -5520,7 +6387,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0079C2",
@@ -5546,6 +6418,10 @@
       "1067ST-100",
       "1067TQ-80",
       "1067TQ-110",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -5561,7 +6437,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "1067TB-100",
@@ -5600,7 +6477,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FF0000",
@@ -5628,6 +6510,9 @@
       "1067TB-120",
       "1067TQ-80",
       "1067TQ-110",
+      "1067MB-80",
+      "1067MI-75",
+      "1067ST-100",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
@@ -5642,7 +6527,8 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "train"
   },
   {
     "id": "1067TB-120",
@@ -5681,7 +6567,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FF0000",
@@ -5709,6 +6600,9 @@
       "1067TB-100",
       "1067TQ-80",
       "1067TQ-110",
+      "1067MB-80",
+      "1067MI-75",
+      "1067ST-100",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
@@ -5723,7 +6617,8 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "train"
   },
   {
     "id": "1067SB-105",
@@ -5762,7 +6657,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FF6600",
@@ -5803,7 +6703,8 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "train"
   },
   {
     "id": "1067OD-110",
@@ -5842,7 +6743,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0583C8",
@@ -5879,7 +6785,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "train"
   },
   {
     "id": "1067TQ-80",
@@ -5918,7 +6825,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00AA8D",
@@ -5964,7 +6876,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "train"
   },
   {
     "id": "1067TQ-110",
@@ -6003,7 +6916,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00AA8D",
@@ -6049,7 +6967,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "train"
   },
   {
     "id": "1067ST-100",
@@ -6088,7 +7007,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#000080",
@@ -6117,6 +7041,8 @@
       "1067SB-105",
       "1067TQ-80",
       "1067TQ-110",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -6132,7 +7058,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "train"
   },
   {
     "id": "tyo-keisei-ae-skyliner",
@@ -6178,7 +7105,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -6214,7 +7146,8 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
   },
   {
     "id": "tyo-keisei-3000",
@@ -6260,7 +7193,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -6297,7 +7235,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-keisei-3100",
@@ -6343,7 +7282,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F58220",
@@ -6380,7 +7324,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-keisei-3500",
@@ -6426,7 +7371,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#7B6469",
@@ -6464,7 +7414,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-odakyu-70000-gse",
@@ -6510,7 +7461,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F58220",
@@ -6549,7 +7505,8 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
   },
   {
     "id": "tyo-seibu-001-laview",
@@ -6595,7 +7552,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C0C0C0",
@@ -6634,7 +7596,8 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
   },
   {
     "id": "tyo-seibu-10000-new-red-arrow",
@@ -6680,7 +7643,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C8102E",
@@ -6719,12 +7687,13 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
   },
   {
     "id": "tyo-seibu-40000-commuter",
-    "name": "TYO Seibu 40000 Commuter 1067JP/MF/MH/MZ/SB/TQ",
-    "description": "Seibu 40000 series commuter/S-TRAIN EMU. Used on the Ikebukuro Line, with through-service to the Yurakucho and Fukutoshin lines and onward to Tokyu Toyoko services. Can also run on Hanzomon and Hibiya Line track. Manufacturer: J-TREC. C6",
+    "name": "TYO Seibu 40000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 40000 series 8/10-car commuter/S-TRAIN EMU. Used on the Ikebukuro Line, with through-service to the Yurakucho and Fukutoshin lines and onward to Tokyu Toyoko services. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. Manufacturer: J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.2,
@@ -6741,12 +7710,12 @@
       "seatsPerCar": 48,
       "doorsPerCarPerSide": 3,
       "carLength": 20,
-      "minCars": 10,
+      "minCars": 8,
       "maxCars": 10,
-      "carsPerCarSet": 1,
+      "carsPerCarSet": 2,
       "carCost": 3400000,
       "trainWidth": 2.85,
-      "minStationLength": 200,
+      "minStationLength": 160,
       "maxStationLength": 210,
       "baseTrackCost": 32000,
       "baseStationCost": 85000000,
@@ -6760,12 +7729,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F8B62D",
@@ -6794,6 +7768,11 @@
       "1067SB-105",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -6809,12 +7788,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-seibu-30000-commuter",
-    "name": "TYO Seibu 30000 Commuter 1067JP/MF/MH/MZ/SB/TQ",
-    "description": "Seibu 30000 series \"Smile Train\" commuter EMU. Used on the Ikebukuro Line, with through-service to the Yurakucho and Fukutoshin lines and onward to Tokyu Toyoko services. Can also run on Hanzomon and Hibiya Line track. Manufacturer: Kawasaki Heavy Industries / J-TREC. C6",
+    "name": "TYO Seibu 30000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 30000 series \"Smile Train\" commuter EMU. Used on the Ikebukuro Line, with through-service to the Yurakucho and Fukutoshin lines and onward to Tokyu Toyoko services. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. Manufacturer: Kawasaki Heavy Industries / J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.15,
@@ -6850,12 +7830,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 32,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#8DC63F",
@@ -6885,6 +7870,11 @@
       "1067SB-105",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -6900,12 +7890,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-seibu-20000-commuter",
-    "name": "TYO Seibu 20000 Commuter 1067JP/MF/MH/MZ/SB/TQ",
-    "description": "Seibu 20000 series commuter EMU. Used on the Ikebukuro and Shinjuku lines, with through-service to the Yurakucho and Fukutoshin lines and onward to Tokyu Toyoko services. Can also run on Hanzomon and Hibiya Line track. Manufacturer: Tokyu Car. C6",
+    "name": "TYO Seibu 20000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 20000 series commuter EMU. Used on the Ikebukuro and Shinjuku lines, with through-service to the Yurakucho and Fukutoshin lines and onward to Tokyu Toyoko services. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. Manufacturer: Tokyu Car. C6",
     "stats": {
       "maxAcceleration": 0.833,
       "maxDeceleration": 1.1,
@@ -6941,12 +7932,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0075C2",
@@ -6975,6 +7971,11 @@
       "1067SB-105",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -6990,12 +7991,883 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-101-commuter",
+    "name": "TYO Seibu 101 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 101 series commuter EMU. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.639,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.639,
+        "a1": 0.636,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 29.0,
+      "maxSpeedLocalStation": 29.0,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 3,
+      "carLength": 20,
+      "minCars": 2,
+      "maxCars": 8,
+      "carsPerCarSet": 2,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 40,
+      "maxStationLength": 170,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-2000-commuter",
+    "name": "TYO Seibu 2000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 2000 series commuter EMU. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.722,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.722,
+        "a1": 0.718,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 29.0,
+      "maxSpeedLocalStation": 29.0,
+      "capacityPerCar": 331,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 2,
+      "maxCars": 8,
+      "carsPerCarSet": 2,
+      "carCost": 3100000,
+      "trainWidth": 2.8765,
+      "minStationLength": 40,
+      "maxStationLength": 170,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-3000-commuter",
+    "name": "TYO Seibu 3000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 3000 series commuter EMU (retired in 2014). Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.722,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.722,
+        "a1": 0.718,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 29.0,
+      "maxSpeedLocalStation": 29.0,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 3,
+      "carLength": 20,
+      "minCars": 6,
+      "maxCars": 8,
+      "carsPerCarSet": 2,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 120,
+      "maxStationLength": 170,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-4000-commuter",
+    "name": "TYO Seibu 4000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 4000 series commuter EMU, run as 4 or 8-car formations. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.639,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.639,
+        "a1": 0.636,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 29.0,
+      "maxSpeedLocalStation": 29.0,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 2,
+      "carLength": 20,
+      "minCars": 4,
+      "maxCars": 8,
+      "carsPerCarSet": 4,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 80,
+      "maxStationLength": 170,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-6000-commuter",
+    "name": "TYO Seibu 6000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 6000 series commuter EMU. Used on the Ikebukuro Line, with through-service to the Yurakucho and Fukutoshin lines and onward to Tokyu Toyoko services. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.916,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 10,
+      "maxCars": 10,
+      "carsPerCarSet": 10,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 200,
+      "maxStationLength": 210,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-7000-commuter",
+    "name": "TYO Seibu 7000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 7000 series commuter EMU, ex-Tokyu 9000 series. Used on the Kokubunji and Chichibu lines. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.916,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 5,
+      "maxCars": 5,
+      "carsPerCarSet": 5,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 100,
+      "maxStationLength": 110,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-8000-commuter",
+    "name": "TYO Seibu 8000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 8000 series commuter EMU, ex-Odakyu 8000 series. Used on the Kokubunji and Chichibu lines. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 1.11,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.916,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 333,
+      "seatsPerCar": 51,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 6,
+      "maxCars": 6,
+      "carsPerCarSet": 6,
+      "carCost": 3100000,
+      "trainWidth": 2.9,
+      "minStationLength": 120,
+      "maxStationLength": 130,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-9000-commuter",
+    "name": "TYO Seibu 9000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 9000 series 4-car commuter EMU. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.722,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.722,
+        "a1": 0.718,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 29.0,
+      "maxSpeedLocalStation": 29.0,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 4,
+      "maxCars": 4,
+      "carsPerCarSet": 4,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 80,
+      "maxStationLength": 90,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-8500-yamaguchi",
+    "name": "TYO Seibu 8500 Yamaguchi",
+    "description": "Seibu 8500 series 4-car rubber-tyred automated guideway transit train for the Yamaguchi Line. C4",
+    "stats": {
+      "maxAcceleration": 1.111,
+      "maxDeceleration": 1.2,
+      "accelerationCurve": {
+        "a0": 1.111,
+        "a1": 1.111,
+        "v1": 8.33,
+        "v2": 15.28,
+        "exponent": 2.0
+      },
+      "maxSpeed": 13.88,
+      "maxSpeedLocalStation": 13.88,
+      "capacityPerCar": 81,
+      "seatsPerCar": 28,
+      "doorsPerCarPerSide": 2,
+      "carLength": 8.0,
+      "minCars": 4,
+      "maxCars": 4,
+      "carsPerCarSet": 4,
+      "carCost": 1800000,
+      "trainWidth": 2.4,
+      "minStationLength": 32,
+      "maxStationLength": 42,
+      "baseTrackCost": 22000,
+      "baseStationCost": 30000000,
+      "trainOperationalCostPerHour": 130,
+      "carOperationalCostPerHour": 14,
+      "scissorsCrossoverCost": 9000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 25,
+      "minStationTurnRadius": 120,
+      "maxSlopePercentage": 6,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 20,
+      "turnaroundTimeSeconds": 70,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 36,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC21F",
+      "catenary": false
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 3.6,
+      "STANDARD_TUNNEL": 1.8,
+      "CUT_AND_COVER": 0.9,
+      "AT_GRADE": 0.28,
+      "ELEVATED": 0.7,
+      "TRENCHED": 0.5,
+      "RAMP": 0.47
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 450000,
+    "gradeCrossingMaintenancePerYear": 10000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 6000000,
+    "rampCost": 3000000
   },
   {
     "id": "tyo-tobu-n100-spacia-x",
-    "name": "TYO Tobu N100 Spacia X 1067JP/MF/MH/MZ/TB",
-    "description": "Tobu N100 series Spacia X limited express train. Can also run on Yurakucho and Fukutoshin Line track. Manufacturer: Hitachi.",
+    "name": "TYO Tobu N100 Spacia X 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu N100 series Spacia X limited express train. Can also run on Fukutoshin, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Hitachi.",
     "stats": {
       "maxAcceleration": 0.619,
       "maxDeceleration": 1.1,
@@ -7036,7 +8908,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#D6CBB5",
@@ -7065,6 +8942,11 @@
       "1067MZ-80",
       "1067TB-100",
       "1067TB-120",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TQ-80",
+      "1067TQ-110",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
@@ -7079,12 +8961,13 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
   },
   {
     "id": "tyo-tobu-100-spacia",
-    "name": "TYO Tobu 100 Spacia 1067JP/MF/MH/MZ/TB",
-    "description": "Tobu 100 series Spacia limited express train. Used on Kegon and Kinu services. Can also run on Yurakucho and Fukutoshin Line track. Manufacturer: Alna Koki / Tobu Railway.",
+    "name": "TYO Tobu 100 Spacia 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 100 series Spacia limited express train. Used on Kegon and Kinu services. Can also run on Fukutoshin, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Alna Koki / Tobu Railway.",
     "stats": {
       "maxAcceleration": 0.556,
       "maxDeceleration": 1.1,
@@ -7125,7 +9008,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#D4A017",
@@ -7155,6 +9043,11 @@
       "1067MZ-80",
       "1067TB-100",
       "1067TB-120",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TQ-80",
+      "1067TQ-110",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
@@ -7169,12 +9062,13 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
   },
   {
     "id": "tyo-tobu-500-revaty",
-    "name": "TYO Tobu 500 Revaty 1067JP/MF/MH/MZ/TB",
-    "description": "Tobu 500 series Revaty limited express train. Used on Revaty Kegon and Revaty Aizu services, with through-service to the Hanzomon Line. Can also run on Yurakucho and Fukutoshin Line track. Manufacturer: Hitachi.",
+    "name": "TYO Tobu 500 Revaty 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 500 series Revaty limited express train. Used on Revaty Kegon and Revaty Aizu services, with through-service to the Hanzomon Line. Can also run on Fukutoshin, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Hitachi.",
     "stats": {
       "maxAcceleration": 0.619,
       "maxDeceleration": 1.1,
@@ -7215,7 +9109,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1B3A6B",
@@ -7244,6 +9143,11 @@
       "1067MZ-80",
       "1067TB-100",
       "1067TB-120",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TQ-80",
+      "1067TQ-110",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
@@ -7258,12 +9162,13 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
   },
   {
     "id": "tyo-tobu-50000-commuter",
-    "name": "TYO Tobu 50000 Commuter 1067JP/MF/MH/MZ/TB/TQ",
-    "description": "Tobu 50000/50050/50070 series commuter train family. Used on the Tojo, Isesaki and Skytree lines, with through-service to the Hibiya and Hanzomon lines. Can also run on Yurakucho and Fukutoshin Line track. Manufacturer: Hitachi. C6",
+    "name": "TYO Tobu 50000 Commuter 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 50000/50050/50070 series commuter train family. Used on the Tojo, Isesaki and Skytree lines, with through-service to the Hibiya and Hanzomon lines. Can also run on Fukutoshin, Mita, Namboku, Sotetsu and Yurakucho track. Manufacturer: Hitachi. C6",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.25,
@@ -7299,12 +9204,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0068B7",
@@ -7335,6 +9245,9 @@
       "1067TB-120",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
@@ -7349,12 +9262,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-tobu-10000-commuter",
-    "name": "TYO Tobu 10000/10030 Commuter 1067JP/MF/MH/MZ/TB",
-    "description": "Tobu 10000 and 10030 series commuter train family. Used on the Tojo, Isesaki and Skytree lines, with through-service to the Hibiya and Hanzomon lines. Can also run on Yurakucho and Fukutoshin Line track. Manufacturer: Tobu Railway. C6",
+    "name": "TYO Tobu 10000/10030 Commuter 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 10000 and 10030 series commuter train family. Used on the Tojo, Isesaki and Skytree lines, with through-service to the Hibiya and Hanzomon lines. Can also run on Fukutoshin, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Tobu Railway. C6",
     "stats": {
       "maxAcceleration": 0.694,
       "maxDeceleration": 1.2,
@@ -7390,12 +9304,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 56,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#3E7CB1",
@@ -7424,6 +9343,11 @@
       "1067MZ-80",
       "1067TB-100",
       "1067TB-120",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TQ-80",
+      "1067TQ-110",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
@@ -7438,12 +9362,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-tobu-8000-commuter",
-    "name": "TYO Tobu 8000 Commuter 1067JP/MF/MH/MZ/TB",
-    "description": "Tobu 8000 series commuter train. Legacy commuter EMU used across the Tobu network, with through-service to the Hibiya and Hanzomon lines. Can also run on Yurakucho and Fukutoshin Line track. Manufacturer: Tobu Railway. C6",
+    "name": "TYO Tobu 8000 Commuter 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 8000 series commuter train. Legacy commuter EMU used across the Tobu network, with through-service to the Hibiya and Hanzomon lines. Can also run on Fukutoshin, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Tobu Railway. C6",
     "stats": {
       "maxAcceleration": 0.619,
       "maxDeceleration": 1.1,
@@ -7479,12 +9404,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#E8590C",
@@ -7513,6 +9443,11 @@
       "1067MZ-80",
       "1067TB-100",
       "1067TB-120",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TQ-80",
+      "1067TQ-110",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160"
@@ -7527,7 +9462,713 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-tobu-800-850-commuter",
+    "name": "TYO Tobu 800/850 Commuter 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 800 and 850 series 3-car one-man commuter EMU rebuilt from 8000 series sets, used on lines in the Tatebayashi area. Can also run on Fukutoshin, Hanzomon, Hibiya, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Tobu Railway. C6",
+    "stats": {
+      "maxAcceleration": 0.619,
+      "maxDeceleration": 1.03,
+      "accelerationCurve": {
+        "a0": 0.619,
+        "a1": 0.616,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 326,
+      "seatsPerCar": 54,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.0,
+      "minCars": 3,
+      "maxCars": 3,
+      "carsPerCarSet": 3,
+      "carCost": 2700000,
+      "trainWidth": 2.85,
+      "minStationLength": 60,
+      "maxStationLength": 70,
+      "baseTrackCost": 32000,
+      "baseStationCost": 78000000,
+      "trainOperationalCostPerHour": 320,
+      "carOperationalCostPerHour": 23,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.125,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 48,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#F08C3A",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "Tobu Railway"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MH-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-tobu-9000-commuter",
+    "name": "TYO Tobu 9000 Commuter 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 9000 series 10-car commuter EMU introduced in 1981, used on the Tojo Line with through-service to the Yurakucho and Fukutoshin lines and onward to Tokyu Toyoko and Minatomirai services. Can also run on Hanzomon, Hibiya, Mita, Namboku and Sotetsu track. Manufacturer: Tokyu Car / Fuji Heavy Industries / Alna Koki. C6",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 1.03,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.912,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 326,
+      "seatsPerCar": 54,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.0,
+      "minCars": 10,
+      "maxCars": 10,
+      "carsPerCarSet": 10,
+      "carCost": 2700000,
+      "trainWidth": 2.85,
+      "minStationLength": 200,
+      "maxStationLength": 210,
+      "baseTrackCost": 32000,
+      "baseStationCost": 78000000,
+      "trainOperationalCostPerHour": 320,
+      "carOperationalCostPerHour": 23,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.125,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 48,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#6C7A89",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "Tokyu Car",
+      "Fuji Heavy Industries",
+      "Alna Koki"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MH-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-tobu-20000-commuter",
+    "name": "TYO Tobu 20000 Commuter 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 20000 series 4/8-car commuter EMU introduced in 1988 with 18 m cars for Hibiya Line through services, which ended in 2020; 4-car 20400 sets now run on the Nikko and Utsunomiya lines. Can also run on Fukutoshin, Hanzomon, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Alna Koki / Tokyu Car. C6",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 1.03,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.912,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 27.77,
+      "maxSpeedLocalStation": 27.77,
+      "capacityPerCar": 296,
+      "seatsPerCar": 44,
+      "doorsPerCarPerSide": 3,
+      "carLength": 18.0,
+      "minCars": 4,
+      "maxCars": 8,
+      "carsPerCarSet": 4,
+      "carCost": 2700000,
+      "trainWidth": 2.857,
+      "minStationLength": 72,
+      "maxStationLength": 154,
+      "baseTrackCost": 32000,
+      "baseStationCost": 78000000,
+      "trainOperationalCostPerHour": 320,
+      "carOperationalCostPerHour": 23,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.125,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 48,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#A0A0A0",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "Alna Koki",
+      "Tokyu Car"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MH-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-tobu-30000-commuter",
+    "name": "TYO Tobu 30000 Commuter 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 30000 series 4/6/10-car commuter EMU introduced in 1996, used on the Tojo Line and, from 2003, on Hanzomon and Tokyu Den-en-toshi through services. Can also run on Fukutoshin, Hibiya, Mita, Namboku, Sotetsu and Yurakucho track. Manufacturer: Alna Koki / Tokyu Car / Fuji Heavy Industries. C6",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.912,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 33.0,
+      "maxSpeedLocalStation": 33.0,
+      "capacityPerCar": 327,
+      "seatsPerCar": 52,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.0,
+      "minCars": 4,
+      "maxCars": 10,
+      "carsPerCarSet": 2,
+      "carCost": 3200000,
+      "trainWidth": 2.85,
+      "minStationLength": 80,
+      "maxStationLength": 210,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#C8102E",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "Alna Koki",
+      "Tokyu Car",
+      "Fuji Heavy Industries"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MH-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-tobu-60000-commuter",
+    "name": "TYO Tobu 60000 Commuter 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 60000 series 5/6-car commuter EMU introduced in 2013 for the Noda Line (Tobu Urban Park Line), replacing the 8000 series. Can also run on Fukutoshin, Hanzomon, Hibiya, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Hitachi. C6",
+    "stats": {
+      "maxAcceleration": 0.619,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.619,
+        "a1": 0.618,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 33.0,
+      "maxSpeedLocalStation": 33.0,
+      "capacityPerCar": 322,
+      "seatsPerCar": 50,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.04,
+      "minCars": 5,
+      "maxCars": 6,
+      "carsPerCarSet": 1,
+      "carCost": 3200000,
+      "trainWidth": 2.8,
+      "minStationLength": 101,
+      "maxStationLength": 131,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#00A0DE",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "Hitachi"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MH-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-tobu-70000-commuter",
+    "name": "TYO Tobu 70000 Commuter 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 70000 series 7-car commuter EMU introduced in 2017 for Skytree Line and Nikko Line services, with through-service to the Hibiya Line. Can also run on Fukutoshin, Hanzomon, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Kinki Sharyo. C6",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 1.03,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.916,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 322,
+      "seatsPerCar": 49,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.13,
+      "minCars": 7,
+      "maxCars": 7,
+      "carsPerCarSet": 7,
+      "carCost": 3200000,
+      "trainWidth": 2.78,
+      "minStationLength": 141,
+      "maxStationLength": 151,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#E60012",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "Kinki Sharyo"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MH-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-tobu-80000-commuter",
+    "name": "TYO Tobu 80000 Commuter 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tobu 80000 series 5-car commuter EMU introduced in 2025 for the Noda Line (Tobu Urban Park Line), replacing the 8000 and 10030 series. Can also run on Fukutoshin, Hanzomon, Hibiya, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Kinki Sharyo. C6",
+    "stats": {
+      "maxAcceleration": 0.619,
+      "maxDeceleration": 1.03,
+      "accelerationCurve": {
+        "a0": 0.619,
+        "a1": 0.618,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 33.0,
+      "maxSpeedLocalStation": 33.0,
+      "capacityPerCar": 325,
+      "seatsPerCar": 50,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.19,
+      "minCars": 5,
+      "maxCars": 5,
+      "carsPerCarSet": 5,
+      "carCost": 3200000,
+      "trainWidth": 2.8,
+      "minStationLength": 101,
+      "maxStationLength": 111,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#1BA3D6",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "Kinki Sharyo"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MH-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-tx-2000",
@@ -7568,12 +10209,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -7604,7 +10250,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-tx-3000",
@@ -7645,12 +10292,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C8102E",
@@ -7681,7 +10333,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "1067TX-130",
@@ -7720,7 +10373,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#000084",
@@ -7747,7 +10405,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "train"
   },
   {
     "id": "kq-new-1000-emu",
@@ -7793,7 +10452,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#D71920",
@@ -7831,12 +10495,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tkk-1000-emu",
-    "name": "TQ 1000 EMU 1067JP/MB/MH/MI/TQ",
-    "description": "Tokyu 1000 series 3-car commuter EMU for Ikegami and Tamagawa Line service. Can also run on Hibiya, Mita and Namboku Line track. Manufacturer: Tokyu Car. C6",
+    "name": "TQ 1000 EMU 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyu 1000 series 3-car commuter EMU for Ikegami and Tamagawa Line service. Can also run on Fukutoshin, Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. Manufacturer: Tokyu Car. C6",
     "stats": {
       "maxAcceleration": 0.972,
       "maxDeceleration": 1.1,
@@ -7872,12 +10537,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#DA70D6",
@@ -7905,6 +10575,11 @@
       "1067MI-75",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -7920,7 +10595,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "kq-2100-emu",
@@ -7966,7 +10642,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#D71920",
@@ -8003,7 +10684,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "1435TK-70",
@@ -8042,7 +10724,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EC6E65",
@@ -8075,7 +10762,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "1435TK-120",
@@ -8114,7 +10802,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EC6E65",
@@ -8147,7 +10840,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "1435TK-160",
@@ -8186,7 +10880,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EC6E65",
@@ -8219,12 +10918,13 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "tkk-2020-emu",
-    "name": "TQ 2020 EMU 1067JP/MB/MH/MI/MF/MZ/TB/TQ",
-    "description": "Tokyu 2020 series 10-car commuter EMU for Den-en-toshi Line and Hanzomon through services. Can also run on Yurakucho, Fukutoshin, Hibiya, Mita and Namboku Line track. Manufacturer: J-TREC. C6",
+    "name": "TQ 2020 EMU 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyu 2020 series 10-car commuter EMU for Den-en-toshi Line and Hanzomon through services. Can also run on Fukutoshin, Hibiya, Mita, Namboku, Sotetsu and Yurakucho track. Manufacturer: J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.1,
@@ -8260,12 +10960,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#20B2AA",
@@ -8297,6 +11002,7 @@
       "1067TB-120",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -8312,12 +11018,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tkk-5050-emu",
-    "name": "TQ 5050 EMU 1067JP/MB/MH/MI/MF/MZ/SB/ST/TQ",
-    "description": "Tokyu 5050 series 8/10-car commuter EMU for Toyoko/Fukutoshin through services, including Sotetsu through services via the Shin-Yokohama Line. Can also run on Hanzomon, Hibiya, Mita and Namboku Line track. Manufacturer: Tokyu Car / J-TREC. C6",
+    "name": "TQ 5050 EMU 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Tokyu 5050 series 8/10-car commuter EMU for Toyoko/Fukutoshin through services, including Sotetsu through services via the Shin-Yokohama Line. Can also run on Hanzomon, Hibiya, Mita, Namboku and Tobu track. Manufacturer: Tokyu Car / J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.1,
@@ -8353,12 +11060,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#DA70D6",
@@ -8391,6 +11103,8 @@
       "1067ST-100",
       "1067TQ-80",
       "1067TQ-110",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -8406,12 +11120,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tkk-9000-emu",
-    "name": "TQ 9000 EMU 1067JP/MB/MH/MI/TQ",
-    "description": "Tokyu 9000 series 5-car commuter EMU for Oimachi Line local services, built from 1986 and originally used in 8-car sets on the Toyoko Line. Can also run on Hibiya, Mita and Namboku Line track. Manufacturer: Tokyu Car. C6",
+    "name": "TQ 9000 EMU 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyu 9000 series 5-car commuter EMU for Oimachi Line local services, built from 1986 and originally used in 8-car sets on the Toyoko Line. Can also run on Fukutoshin, Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. Manufacturer: Tokyu Car. C6",
     "stats": {
       "maxAcceleration": 0.861,
       "maxDeceleration": 1.1,
@@ -8447,12 +11162,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F18C43",
@@ -8480,6 +11200,11 @@
       "1067MI-75",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -8495,12 +11220,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tkk-9020-emu",
-    "name": "TQ 9020 EMU 1067JP/MB/MH/MI/TQ",
-    "description": "Tokyu 9020 series 5-car commuter EMU for Oimachi Line local services, converted in 2018-2019 from the 2000 series built in 1992-1993. Can also run on Hibiya, Mita and Namboku Line track. Manufacturer: Tokyu Car. C6",
+    "name": "TQ 9020 EMU 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyu 9020 series 5-car commuter EMU for Oimachi Line local services, converted in 2018-2019 from the 2000 series built in 1992-1993. Can also run on Fukutoshin, Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. Manufacturer: Tokyu Car. C6",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.1,
@@ -8536,12 +11262,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F18C43",
@@ -8569,6 +11300,11 @@
       "1067MI-75",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -8584,12 +11320,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tkk-6020-emu",
-    "name": "TQ 6020 EMU 1067JP/MB/MH/MI/TQ",
-    "description": "Tokyu 6020 series commuter EMU for the Oimachi Line, introduced in 2018 as 7-car express sets with 5-car local sets added from 2025. Can also run on Hibiya, Mita and Namboku Line track. Manufacturer: J-TREC. C6",
+    "name": "TQ 6020 EMU 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyu 6020 series commuter EMU for the Oimachi Line, introduced in 2018 as 7-car express sets with 5-car local sets added from 2025. Can also run on Fukutoshin, Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. Manufacturer: J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.1,
@@ -8625,12 +11362,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F18C43",
@@ -8658,6 +11400,11 @@
       "1067MI-75",
       "1067TQ-80",
       "1067TQ-110",
+      "1067ST-100",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -8673,12 +11420,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tq-3000-emu",
-    "name": "TQ 3000 EMU 1067JP/MB/MH/MI/ST/TQ",
-    "description": "Tokyu 3000 series 8-car commuter EMU for Meguro Line services, with through services to the Mita, Namboku, Saitama Rapid and Sotetsu lines. Can also run on Hibiya Line track. Manufacturer: Tokyu Car / J-TREC. C6",
+    "name": "TQ 3000 EMU 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyu 3000 series 8-car commuter EMU for Meguro Line services, with through services to the Mita, Namboku, Saitama Rapid and Sotetsu lines. Can also run on Fukutoshin, Hanzomon, Hibiya and Tobu track. Manufacturer: Tokyu Car / J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.1,
@@ -8714,12 +11462,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009CD2",
@@ -8749,6 +11502,10 @@
       "1067ST-100",
       "1067TQ-80",
       "1067TQ-110",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -8764,12 +11521,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tq-3020-emu",
-    "name": "TQ 3020 EMU 1067JP/MB/MH/MI/ST/TQ",
-    "description": "Tokyu 3020 series 8-car commuter EMU for Meguro Line services, with through services to the Mita, Namboku, Saitama Rapid and Sotetsu lines. Can also run on Hibiya Line track. Manufacturer: J-TREC. C6",
+    "name": "TQ 3020 EMU 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyu 3020 series 8-car commuter EMU for Meguro Line services, with through services to the Mita, Namboku, Saitama Rapid and Sotetsu lines. Can also run on Fukutoshin, Hanzomon, Hibiya and Tobu track. Manufacturer: J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.1,
@@ -8805,12 +11563,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009CD2",
@@ -8839,6 +11602,10 @@
       "1067ST-100",
       "1067TQ-80",
       "1067TQ-110",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -8854,12 +11621,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tq-5080-emu",
-    "name": "TQ 5080 EMU 1067JP/MB/MH/MI/ST/TQ",
-    "description": "Tokyu 5080 series 8-car commuter EMU for Meguro Line services, with through services to the Mita, Namboku, Saitama Rapid and Sotetsu lines. Can also run on Hibiya Line track. Manufacturer: Tokyu Car / J-TREC. C6",
+    "name": "TQ 5080 EMU 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Tokyu 5080 series 8-car commuter EMU for Meguro Line services, with through services to the Mita, Namboku, Saitama Rapid and Sotetsu lines. Can also run on Fukutoshin, Hanzomon, Hibiya and Tobu track. Manufacturer: Tokyu Car / J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.917,
       "maxDeceleration": 1.1,
@@ -8895,12 +11663,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009CD2",
@@ -8930,6 +11703,10 @@
       "1067ST-100",
       "1067TQ-80",
       "1067TQ-110",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -8945,7 +11722,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "keio-5000-emu",
@@ -8991,7 +11769,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C8102E",
@@ -9023,7 +11806,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "keio-9000-emu",
@@ -9069,7 +11853,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#D7006A",
@@ -9102,7 +11891,353 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "keio-7000-emu",
+    "name": "KEIO 7000 EMU 1372KT",
+    "description": "Keio 7000 series commuter EMU built from 1984, in 2 to 10-car sets, used on the Keio Line and its Keibajo and Dobutsuen branches. Manufacturer: Nippon Sharyo / Tokyu Car. C7",
+    "stats": {
+      "maxAcceleration": 0.694,
+      "maxDeceleration": 1.11,
+      "accelerationCurve": {
+        "a0": 0.694,
+        "a1": 0.691,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 370,
+      "seatsPerCar": 56,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.0,
+      "minCars": 2,
+      "maxCars": 10,
+      "carsPerCarSet": 2,
+      "carCost": 3200000,
+      "trainWidth": 2.845,
+      "minStationLength": 40,
+      "maxStationLength": 210,
+      "baseTrackCost": 34000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 30,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#B71C1C",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [
+      "Nippon Sharyo",
+      "Tokyu Car"
+    ],
+    "compatibleTrackTypes": [
+      "1372KT-75",
+      "1372KT-100"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "keio-8000-emu",
+    "name": "KEIO 8000 EMU 1372KT",
+    "description": "Keio 8000 series commuter EMU introduced in 1992 as the first Keio VVVF train, in 8-car and 10-car sets, used on the Keio Line. Manufacturer: Nippon Sharyo / Tokyu Car. C7",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.912,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 33.0,
+      "maxSpeedLocalStation": 33.0,
+      "capacityPerCar": 370,
+      "seatsPerCar": 56,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.0,
+      "minCars": 8,
+      "maxCars": 10,
+      "carsPerCarSet": 2,
+      "carCost": 3200000,
+      "trainWidth": 2.845,
+      "minStationLength": 160,
+      "maxStationLength": 210,
+      "baseTrackCost": 34000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 30,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#E53935",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [
+      "Nippon Sharyo",
+      "Tokyu Car"
+    ],
+    "compatibleTrackTypes": [
+      "1372KT-75",
+      "1372KT-100"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "keio-2000-emu",
+    "name": "KEIO 2000 EMU 1372KT",
+    "description": "Keio 2000 series 10-car commuter EMU with SiC inverters, introduced in 2026 to replace the 7000 series on the Keio Line. Manufacturer: J-TREC. C7",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 1.11,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.916,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 36.0,
+      "maxSpeedLocalStation": 36.0,
+      "capacityPerCar": 373,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.07,
+      "minCars": 10,
+      "maxCars": 10,
+      "carsPerCarSet": 10,
+      "carCost": 3200000,
+      "trainWidth": 2.826,
+      "minStationLength": 201,
+      "maxStationLength": 211,
+      "baseTrackCost": 34000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 30,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#F57C00",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [
+      "J-TREC"
+    ],
+    "compatibleTrackTypes": [
+      "1372KT-75",
+      "1372KT-100"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "keio-1000-emu",
+    "name": "KEIO 1000 EMU 1067JP",
+    "description": "Keio 1000 series 5-car commuter EMU introduced in 1996 for Inokashira Line services. Manufacturer: Tokyu Car / Nippon Sharyo. C7",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 1.03,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.912,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 25.0,
+      "maxSpeedLocalStation": 25.0,
+      "capacityPerCar": 375,
+      "seatsPerCar": 51,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.0,
+      "minCars": 5,
+      "maxCars": 5,
+      "carsPerCarSet": 5,
+      "carCost": 3200000,
+      "trainWidth": 2.864,
+      "minStationLength": 100,
+      "maxStationLength": 110,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#2E7DD1",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "Tokyu Car",
+      "Nippon Sharyo"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "1372KT-75",
@@ -9141,7 +12276,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#DD0077",
@@ -9170,7 +12310,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "1372KT-100",
@@ -9209,7 +12350,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#DD0077",
@@ -9238,7 +12384,8 @@
       "minor": 999
     },
     "portalCost": 8000000,
-    "rampCost": 4000000
+    "rampCost": 4000000,
+    "invisible": "train"
   },
   {
     "id": "odq-3000-emu",
@@ -9278,13 +12425,18 @@
       "minStationTurnRadius": 700,
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
-      "stopTimeSeconds": 50,
-      "turnaroundTimeSeconds": 40,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -9326,7 +12478,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "odq-4000-emu",
@@ -9366,13 +12519,18 @@
       "minStationTurnRadius": 700,
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
-      "stopTimeSeconds": 50,
-      "turnaroundTimeSeconds": 40,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -9414,12 +12572,485 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "ktr-kiha2300-dmu",
+    "name": "KTR KiHa2300 DMU 1067JP",
+    "description": "Kanto Railway KiHa 2300 series 2 to 4 car diesel railcar for the Joso Line. Manufacturer: Niigata Tekko. C5",
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "stats": {
+      "maxAcceleration": 0.417,
+      "maxDeceleration": 0.95,
+      "accelerationCurve": {
+        "a0": 0.417,
+        "a1": 0.417,
+        "v1": 6.94,
+        "v2": 16.67,
+        "exponent": 1.5
+      },
+      "maxSpeed": 25.0,
+      "maxSpeedLocalStation": 25.0,
+      "capacityPerCar": 281,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 3,
+      "carLength": 20.0,
+      "minCars": 2,
+      "maxCars": 4,
+      "carsPerCarSet": 2,
+      "carCost": 2700000,
+      "trainWidth": 2.85,
+      "minStationLength": 40,
+      "maxStationLength": 90,
+      "baseTrackCost": 30000,
+      "baseStationCost": 42000000,
+      "trainOperationalCostPerHour": 190,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 12000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 40,
+      "turnaroundTimeSeconds": 80,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 24,
+      "crossoverSpeed": 6.7,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#7B6469",
+      "catenary": false
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 3.8,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [
+      "Niigata Tekko"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 280000,
+    "gradeCrossingMaintenancePerYear": 7000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 7000000,
+    "rampCost": 3500000,
+    "invisible": "track"
+  },
+  {
+    "id": "ktr-kiha350-dmu",
+    "name": "KTR KiHa350 DMU 1067JP",
+    "description": "Kanto Railway KiHa 350 series 2 to 4 car single-cab diesel railcar for the Joso Line, rebuilt from JNR KiHa 35. Manufacturer: JNR. C5",
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "stats": {
+      "maxAcceleration": 0.417,
+      "maxDeceleration": 0.95,
+      "accelerationCurve": {
+        "a0": 0.417,
+        "a1": 0.417,
+        "v1": 6.94,
+        "v2": 16.67,
+        "exponent": 1.5
+      },
+      "maxSpeed": 25.0,
+      "maxSpeedLocalStation": 25.0,
+      "capacityPerCar": 282,
+      "seatsPerCar": 44,
+      "doorsPerCarPerSide": 3,
+      "carLength": 20.0,
+      "minCars": 2,
+      "maxCars": 4,
+      "carsPerCarSet": 2,
+      "carCost": 2700000,
+      "trainWidth": 2.85,
+      "minStationLength": 40,
+      "maxStationLength": 90,
+      "baseTrackCost": 30000,
+      "baseStationCost": 42000000,
+      "trainOperationalCostPerHour": 190,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 12000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 40,
+      "turnaroundTimeSeconds": 80,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 24,
+      "crossoverSpeed": 6.7,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#7B6469",
+      "catenary": false
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 3.8,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [
+      "JNR"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 280000,
+    "gradeCrossingMaintenancePerYear": 7000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 7000000,
+    "rampCost": 3500000,
+    "invisible": "track"
+  },
+  {
+    "id": "ktr-kiha300-dmu",
+    "name": "KTR KiHa300 DMU 1067JP",
+    "description": "Kanto Railway KiHa 300 series 1 to 4 car diesel railcar for the Joso Line, rebuilt from JNR KiHa 30 and 35. Manufacturer: JNR. C5",
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "stats": {
+      "maxAcceleration": 0.417,
+      "maxDeceleration": 0.95,
+      "accelerationCurve": {
+        "a0": 0.417,
+        "a1": 0.417,
+        "v1": 6.94,
+        "v2": 16.67,
+        "exponent": 1.5
+      },
+      "maxSpeed": 25.0,
+      "maxSpeedLocalStation": 25.0,
+      "capacityPerCar": 282,
+      "seatsPerCar": 44,
+      "doorsPerCarPerSide": 3,
+      "carLength": 20.0,
+      "minCars": 1,
+      "maxCars": 4,
+      "carsPerCarSet": 1,
+      "carCost": 2700000,
+      "trainWidth": 2.85,
+      "minStationLength": 20,
+      "maxStationLength": 90,
+      "baseTrackCost": 30000,
+      "baseStationCost": 42000000,
+      "trainOperationalCostPerHour": 190,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 12000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 40,
+      "turnaroundTimeSeconds": 80,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 24,
+      "crossoverSpeed": 6.7,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#7B6469",
+      "catenary": false
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 3.8,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [
+      "JNR"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 280000,
+    "gradeCrossingMaintenancePerYear": 7000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 7000000,
+    "rampCost": 3500000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-sotetsu-10000",
+    "name": "TYO Sotetsu 10000 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Sotetsu 10000 series 8/10-car commuter EMU based on the JR East E231 series, introduced in 2002 for Sotetsu Main Line and Izumino Line services. Can also run on Fukutoshin, Hanzomon, Hibiya, Mita, Namboku, Tobu and Tokyu track. Manufacturer: Tokyu Car / JR East. C6",
+    "stats": {
+      "maxAcceleration": 0.833,
+      "maxDeceleration": 1.1,
+      "accelerationCurve": {
+        "a0": 0.833,
+        "a1": 0.829,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 33.0,
+      "maxSpeedLocalStation": 33.0,
+      "capacityPerCar": 337,
+      "seatsPerCar": 52,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 8,
+      "maxCars": 10,
+      "carsPerCarSet": 2,
+      "carCost": 3200000,
+      "trainWidth": 2.93,
+      "minStationLength": 160,
+      "maxStationLength": 210,
+      "baseTrackCost": 34000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 30,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#1F3A75",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [
+      "Tokyu Car",
+      "JR East"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MB-80",
+      "1067MI-75",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067ST-100",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-sotetsu-11000",
+    "name": "TYO Sotetsu 11000 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Sotetsu 11000 series 10-car commuter EMU based on the JR East E233 series, introduced in 2009 for Sotetsu Main Line and Izumino Line services. Can also run on Fukutoshin, Hanzomon, Hibiya, Mita, Namboku, Tobu and Tokyu track. Manufacturer: Tokyu Car / JR East. C6",
+    "stats": {
+      "maxAcceleration": 0.833,
+      "maxDeceleration": 1.33,
+      "accelerationCurve": {
+        "a0": 0.833,
+        "a1": 0.832,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 33.0,
+      "maxSpeedLocalStation": 33.0,
+      "capacityPerCar": 339,
+      "seatsPerCar": 51,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.0,
+      "minCars": 10,
+      "maxCars": 10,
+      "carsPerCarSet": 10,
+      "carCost": 3200000,
+      "trainWidth": 2.95,
+      "minStationLength": 200,
+      "maxStationLength": 210,
+      "baseTrackCost": 34000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 30,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#1F3A75",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [
+      "Tokyu Car",
+      "JR East"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MB-80",
+      "1067MI-75",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067ST-100",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-sotetsu-12000",
-    "name": "TYO Sotetsu 12000 1067JP/MH/ST",
-    "description": "Sotetsu 12000 series 10-car commuter EMU based on the JR East E233 series, introduced in 2019 for Sotetsu-JR through services to the Saikyo Line. Can also run on Hibiya Line track. Manufacturer: J-TREC. C6",
+    "name": "TYO Sotetsu 12000 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Sotetsu 12000 series 10-car commuter EMU based on the JR East E233 series, introduced in 2019 for Sotetsu-JR through services to the Saikyo Line. Can also run on Fukutoshin, Hanzomon, Hibiya, Mita, Namboku, Tobu and Tokyu track. Manufacturer: J-TREC. C6",
     "stats": {
       "maxAcceleration": 0.833,
       "maxDeceleration": 1.1,
@@ -9455,12 +13086,17 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.965,
       "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "turnaroundTimeSeconds": 60,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1F3A75",
@@ -9485,6 +13121,14 @@
       "1067JP-120",
       "1067JP-130",
       "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -9500,12 +13144,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-sotetsu-20000",
-    "name": "TYO Sotetsu 20000 1067JP/MB/MH/MI/MF/MZ/ST/TQ",
-    "description": "Sotetsu 20000 series 10-car commuter EMU, introduced in 2018 for Sotetsu-Tokyu through services via the Toyoko Line. Can also run on Hanzomon, Hibiya, Mita and Namboku Line track. Manufacturer: Hitachi. C7",
+    "name": "TYO Sotetsu 20000 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Sotetsu 20000 series 10-car commuter EMU, introduced in 2018 for Sotetsu-Tokyu through services via the Toyoko Line. Can also run on Hanzomon, Hibiya, Mita, Namboku and Tobu track. Manufacturer: Hitachi. C7",
     "stats": {
       "maxAcceleration": 0.833,
       "maxDeceleration": 1.1,
@@ -9546,7 +13191,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1F3A75",
@@ -9577,6 +13227,8 @@
       "1067ST-100",
       "1067TQ-80",
       "1067TQ-110",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -9592,12 +13244,13 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-sotetsu-21000",
-    "name": "TYO Sotetsu 21000 1067JP/MB/MH/MI/ST/TQ",
-    "description": "Sotetsu 21000 series 8-car variant of the 20000 series, introduced in 2021 for Sotetsu-Tokyu through services via the Meguro Line. Can also run on Hibiya Line track. Manufacturer: Hitachi. C7",
+    "name": "TYO Sotetsu 21000 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
+    "description": "Sotetsu 21000 series 8-car variant of the 20000 series, introduced in 2021 for Sotetsu-Tokyu through services via the Meguro Line. Can also run on Fukutoshin, Hanzomon, Hibiya and Tobu track. Manufacturer: Hitachi. C7",
     "stats": {
       "maxAcceleration": 0.833,
       "maxDeceleration": 1.1,
@@ -9638,7 +13291,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1F3A75",
@@ -9667,6 +13325,10 @@
       "1067ST-100",
       "1067TQ-80",
       "1067TQ-110",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067TB-100",
+      "1067TB-120",
       "1067JP/1435TK-60",
       "1067JP/1435TK-120",
       "1067JP/1435TK-160",
@@ -9682,7 +13344,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "tyo-enoden-2000",
@@ -9728,7 +13391,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 4.2,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00843D",

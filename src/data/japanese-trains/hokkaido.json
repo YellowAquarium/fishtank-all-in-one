@@ -43,7 +43,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 24,
       "crossoverSpeed": 6.7,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#7B6469",
@@ -82,7 +87,8 @@
       "minor": 999
     },
     "portalCost": 7000000,
-    "rampCost": 3500000
+    "rampCost": 3500000,
+    "invisible": "track"
   },
   {
     "id": "jrh-kiha150-dmu",
@@ -128,7 +134,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 24,
       "crossoverSpeed": 6.7,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -167,7 +178,8 @@
       "minor": 999
     },
     "portalCost": 7000000,
-    "rampCost": 3500000
+    "rampCost": 3500000,
+    "invisible": "track"
   },
   {
     "id": "jrh-721-emu",
@@ -213,7 +225,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 6.7,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -252,7 +269,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "jrh-733-emu",
@@ -298,7 +316,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 6.7,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -336,7 +359,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "jrh-737-emu",
@@ -382,7 +406,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 6.7,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -420,7 +449,8 @@
       "minor": 999
     },
     "portalCost": 10000000,
-    "rampCost": 5000000
+    "rampCost": 5000000,
+    "invisible": "track"
   },
   {
     "id": "jrh-789-limited-express",
@@ -466,7 +496,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 8.3,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#7B6469",
@@ -505,6 +540,7 @@
       "minor": 999
     },
     "portalCost": 11000000,
-    "rampCost": 5500000
+    "rampCost": 5500000,
+    "invisible": "track"
   }
 ]

@@ -581,6 +581,10 @@ export class OrmLayerManager {
     const settings = this.settings;
     const prepared = this.prepared;
     if (!map || !settings?.enabled || !prepared || !this.onMapKey || !this.store.isProxyReady()) return;
+    if (!this.store.tileLogEnabled()) {
+      this.tileErrors.length = 0;
+      return;
+    }
     try {
       const style = (map as any).style;
       const zoom = typeof (map as any).getZoom === 'function' ? Number((map as any).getZoom()).toFixed(1) : '?';

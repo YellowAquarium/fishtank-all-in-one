@@ -107,7 +107,7 @@ before(async () => {
 
   proxy = spawn(process.execPath, [path.join(root, 'proxy', 'proxy.js')], {
     cwd: root,
-    env: { ...process.env, PROXY_PORT: String(PROXY_PORT), ORM_UPSTREAM: `http://127.0.0.1:${UPSTREAM_PORT}`, OVERPASS_URL: `http://127.0.0.1:${UPSTREAM_PORT}/interpreter`, OPEN_OVERLAY_CACHE_DIR: fs.mkdtempSync(path.join(os.tmpdir(), 'open-overlay-test-')) },
+    env: { ...process.env, PROXY_PORT: String(PROXY_PORT), ORM_UPSTREAM: `http://127.0.0.1:${UPSTREAM_PORT}`, OVERPASS_URL: `http://127.0.0.1:${UPSTREAM_PORT}/interpreter`, OPEN_OVERLAY_CACHE_DIR: fs.mkdtempSync(path.join(os.tmpdir(), 'open-overlay-test-')), TILE_LOG: '1' },
     stdio: ['ignore', 'pipe', 'pipe'],
   });
   await new Promise<void>((resolve, reject) => {
@@ -149,7 +149,14 @@ test('style URLs are rewritten to stream through the proxy', async () => {
 
 test('TileJSON tile templates point at the proxy and keep the language', async () => {
   const tj = await (await fetch(`${PROXY}/orm/tilejson/railway_line_high,railway_text_km?lang=en`)).json();
-  assert.deepEqual(tj.tiles, [`${PROXY}/orm/tiles/railway_line_high,railway_text_km/{z}/{x}/{y}?lang=en&v=3`]);
+  assert.deepEqual(tj.tiles, [PROXY_PORT, PROXY_PORT + 2, PROXY_PORT + 3, PROXY_PORT + 4].map(
+    (port) => `http://127.0.0.1:${port}/orm/tiles/railway_line_high,railway_text_km/{z}/{x}/{y}?lang=en&v=3`,
+  ));
+  // Every extra port serves the same tiles.
+  const health = await (await fetch(`${PROXY}/health`)).json();
+  assert.deepEqual(health.tilePorts, [PROXY_PORT + 2, PROXY_PORT + 3, PROXY_PORT + 4]);
+  const viaExtra = await fetch(`http://127.0.0.1:${PROXY_PORT + 3}/orm/tiles/railway_line_high,railway_text_km/14/70/70`);
+  assert.equal(viaExtra.status, 200);
   assert.equal(tj.minzoom, 7);
   assert.ok(tj.attribution.includes('OpenRailwayMap'));
 });

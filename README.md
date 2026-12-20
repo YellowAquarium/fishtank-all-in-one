@@ -7,14 +7,14 @@ All Subway Builder mods I have created or contributed to, in one single download
 ## Included
 
 <details>
-<summary>Japanese Trains (v5.5.6)</summary>
+<summary>Japanese Trains (v5.7.4)</summary>
 
 A train pack containing Japanese trains, by [kaicardenas0618](https://github.com/kaicardenas0618) and YellowAquarium. Full train and track lists, the capacity formula and timing rules are in the original repo: https://github.com/kaicardenas0618/japanese-trains
 
 </details>
 
 <details>
-<summary>Singaporean Trains (v1.3.0)</summary>
+<summary>Singaporean Trains (v1.5.1)</summary>
 
 A train pack containing Singaporean MRT, LRT and RTS Link trains. Full train lists are in the original repo: https://github.com/YellowAquarium/singaporean-trains
 
@@ -53,7 +53,7 @@ Switch the Track Visualization map layer from the keyboard:
 </details>
 
 <details>
-<summary>Rise & Run (v1.1.0)</summary>
+<summary>Rise & Run (v1.1.1)</summary>
 
 Raise, lower or slope a stretch of existing track, live in game. Track either side of the stretch is ramped to meet it, at one constant grade that spills over into the next segments until it fits the grade limit. Open it with the trending-up button in the top toolbar.
 
@@ -81,14 +81,14 @@ While picking, clicks on the map go to Rise & Run only, so they never draw track
 - Heights are in metres, the unit the game stores, even when the game shows feet.
 - After an edit the game is refreshed so grade speed limits, speeds, stations and the simulation update. Nothing is built or charged.
 - The game's own Undo does not cover these edits; use the Undo in the panel.
-- Needs Subway Builder 1.8.4 or newer; tested against 1.8.4.
+- Needs Subway Builder 1.8.3 or newer; tested against 1.8.4.
 - The panel grows with its content, up to 900 px or the bottom of the screen. The game offers mods no way to resize floating panels, so Rise & Run sets the height of the panel's box directly; the size shown in the panel header is the game's own number and does not follow these changes.
 - `PICK_RADIUS_PX`, `PARALLEL_MAX_M`, `PARALLEL_MAX_ANGLE`, `PARALLEL_SAME_TYPE`, `MAX_RAMP_M`, `PANEL_MAX_HEIGHT` and `BUTTON_ICON` at the top of `src/features/rise-and-run.js` change the pick distance, the parallel track search, the longest ramp, the tallest the panel grows and the button icon.
 
 </details>
 
 <details>
-<summary>Open Overlay (v1.2.12)</summary>
+<summary>Open Overlay (v1.2.13)</summary>
 
 Streams the full OpenRailwayMap vector dataset (tracks, platforms, stations, signals, speeds, electrification, gauges, operators, routes and more) from [openrailwaymap.app](https://openrailwaymap.app), plus optional satellite imagery, onto the game map through a small local proxy. It is based on [Orbital Surveyor](https://github.com/BarKuperman/orbital-surveyor) by [BarKuperman](https://github.com/BarKuperman), whose local proxy streaming approach and satellite imagery it follows. Open the **Open Overlay** panel in game to switch it on. The full guide (panel sections, proxy settings, satellite providers, Google API key setup, fair use and troubleshooting) is in the original repo: https://github.com/YellowAquarium/open-overlay
 
@@ -101,7 +101,7 @@ Streams the full OpenRailwayMap vector dataset (tracks, platforms, stations, sig
   The proxy then runs in the background and stops by itself when the game closes. Its log goes to `logs/proxy.log` in the mod folder.
 - **Start it by hand.** Double-click `start-proxy-windows.cmd`, `start-proxy-macos.command` or `start-proxy-linux.sh` and leave the window open while you play (on macOS/Linux you may need `chmod +x` first).
 
-The proxy listens on `http://127.0.0.1:8788`. Copy `.env.example` to `.env` next to `proxy.js` to change its settings.
+The proxy listens on `http://127.0.0.1:8788`; ports 8790 to 8792 serve the same tiles again, so the game can download more of them at once. Copy `.env.example` to `.env` next to `proxy.js` to change its settings.
 
 **Shortcuts:** Ctrl+T turns the railway overlay on or off, and Ctrl+M the satellite imagery (not while typing in a text box).
 
@@ -135,11 +135,16 @@ Both apps contain code from EJ Fox's Metro Savefile Doctor, which is MIT license
 Besides the trains and the overlay, the mod changes these game settings:
 
 - Delay recovery: late trains can cut their dwell time to half
+- Platform width: platform width no longer affects dwell time (exponent 0.4 to 0)
 - Maximum station grade: 2.5%
 - Route bullets: the route bullet display limit at stations is uncapped
 - Snapping: a toolbar button toggles 10x snapping strength, or hold Alt to apply it while held (10 px to 100 px)
 - Waiting: waiting between trains is no longer weighted above riding time for passenger route choice (wait multiplier 1.37 to 1)
 - Departure shift: leaving later than requested no longer counts against a route for passenger route choice (departure shift multiplier 0.4 to 0)
+- In-station transfers: stations within 1000 m of each other count as one complex (game default 300 m), and walking passages between them have no level change time (20 s to 0)
+- Walking speed: pedestrians walk at 1.7 m/s (game default 1.5 m/s)
+- Steep slopes: steep grades no longer slow trains below their top speed (game 1.8.6 and later; ignored by earlier versions)
+- Terminal hold limit: trains held at a terminus for headway regulation wait at most 90 s on top of their stop and turnaround time (game default 600 s)
 - Layer hotkeys: Ctrl+1 to Ctrl+5 switch the track visualisation map layer
 - Station naming: new stations are named after the nearest real station (Open Overlay; on by default)
 - Track elevation editing: the Rise & Run panel raises, lowers or slopes a stretch of existing track

@@ -115,3 +115,55 @@ test('the proxy keeps railway tiles on disk and serves them when openrailwaymap.
     second.kill('SIGTERM');
   }
 });
+
+test('out-of-date saved railway tiles are shown at once and refreshed in the background', async () => {
+  const cacheDir = tempDir();
+  const UPSTREAM_PORT = 18941;
+  let version = 1;
+  const upstream = http.createServer((req, res) => {
+    // A slow server, like openrailwaymap.app seen from far away.
+    setTimeout(() => {
+      res.writeHead(200, { 'content-type': 'application/x-protobuf' });
+      res.end(Buffer.from([9, 8, version]));
+    }, version === 1 ? 0 : 1500);
+  });
+  await new Promise<void>((resolve) => upstream.listen(UPSTREAM_PORT, '127.0.0.1', resolve));
+  const start = (port: number): Promise<ChildProcess> => new Promise((resolve, reject) => {
+    const child = spawn(process.execPath, [path.join(root, 'proxy', 'proxy.js')], {
+      cwd: root,
+      // Saved tiles count as out of date after about 1 s.
+      env: { ...process.env, PROXY_PORT: String(port), PROXY_TILE_PORTS: '0', ORM_UPSTREAM: `http://127.0.0.1:${UPSTREAM_PORT}`, OPEN_OVERLAY_CACHE_DIR: cacheDir, ORM_DISK_REFRESH_DAYS: '0.00001' },
+      stdio: ['ignore', 'pipe', 'pipe'],
+    });
+    child.stdout!.on('data', (chunk) => { if (String(chunk).includes('listening')) resolve(child); });
+    child.on('exit', (code) => reject(new Error(`proxy exited ${code}`)));
+  });
+  const tileUrl = (port: number) => `http://127.0.0.1:${port}/orm/tiles/railway_line_high,railway_text_km/14/5/6`;
+  const bytes = async (response: Response) => [...new Uint8Array(await response.arrayBuffer())];
+
+  const first = await start(18942);
+  try {
+    assert.deepEqual(await bytes(await fetch(tileUrl(18942))), [9, 8, 1]);
+    await wait(300);
+  } finally {
+    first.kill('SIGTERM');
+    await wait(300);
+  }
+
+  await wait(1200); // the saved copy is now out of date
+  version = 2;
+  const second = await start(18942);
+  try {
+    const startedAt = Date.now();
+    const response = await fetch(tileUrl(18942));
+    assert.deepEqual(await bytes(response), [9, 8, 1]);
+    assert.ok(Date.now() - startedAt < 700, 'the saved copy should not wait for the server');
+    await wait(2500);
+    const health = await (await fetch('http://127.0.0.1:18942/health')).json();
+    assert.equal(health.backgroundRefreshes.done, 1);
+    assert.deepEqual(await bytes(await fetch(tileUrl(18942))), [9, 8, 2]);
+  } finally {
+    second.kill('SIGTERM');
+    await new Promise<void>((resolve) => upstream.close(() => resolve()));
+  }
+});

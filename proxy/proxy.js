@@ -52,7 +52,7 @@ const LOG_MAX_BYTES = 1024 * 1024;
 // Diagnostics: one line per railway tile served, plus the mod's reports of what the map did with them.
 const TILE_LOG_PATH = path.join(__dirname, 'logs', 'tiles.log');
 const TILE_LOG_MAX_BYTES = 8 * 1024 * 1024;
-const TILE_LOG = process.env.TILE_LOG !== '0';
+const TILE_LOG = process.env.TILE_LOG === '1';
 // Bumped when the tiles the proxy sends change format, so the game's own browser cache can't keep
 // showing tiles from an older version.
 const TILE_URL_VERSION = '3';
@@ -61,6 +61,11 @@ let lastRequestAt = 0;
 const PORT = Number.parseInt(process.env.PROXY_PORT || '8788', 10);
 const HOST = process.env.PROXY_HOST || '127.0.0.1';
 const STATUS_PORT = Number.parseInt(process.env.PROXY_STATUS_PORT || String(PORT + 1), 10);
+// Extra ports that serve exactly the same tiles. The game opens at most 6 connections per
+// address, so spreading tiles over a few ports lets it download several times as many at once.
+const TILE_PORT_COUNT = clampNumber(Number.parseInt(process.env.PROXY_TILE_PORTS || '3', 10), 0, 8, 3);
+const TILE_PORTS = Array.from({ length: TILE_PORT_COUNT }, (_, i) => STATUS_PORT + 1 + i);
+const listeningTilePorts = new Set();
 const UPSTREAM = (process.env.ORM_UPSTREAM || 'https://openrailwaymap.app').replace(/\/+$/, '');
 // OpenRailwayMap's usage policy requires an honest User-Agent for non-browser clients.
 // OpenStreetMap's tile policy also asks for a way to contact the app's maintainer.
@@ -238,6 +243,15 @@ server.on('error', (error) => {
   setTimeout(() => process.exit(1), 200);
 });
 
+const tileServers = TILE_PORTS.map((port) => {
+  const tileServer = http.createServer(requestHandler);
+  tileServer.on('listening', () => listeningTilePorts.add(port));
+  tileServer.on('error', (error) => {
+    log(`Extra tile port ${port} unavailable (${error.code || error.message}); tiles will use the other ports.`);
+  });
+  return { port, tileServer };
+});
+
 statusServer.on('error', (error) => {
   log(`Status port ${STATUS_PORT} unavailable (${error.code || error.message}); the mod will check the main port instead.`);
 });
@@ -270,7 +284,8 @@ async function handlePortTaken() {
 
 server.on('listening', () => {
   statusServer.listen(STATUS_PORT, HOST);
-  log(`Open Overlay proxy v${VERSION} listening at http://${HOST}:${PORT} (status port ${STATUS_PORT})`);
+  for (const { port, tileServer } of tileServers) tileServer.listen(port, HOST);
+  log(`Open Overlay proxy v${VERSION} listening at http://${HOST}:${PORT} (status port ${STATUS_PORT}${TILE_PORTS.length ? `, extra tile ports ${TILE_PORTS.join(', ')}` : ''})`);
   log(`Streaming from ${UPSTREAM} (cache ${CACHE_MB} MB, ${MAX_CONCURRENT_UPSTREAM} parallel upstream requests, Referer ${REFERER})`);
   log(`Disk cache in ${DISK_CACHE_DIR}: OpenRailwayMap ${formatBytes(ormDisk.totalBytes)} / ${ORM_DISK_CACHE_GB} GB, Google (keyless) ${formatBytes(googleKeylessDisk.totalBytes)} / ${GOOGLE_KEYLESS_DISK_CACHE_GB} GB`);
   log(`Satellite providers: ${SATELLITE_PROVIDERS.map((p) => `${p.id}${isSatelliteConfigured(p) ? '' : ` (needs ${p.requires})`}`).join(', ')}`);
@@ -553,7 +568,7 @@ async function handleRequest(request, response) {
     }
     const text = await readText(request, 64 * 1024);
     tileStats.clientReports += 1;
-    if (text) tileLog(`game ${text.replace(/[\r\n]+/g, ' | ')}`);
+    if (text && TILE_LOG) tileLog(`game ${text.replace(/[\r\n]+/g, ' | ')}`);
     response.writeHead(204, { 'cache-control': 'no-store' });
     response.end();
     return;
@@ -645,6 +660,7 @@ async function handleRequest(request, response) {
     const tileOptions = {
       disk: ormDisk,
       diskFreshMs: ORM_DISK_REFRESH_DAYS * 86400000,
+      refreshInBackground: true,
       cacheKey: `mvt2:${upstreamUrl}`,
       transform: mltTileToMvt,
       validate: isMvtResponse,
@@ -901,9 +917,16 @@ function rewriteTileJson(tileJson, name, lang, base) {
   const query = `?${lang ? `lang=${encodeURIComponent(lang)}&` : ''}v=${TILE_URL_VERSION}`;
   return {
     ...tileJson,
-    tiles: [`${base}/orm/tiles/${name}/{z}/{x}/{y}${query}`],
+    tiles: tileBases(base).map((tileBase) => `${tileBase}/orm/tiles/${name}/{z}/{x}/{y}${query}`),
     attribution: tileJson.attribution || '<a href="https://openrailwaymap.app" target="_blank">OpenRailwayMap</a> &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap contributors</a>',
   };
+}
+
+/** The main address plus the extra tile ports that are up, e.g. http://127.0.0.1:8790. */
+function tileBases(base) {
+  const match = base.match(/^(https?:\/\/[^/]+?):(\d+)$/);
+  if (!match || Number(match[2]) !== PORT) return [base];
+  return [base, ...TILE_PORTS.filter((port) => listeningTilePorts.has(port)).map((port) => `${match[1]}:${port}`)];
 }
 
 function resolvePublicBase(request) {
@@ -938,6 +961,13 @@ async function fetchCached(url, ttl, category, options = {}) {
         const fresh = !options.diskFreshMs || Date.now() - stored.storedAt < options.diskFreshMs;
         if (fresh) {
           store.set(key, entry, entry.body.length + 256);
+          return entry;
+        }
+        if (options.refreshInBackground) {
+          // Out of date, but still good enough to show: serve it now and fetch the new copy
+          // when the connection has nothing more urgent to do.
+          store.set(key, entry, entry.body.length + 256);
+          scheduleBackgroundRefresh(key, url, ttl, category, options);
           return entry;
         }
         stale = entry;
@@ -1035,6 +1065,63 @@ async function fetchUpstream(url, headers) {
   }
 }
 
+// --------------------------------------------------------------------------
+// Background refreshes of out-of-date saved tiles
+// --------------------------------------------------------------------------
+
+const backgroundQueue = [];
+const backgroundQueued = new Set();
+let backgroundActive = 0;
+const backgroundStats = { done: 0 };
+const MAX_BACKGROUND = 2;
+const MAX_BACKGROUND_QUEUE = 2000;
+
+function scheduleBackgroundRefresh(key, url, ttl, category, options) {
+  if (backgroundQueued.has(key)) return;
+  if (backgroundQueue.length >= MAX_BACKGROUND_QUEUE) {
+    // Too far behind: forget the oldest; they'll be scheduled again when next shown.
+    backgroundQueued.delete(backgroundQueue.shift().key);
+  }
+  backgroundQueued.add(key);
+  backgroundQueue.push({ key, url, ttl, category, options });
+  // Next turn: the request that found the out-of-date copy must finish first.
+  setImmediate(pumpBackground);
+}
+
+function pumpBackground() {
+  // Only when nothing the game is waiting for is queued.
+  while (backgroundActive < MAX_BACKGROUND && backgroundQueue.length && upstreamQueue.length === 0 && upstreamActive < MAX_CONCURRENT_UPSTREAM) {
+    const job = backgroundQueue.pop(); // newest first, like the main queue
+    backgroundActive += 1;
+    refreshNow(job)
+      .catch(() => undefined)
+      .finally(() => {
+        backgroundActive -= 1;
+        backgroundQueued.delete(job.key);
+        backgroundStats.done += 1;
+        pumpBackground();
+      });
+  }
+}
+
+async function refreshNow({ key, url, ttl, category, options }) {
+  if (inflight.has(key)) return;
+  const store = options.cacheStore || cache;
+  let result = await withUpstreamSlot(() => fetchUpstream(url, options.headers));
+  if (options.transform && result.status >= 200 && result.status < 300) {
+    try {
+      result = options.transform(result);
+    } catch {
+      return; // keep the saved copy
+    }
+  }
+  const ok = (result.status >= 200 && result.status < 300) || result.status === 404;
+  if (!ok) return; // keep the saved copy
+  if (result.status < 300 && options.validate && !options.validate(result)) return;
+  store.set(key, { ...result, expiresAt: Date.now() + ttl }, result.body.length + 256);
+  if (options.disk) await options.disk.set(key, { status: result.status, contentType: result.contentType, body: result.body });
+}
+
 function withUpstreamSlot(task) {
   return new Promise((resolve, reject) => {
     const run = () => {
@@ -1047,6 +1134,7 @@ function withUpstreamSlot(task) {
           // Newest first: tiles for the view on screen now beat ones for views already left.
           const next = upstreamQueue.pop();
           if (next) next();
+          else pumpBackground();
         });
     };
     if (upstreamActive < MAX_CONCURRENT_UPSTREAM) run();
@@ -1237,6 +1325,8 @@ function buildHealth() {
     unreadableTiles: tileStats.unreadable,
     clientReports: tileStats.clientReports,
     tileLog: TILE_LOG ? TILE_LOG_PATH : null,
+    tilePorts: TILE_PORTS.filter((port) => listeningTilePorts.has(port)),
+    backgroundRefreshes: { done: backgroundStats.done, queued: backgroundQueue.length + backgroundActive },
     cache: cache.stats(),
     satelliteCache: satelliteCache.stats(),
     diskCacheDir: DISK_CACHE_DIR,

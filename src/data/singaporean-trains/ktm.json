@@ -37,8 +37,8 @@
       "minStationTurnRadius": 700,
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.8,
-      "stopTimeSeconds": 35,
-      "turnaroundTimeSeconds": 85,
+      "stopTimeSeconds": 60,
+      "turnaroundTimeSeconds": 180,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 24,
@@ -62,6 +62,7 @@
     "compatibleTrackTypes": [
       "1000KT-120"
     ],
+    "invisible": "track",
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 280000,
     "gradeCrossingMaintenancePerYear": 8000,
@@ -113,7 +114,7 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.8,
       "stopTimeSeconds": 60,
-      "turnaroundTimeSeconds": 70,
+      "turnaroundTimeSeconds": 180,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 8,
@@ -138,6 +139,7 @@
     "compatibleTrackTypes": [
       "1000KT-120"
     ],
+    "invisible": "track",
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
     "gradeCrossingMaintenancePerYear": 9000,
@@ -189,7 +191,7 @@
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.8,
       "stopTimeSeconds": 60,
-      "turnaroundTimeSeconds": 70,
+      "turnaroundTimeSeconds": 180,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 8,
@@ -214,6 +216,7 @@
     "compatibleTrackTypes": [
       "1000KT-120"
     ],
+    "invisible": "track",
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
     "gradeCrossingMaintenancePerYear": 9000,
@@ -257,8 +260,8 @@
       "minStationTurnRadius": 700,
       "maxSlopePercentage": 3.5,
       "parallelTrackSpacing": 1.8,
-      "stopTimeSeconds": 30,
-      "turnaroundTimeSeconds": 90,
+      "stopTimeSeconds": 60,
+      "turnaroundTimeSeconds": 180,
       "trackMaintenanceCostPerMeter": 0,
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
@@ -278,6 +281,7 @@
     },
     "Manufacturer": [],
     "compatibleTrackTypes": [],
+    "invisible": "train",
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
     "gradeCrossingMaintenancePerYear": 8000,

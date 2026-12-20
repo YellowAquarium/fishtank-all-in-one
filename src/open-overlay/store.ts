@@ -22,6 +22,8 @@ export type ProxyHealth = {
   diskCache?: Record<string, DiskCacheStats>;
   diskCacheDir?: string;
   satelliteProviders?: SatelliteProvider[];
+  tileLog?: string | null;
+  tilePorts?: number[];
 };
 
 export type DiskCacheStats = {
@@ -147,6 +149,19 @@ export class OverlayStore {
 
   getSettings(): OverlaySettings {
     return this.settings;
+  }
+
+  /** The proxy address plus its extra tile ports, so the game can download more tiles at once. */
+  tileBases(base: string): string[] {
+    const ports = this.proxyHealth?.tilePorts ?? [];
+    const match = base.match(/^(https?:\/\/[^/]+?):(\d+)$/);
+    if (!match || !ports.length) return [base];
+    return [base, ...ports.map((port) => `${match[1]}:${port}`)];
+  }
+
+  /** Whether the proxy keeps the diagnostic tile log (TILE_LOG=1 in .env). */
+  tileLogEnabled(): boolean {
+    return Boolean(this.proxyHealth?.tileLog);
   }
 
   isProxyReady(): boolean {

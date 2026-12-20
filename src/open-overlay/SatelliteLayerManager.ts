@@ -85,8 +85,8 @@ export class SatelliteLayerManager {
     return provider;
   }
 
-  private tileUrl(provider: SatelliteProvider, settings: OverlaySettings): string {
-    return `${settings.proxyBaseUrl}/sat/${provider.id}/{z}/{x}/{y}`;
+  private tileUrls(provider: SatelliteProvider, settings: OverlaySettings): string[] {
+    return this.store.tileBases(settings.proxyBaseUrl).map((base) => `${base}/sat/${provider.id}/{z}/{x}/{y}`);
   }
 
   private sync(): void {
@@ -108,15 +108,15 @@ export class SatelliteLayerManager {
       return;
     }
 
-    const tileUrl = this.tileUrl(provider, settings);
-    const key = `${tileUrl}|${provider.tileSize}|${provider.maxZoom}`;
+    const tileUrls = this.tileUrls(provider, settings);
+    const key = `${tileUrls.join(',')}|${provider.tileSize}|${provider.maxZoom}`;
     if (this.sourceKey !== key) this.remove();
 
     try {
       if (!map.getSource(SOURCE_ID)) {
         map.addSource(SOURCE_ID, {
           type: 'raster',
-          tiles: [tileUrl],
+          tiles: tileUrls,
           tileSize: provider.tileSize,
           maxzoom: provider.maxZoom,
         });

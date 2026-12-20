@@ -107,6 +107,8 @@ export interface TrainTypeStats {
   minStationTurnRadius: number;
   /** Maximum slope/grade percentage. */
   maxSlopePercentage: number;
+  /** Game 1.8.6+: speed shares (0 to 1] applied on gentle, moderate and steep grades; 1 removes the step. Ignored by earlier versions. */
+  slopeSpeedFactors?: { gentle: number; moderate: number; steep: number };
   /** Spacing between parallel tracks (meters). */
   parallelTrackSpacing: number;
   /** Station dwell/stop time (seconds). */
@@ -150,6 +152,15 @@ export interface TrainTypeConfig {
   compatibleTrackTypes: string[];
   /** Visual appearance settings */
   appearance: TrainTypeAppearance;
+
+  /**
+   * Hide this train type from the game's pickers (game 1.8 and newer).
+   *
+   * - `'track'`: hide only the type's own track from the construction track picker and the track types key.
+   * - `'train'`: hide only the train from the train pickers.
+   * - `true`: hide both.
+   */
+  invisible?: boolean | 'track' | 'train';
 
   /** Cost multipliers for each elevation type */
   elevationMultipliers?: Partial<Record<TrainElevationType, number>>;

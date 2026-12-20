@@ -1,5 +1,5 @@
 /**
- * Rise & Run 1.1.0 for Subway Builder, packaged into Fishtank All-in-One.
+ * Rise & Run 1.1.1 for Subway Builder, packaged into Fishtank All-in-One.
  * Changed from the standalone mod only so that it is started by initRiseAndRun() instead of running itself.
  * Raise, lower or slope a stretch of existing track live, with ramps that spill over into the
  * neighbouring track at one constant grade until they fit the grade limit.
