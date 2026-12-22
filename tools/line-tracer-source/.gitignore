@@ -1,0 +1,7 @@
+node_modules/
+dist-engine/
+src-tauri/target/
+src-tauri/gen/
+engine/node.exe
+*.metro
+*.metro.writing

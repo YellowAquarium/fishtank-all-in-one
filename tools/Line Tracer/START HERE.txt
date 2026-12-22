@@ -1,0 +1,86 @@
+LINE TRACER 1.7.0: START HERE
+
+Line Tracer builds real railway lines into your Subway Builder saves. It takes the
+tracks, stations and platforms from OpenStreetMap, a free map of the world.
+This page gets you from nothing to your first line. README.txt covers everything else.
+
+
+WHAT YOU NEED
+- Windows 10 or 11, 64-bit.
+- Subway Builder, with a save of the city you want to build in. A new, empty save is fine.
+- An internet connection, to get the map data.
+- Nothing else to install. If the window doesn't open, see PROBLEMS below.
+
+
+1. INSTALL
+   a. Right-click the zip, choose "Extract All", and pick a folder you can find again.
+      Don't run the program from inside the zip.
+   b. Keep everything together. Line Tracer.exe needs WebView2Loader.dll and the "engine"
+      folder beside it.
+   c. Double-click "Line Tracer.exe".
+   Windows may say "Windows protected your PC", because the program isn't signed. If you
+   downloaded it from https://github.com/YellowAquarium/line-tracer/releases, choose
+   "More info", then "Run anyway".
+
+
+2. FIND YOUR SAVES
+   In Subway Builder, open Settings, find "Save Folder" and press "Open". The .metro files
+   there are your saves. Make a copy of any save you care about first.
+
+
+3. BUILD YOUR FIRST LINE
+   Start with one line in a small area. The numbers match the sections in the window.
+
+   Section 1, Base save
+      Press "Open .metro..." and pick a save of the city the line is in. Then choose to
+      make a new save with only this line, or to add the line to that save.
+
+   Section 2, Railway data
+      a. Press "Copy query".
+      b. Open https://overpass-turbo.eu in your browser.
+      c. Delete the text on the left, then paste (Ctrl+V).
+      d. Move and zoom the map until it shows only the area you want.
+      e. Press Export, then download "raw OSM data". There's no need to press Run.
+      f. Back in Line Tracer, press "Open Overpass export..." and pick that file.
+
+   Section 3, Line and stations
+      Choose "One line", pick the route, then its first and last station.
+      Press "Plan line". The preview on the right shows what will be built.
+
+   Sections 4 and 5
+      Station names, station lengths, bridges and tunnels. You can leave these alone.
+
+   Section 6, Write
+      Type a name for the save, press "Save as..." and save it in your saves folder.
+
+   Your original save isn't changed unless you save over it, so use a new file name.
+
+
+4. PLAY
+   Start Subway Builder and load the new save. Line Tracer builds track and stations only:
+   draw the routes and buy the trains in the game.
+
+
+5. NEXT: A WHOLE NETWORK
+   In section 3, choose "Every line in the data" to build every line in the area at once.
+   Real corridors are complicated, so look through "Check these" afterwards. It lists the
+   places that may need tidying by hand, with their coordinates.
+
+
+PROBLEMS
+- The window doesn't open: install Microsoft's free "WebView2 Runtime" (the Evergreen
+  version) from https://developer.microsoft.com/microsoft-edge/webview2/. Most PCs have it.
+- "The tracing engine is missing": the "engine" folder isn't beside Line Tracer.exe.
+  Extract the whole zip again.
+- Overpass is busy or times out: wait a minute, or choose a smaller area.
+- The line you want isn't listed: move the map so the area covers it, then export again.
+- It's slow or runs out of memory: use a smaller area or fewer lines.
+- Anything else: https://github.com/YellowAquarium/line-tracer/issues
+
+
+CREDITS AND LICENCES
+- Line Tracer is by YellowAquarium, under the MIT licence (LICENSE.txt).
+- Map data is from OpenStreetMap contributors, under the Open Database Licence:
+  https://www.openstreetmap.org/copyright
+- engine\node.exe is the official Node.js 22.24.0. Its licence is engine\node-LICENSE.txt.
+- Line Tracer is a fan-made tool. It isn't made by the developers of Subway Builder.

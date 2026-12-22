@@ -51,6 +51,8 @@ export default defineConfig({
         // Windows apps that work on saves outside the game; the game ignores this folder.
         { src: 'tools/Metro Savefile Doctor/*', dest: 'tools/Metro Savefile Doctor' },
         { src: 'tools/Line Tracer/*', dest: 'tools/Line Tracer' },
+        // engine/node.exe is not in the repo (87 MB); it is copied from a local copy of the Line Tracer release when present.
+        { src: 'tools/Line Tracer/engine/*', dest: 'tools/Line Tracer/engine' },
       ],
     }),
   ],

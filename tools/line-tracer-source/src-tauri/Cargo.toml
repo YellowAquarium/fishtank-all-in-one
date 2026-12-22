@@ -1,0 +1,29 @@
+[package]
+name = "line-tracer"
+version = "1.7.0"
+description = "Line Tracer: builds real railway lines into Subway Builder saves"
+edition = "2021"
+
+[[bin]]
+name = "line-tracer"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_System_SystemInformation"] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+strip = true

@@ -6,3 +6,4 @@ debug/
 .claude/proxy/logs/
 logs/
 .env
+tools/Line Tracer/engine/node.exe

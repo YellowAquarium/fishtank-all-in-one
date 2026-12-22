@@ -7,7 +7,7 @@ All Subway Builder mods I have created or contributed to, in one single download
 ## Included
 
 <details>
-<summary>Japanese Trains (v5.7.4)</summary>
+<summary>Japanese Trains (v5.7.5)</summary>
 
 A train pack containing Japanese trains, by [kaicardenas0618](https://github.com/kaicardenas0618) and YellowAquarium. Full train and track lists, the capacity formula and timing rules are in the original repo: https://github.com/kaicardenas0618/japanese-trains
 
@@ -124,9 +124,11 @@ Railway data © [OpenRailwayMap](https://openrailwaymap.app) and © [OpenStreetM
 Two Windows apps for working on Subway Builder saves outside the game. They are in the `tools` folder; the game ignores that folder. Keep each app's three files together in its own folder, and see its `README.txt` for the full guide.
 
 - **Metro Savefile Doctor (v1.7.0):** opens a `.metro` save to check and edit it. Shortcuts reset a save (remove running trains, set the clock to 0, clear the track-edit popup) and take routes out of a save and put them back into a newer version of it. Stations, routes and tracks export to CSV, and an editable CSV lets you change names, fares, owned trains and more in a spreadsheet and import them back. A modified version of ejfox's [Metro Savefile Doctor](https://github.com/ejfox/metro-savefile-doctor).
-- **Line Tracer (v1.4.0):** builds real railway lines from OpenStreetMap data into a save, either as a new save with only the line or added to an existing save: stations, bridges and tunnels, level crossings and junctions, one line or every line in the data. Its source is in `tools/line-tracer-source`.
+- **Line Tracer (v1.7.0):** builds real railway lines from OpenStreetMap data into a save, either as a new save with only the lines or added to an existing save: stations and platforms, shared multi-track corridors, bridges and tunnels, level crossings and junctions, one line or every line in the data. Keep the `engine` folder next to `Line Tracer.exe`; start with `START HERE.txt`. Its source is in `tools/line-tracer-source`.
 
 Windows may show a SmartScreen warning because the apps are not signed: choose *More info*, then *Run anyway*.
+
+Line Tracer's `engine/node.exe` (87 MB) is only in the release zip, not in this repository. To build the release yourself, copy it from the [Line Tracer release](https://github.com/YellowAquarium/line-tracer/releases) into `tools/Line Tracer/engine` first.
 
 Both apps contain code from EJ Fox's Metro Savefile Doctor, which is MIT licensed; its licence notice is in `LICENSE-metro-savefile-doctor.txt` in each app's folder and in `tools/line-tracer-source`.
 
