@@ -1,4 +1,4 @@
-Metro Savefile Doctor 1.7.0 (with shortcuts)
+Metro Savefile Doctor 1.9.0 (with shortcuts)
 =============================================
 
 Keep these three files together in one folder and run "Metro Savefile Doctor.exe":
@@ -33,6 +33,52 @@ RESTORE ROUTES
   removed. If anything else is missing (deleted track, a removed station), it
   lists the problems and changes nothing; RESTORE ANYWAY is there if you
   really want it.
+
+SIMPLIFY TRACK
+  Makes the built track lighter without changing how it runs:
+  * Points: drops points along running track that the line doesn't need,
+    keeping every line within 0.5 m of where it was. Track ends never move.
+  * Pieces: joins consecutive running track pieces into one where nothing sits
+    between them. A join stays where there is a junction or other track, a
+    station or crossover, a change of track type, lane layout or slope, a
+    height step, a signal block boundary, or where the joined piece would be
+    over 995 m (the game allows 1000 m).
+  Curve data and speed limits are kept as the game made them. Routes, signals
+  and running trains are moved onto the new pieces. The result is checked
+  before it replaces the loaded save, and nothing changes if the check fails.
+  Not available while the track-edit popup is open.
+
+3D WORLD
+  CONVERT TO 3D WORLD turns the loaded 2D save into a 3D World (beta) save.
+  In 2D, a track's height is measured from the street. In 3D it is metres
+  above sea level, so every track is fitted to the real ground:
+  * Tunnels stay under the street and viaducts stay above it.
+  * Tracks that cross keep their order and clearance.
+  * Platforms keep the slope they had, normally level.
+  * Track stays within its type's maximum grade. In mountains that means deep
+    tunnels and high viaducts, as on the real railway.
+  How to use it:
+  1. Load the save. The CITY MAP list shows the game's built-in cities near
+     your network, nearest first.
+  2. Press CONVERT TO 3D WORLD. It downloads the terrain (about 18 MB for
+     tky_r), then takes about a minute for a very large save.
+  3. Read the result. "Check these" lists places that could not be fitted
+     fully, with coordinates; COPY FULL REPORT copies the whole list.
+  4. Press SAVE AS. The new save is named with _3d at the end. Your 2D file is
+     not touched: after converting, saving always asks for a new file.
+  Good to know:
+  * Needs an internet connection.
+  * The game only allows 3D on its built-in cities. A save from a mod map is
+    moved to the built-in city you pick. Track outside that city's area is
+    converted too, but the game may not show terrain or streets there.
+  * Running trains are removed and the track-edit popup is cleared. Routes,
+    stations, signals, schedules and money stay the same.
+  * It cannot be turned back into a 2D save, so keep the original.
+  * Track types from mods are kept within 3.5%, or the steepest grade that
+    type already has in the save. Mods must still be installed in the game.
+  * 3D World is an experimental part of the game (checked with 1.8.9), so a
+    game update may change it.
+  Terrain: Mapterhorn, https://mapterhorn.com/attribution
 
 After each shortcut a check line shows missing track, path gaps, missing
 signals and stuck signal holds; all zeros means the save is consistent.
@@ -118,6 +164,18 @@ different mode, change it in the game first.
 
 All CSV files are UTF-8 marked for Excel, so Japanese and other non-Latin
 names display correctly.
+
+
+CHANGES IN 1.9.0
+----------------
+
+  * New: CONVERT TO 3D WORLD, for turning 2D saves into 3D World saves.
+
+
+CHANGES IN 1.8.0
+----------------
+
+  * SIMPLIFY TRACK: fewer points (within 0.5 m) and fewer track pieces.
 
 
 CHANGES IN 1.7.0

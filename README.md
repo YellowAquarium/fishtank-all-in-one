@@ -123,14 +123,24 @@ Railway data © [OpenRailwayMap](https://openrailwaymap.app) and © [OpenStreetM
 
 Two Windows apps for working on Subway Builder saves outside the game. They are in the `tools` folder; the game ignores that folder. Keep each app's three files together in its own folder, and see its `README.txt` for the full guide.
 
-- **Metro Savefile Doctor (v1.7.0):** opens a `.metro` save to check and edit it. Shortcuts reset a save (remove running trains, set the clock to 0, clear the track-edit popup) and take routes out of a save and put them back into a newer version of it. Stations, routes and tracks export to CSV, and an editable CSV lets you change names, fares, owned trains and more in a spreadsheet and import them back. A modified version of ejfox's [Metro Savefile Doctor](https://github.com/ejfox/metro-savefile-doctor).
+- **Metro Savefile Doctor (v1.9.0):** opens a `.metro` save to check and edit it. Shortcuts reset a save (remove running trains, set the clock to 0, clear the track-edit popup) and take routes out of a save and put them back into a newer version of it. Stations, routes and tracks export to CSV, and an editable CSV lets you change names, fares, owned trains and more in a spreadsheet and import them back. It can also make track lighter without changing how it runs, and turn a 2D save into a 3D World save. A modified version of ejfox's [Metro Savefile Doctor](https://github.com/ejfox/metro-savefile-doctor); its source is in `tools/metro-savefile-doctor-source`.
 - **Line Tracer (v1.7.0):** builds real railway lines from OpenStreetMap data into a save, either as a new save with only the lines or added to an existing save: stations and platforms, shared multi-track corridors, bridges and tunnels, level crossings and junctions, one line or every line in the data. Keep the `engine` folder next to `Line Tracer.exe`; start with `START HERE.txt`. Its source is in `tools/line-tracer-source`.
 
 Windows may show a SmartScreen warning because the apps are not signed: choose *More info*, then *Run anyway*.
 
 Line Tracer's `engine/node.exe` (87 MB) is only in the release zip, not in this repository. To build the release yourself, copy it from the [Line Tracer release](https://github.com/YellowAquarium/line-tracer/releases) into `tools/Line Tracer/engine` first.
 
-Both apps contain code from EJ Fox's Metro Savefile Doctor, which is MIT licensed; its licence notice is in `LICENSE-metro-savefile-doctor.txt` in each app's folder and in `tools/line-tracer-source`.
+Both apps contain code from EJ Fox's Metro Savefile Doctor, which is MIT licensed; its licence notice is in `LICENSE-metro-savefile-doctor.txt` in each app's folder, in `tools/line-tracer-source` and in `tools/metro-savefile-doctor-source`.
+
+### Metro Savefile Doctor source
+
+`tools/metro-savefile-doctor-source` is the source of the modified Metro Savefile Doctor. It is in this repository only, not in the release zip.
+
+- `web/`: the app's window. `convert3d.js` is the 2D to 3D World conversion, `panel3d.js` is its section in the app, and `main.js` holds everything else.
+- `src-tauri/`: the Windows app around it (Tauri 2, Rust).
+- `test/`: runs the 3D conversion outside the app.
+
+`main.js` is the compiled window code of version 1.8.0, formatted for reading, because the original source of the earlier changes was not kept; everything new since 1.9.0 is normal source. To build it, see the `README.md` in that folder. EJ Fox's original source is at [ejfox/metro-savefile-doctor](https://github.com/ejfox/metro-savefile-doctor).
 
 ## Game changes
 
@@ -173,7 +183,7 @@ pnpm build
 | `src/features/rise-and-run.js` | Rise & Run |
 | `src/open-overlay/` | Open Overlay mod code |
 | `proxy/` | Open Overlay proxy, its disk cache and tile converter, and launchers (`proxy/converter/` holds the converter source) |
-| `tools/` | Metro Savefile Doctor and Line Tracer (Windows apps), and the Line Tracer source |
+| `tools/` | Metro Savefile Doctor and Line Tracer (Windows apps), and the source of both |
 | `tests/` | Open Overlay tests and the Rise & Run engine test |
 
 ## Credits
