@@ -742,6 +742,7 @@ async function mn() {
 }
 const vn = {
     trackType: "auto",
+    drivingSide: "left",
     spacing: 0,
     maxGrade: 2.4,
     bridgeLevel: 5,
@@ -985,6 +986,7 @@ function Tt(e) {
   };
 }
 function Ot(e) {
+  let dsRow, dsText, dsL, dsLi, dsLt, dsR, dsRi, dsRt, dsNote;
   let t,
     l,
     s,
@@ -1074,6 +1076,18 @@ function Ot(e) {
           (v = L()),
           Oe.c(),
           (b = L()),
+          (dsRow = u("div")),
+          (dsText = u("span")),
+          (dsText.textContent = "Trains run on the:"),
+          (dsL = u("label")),
+          (dsLi = u("input")),
+          (dsLt = h(" Left")),
+          (dsR = u("label")),
+          (dsRi = u("input")),
+          (dsRt = h(" Right")),
+          (dsNote = u("div")),
+          (dsNote.textContent =
+            "Seen in the direction of travel. Set from your save when you open it, so check it is right for this line."),
           (w = u("details")),
           (k = u("summary")),
           (k.textContent = "Track and station settings"),
@@ -1132,6 +1146,19 @@ function Ot(e) {
           r(d, "class", "svelte-fyc9b2"),
           r(p, "class", "check svelte-fyc9b2"),
           r(i, "class", "row svelte-fyc9b2"),
+          r(dsRow, "class", "row svelte-fyc9b2"),
+          r(dsText, "class", "svelte-fyc9b2"),
+          r(dsNote, "class", "dim small svelte-fyc9b2"),
+          r(dsL, "class", "check svelte-fyc9b2"),
+          r(dsR, "class", "check svelte-fyc9b2"),
+          r(dsLi, "type", "radio"),
+          r(dsLi, "name", "driving-side"),
+          r(dsLi, "class", "svelte-fyc9b2"),
+          Z(dsLi, "left"),
+          r(dsRi, "type", "radio"),
+          r(dsRi, "name", "driving-side"),
+          r(dsRi, "class", "svelte-fyc9b2"),
+          Z(dsRi, "right"),
           r(k, "class", "svelte-fyc9b2"),
           (I.__value = "auto"),
           Z(I, I.__value),
@@ -1185,6 +1212,17 @@ function Ot(e) {
           n(t, v),
           Oe.m(t, null),
           n(t, b),
+          n(t, dsRow),
+          n(dsRow, dsText),
+          n(dsRow, dsL),
+          n(dsL, dsLi),
+          n(dsL, dsLt),
+          n(dsRow, dsR),
+          n(dsR, dsRi),
+          n(dsR, dsRt),
+          n(t, dsNote),
+          (dsLi.checked = e[13].drivingSide !== "right"),
+          (dsRi.checked = e[13].drivingSide === "right"),
           n(t, w),
           n(w, k),
           n(w, O),
@@ -1252,6 +1290,8 @@ function Ot(e) {
               Y(H, "input", e[66]),
               Y(ne, "change", e[67]),
               Y(he, "change", e[68]),
+              Y(dsLi, "change", e[83]),
+              Y(dsRi, "change", e[83]),
             ]),
             (W = !0)));
       },
@@ -1294,6 +1334,8 @@ function Ot(e) {
             Z(H, X[13].crossingClearance),
           N[0] & 8192 && (ne.checked = X[13].centreOnPlatforms),
           N[0] & 8192 && (he.checked = X[13].scissorsAtEnds),
+          N[0] & 8192 && (dsLi.checked = X[13].drivingSide !== "right"),
+          N[0] & 8192 && (dsRi.checked = X[13].drivingSide === "right"),
           Me === (Me = Ce(X)) && ve
             ? ve.p(X, N)
             : (ve.d(1), (ve = Me(X)), ve && (ve.c(), ve.m(t, null))));
@@ -4052,7 +4094,8 @@ function zn(e, t, l) {
       (await q("Reading the save…", async () => {
         (l(3, (_ = await Re("loadBaseFile", { path: U.path }))),
           (d = !0),
-          (v = _.name));
+          (v = _.name),
+          _.drivingSide && l(13, ((g.drivingSide = _.drivingSide), g)));
         const B = _.viewport;
         (B &&
           !m.s &&
@@ -4201,14 +4244,22 @@ function zn(e, t, l) {
             { network: !0 },
           )),
         );
-        const B = await Re("generateAll", { mode: b }, { network: !0 });
+        const B = await Re(
+          "generateAll",
+          { mode: b, drivingSide: g.drivingSide },
+          { network: !0 },
+        );
         (l(2, (z = { ...z, warnings: B.warnings })), l(1, (F = B)));
       }));
   }
   async function pe() {
     z
       ? await q("Building preview…", async () => {
-          const U = await Re("generateAll", { mode: b }, { network: !0 });
+          const U = await Re(
+          "generateAll",
+          { mode: b, drivingSide: g.drivingSide },
+          { network: !0 },
+        );
           (l(2, (z = { ...z, warnings: U.warnings })), l(1, (F = U)));
         })
       : y &&
@@ -4225,7 +4276,13 @@ function zn(e, t, l) {
       if (!B) return;
       (await Re(
         "write",
-        { plan: z ? null : y, mode: b, name: _e.trim(), outPath: B },
+        {
+          plan: z ? null : y,
+          mode: b,
+          name: _e.trim(),
+          outPath: B,
+          drivingSide: g.drivingSide,
+        },
         { network: !!z },
       ),
         B) &&
@@ -4343,6 +4400,10 @@ function zn(e, t, l) {
   function Il() {
     ((_e = this.value), l(17, _e));
   }
+  // 1.8.0: the side trains run on. It can change after planning, as the layout stays the same.
+  function Ds() {
+    ((g.drivingSide = this.value), l(13, g));
+  }
   return (
     (e.$$.update = () => {
       (e.$$.dirty[0] & 2 && l(27, (s = F ? Un(F, 560, 300) : null)),
@@ -4438,6 +4499,7 @@ function zn(e, t, l) {
       Nl,
       Ul,
       Il,
+      Ds,
     ]
   );
 }

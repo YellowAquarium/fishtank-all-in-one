@@ -1,6 +1,6 @@
 [package]
 name = "line-tracer"
-version = "1.7.0"
+version = "1.8.0"
 description = "Line Tracer: builds real railway lines into Subway Builder saves"
 edition = "2021"
 

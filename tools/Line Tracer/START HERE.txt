@@ -1,7 +1,10 @@
-LINE TRACER 1.7.0: START HERE
+LINE TRACER 1.8.0: START HERE
 
 Line Tracer builds real railway lines into your Subway Builder saves. It takes the
 tracks, stations and platforms from OpenStreetMap, a free map of the world.
+It is a quick way to get a baseline of a real system, for you to finish by hand in the
+game. It isn't a finished 1:1 recreation: expect to redraw parts of it, big stations and
+junctions above all.
 This page gets you from nothing to your first line. README.txt covers everything else.
 
 
@@ -45,6 +48,8 @@ WHAT YOU NEED
 
    Section 3, Line and stations
       Choose "One line", pick the route, then its first and last station.
+      Check "Trains run on the: Left / Right". It is set from your save, but the line you are
+      building may be different. Japan and the UK run on the left, the US on the right.
       Press "Plan line". The preview on the right shows what will be built.
 
    Sections 4 and 5

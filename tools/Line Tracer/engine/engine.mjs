@@ -6967,6 +6967,9 @@ function generate(plan) {
     }
     return t;
   };
+  const rightHand = o.drivingSide === "right";
+  const lanes = () => rightHand ? ["forward", "backward"] : ["backward", "forward"];
+  const lanePair = (R, L, z0, z1) => rightHand ? [track(R, z0, z1), track([...L].reverse(), z1, z0)] : [track([...R].reverse(), z1, z0), track(L, z0, z1)];
   const tracks = [], groups = [], stationsOut = [], stNodes = [], signals = [], sgroups = [];
   const byStart = new Map(elems.map((e) => [idx(e.a), e]));
   const splitAt = (coords, mid) => {
@@ -7022,7 +7025,7 @@ function generate(plan) {
     }
     if (e && idx(e.b) === i1 && e.kind === "scissors") {
       const lvl = e.level, gid = uuid();
-      const R = laneCoords(i0, i1, -1, 20).reverse(), L = laneCoords(i0, i1, 1, 20);
+      const R = laneCoords(i0, i1, -1, 20), L = laneCoords(i0, i1, 1, 20);
       const diag = (from, to) => Array.from({ length: 7 }, (_, j) => {
         const f = j / 6;
         const s = grid[i0] + f * (grid[i1] - grid[i0]);
@@ -7030,14 +7033,14 @@ function generate(plan) {
         return rnd(F, lane(s, 1, (from + (to - from) * wgt) * HALF));
       });
       const d1 = diag(-1, 1), d2 = diag(1, -1);
-      d1[0] = R[R.length - 1];
+      d1[0] = R[0];
       d1[6] = L[L.length - 1];
       d2[0] = L[0];
-      d2[6] = R[0];
-      const tr2 = [track(R, lvl, lvl), track(L, lvl, lvl), track(d1, lvl, lvl, "scissors-crossover", true), track(d2, lvl, lvl, "scissors-crossover", true)];
+      d2[6] = R[R.length - 1];
+      const tr2 = [...lanePair(R, L, lvl, lvl), track(d1, lvl, lvl, "scissors-crossover", true), track(d2, lvl, lvl, "scissors-crossover", true)];
       tracks.push(...tr2);
       const c = centreLine(i0, i1, 20);
-      groups.push({ id: gid, trackIds: tr2.map((t) => t.id), trackLanesType: "parallel", lanes: ["backward", "forward"], centerLine: c, type: "scissors-crossover", trackType: o.trackType });
+      groups.push({ id: gid, trackIds: tr2.map((t) => t.id), trackLanesType: "parallel", lanes: lanes(), centerLine: c, type: "scissors-crossover", trackType: o.trackType });
       signals.push({ id: uuid(), coords: c[Math.floor(c.length / 2)], status: { occupations: [], reservedBy: null }, signalTracks: [tr2[0], tr2[2], tr2[3]].map((t) => ({ trackId: t.id, areaCovered: "all" })), type: "scissors-crossover", buildType: "constructed" });
       continue;
     }
@@ -7051,9 +7054,9 @@ function generate(plan) {
       Rc[Rc.length - 1] = plan.attachEnd.right;
       Lc[Lc.length - 1] = plan.attachEnd.left;
     }
-    const tr = [track(Rc.reverse(), z1, z0), track(Lc, z0, z1)];
+    const tr = lanePair(Rc, Lc, z0, z1);
     tracks.push(...tr);
-    groups.push({ id: uuid(), trackIds: tr.map((t) => t.id), trackLanesType: "parallel", lanes: ["backward", "forward"], centerLine: centreLine(i0, i1), type: null, trackType: o.trackType });
+    groups.push({ id: uuid(), trackIds: tr.map((t) => t.id), trackLanesType: "parallel", lanes: lanes(), centerLine: centreLine(i0, i1), type: null, trackType: o.trackType });
   }
   let maxGrade = 0, minR = Infinity, tight = 0, below = 0;
   for (const t of tracks) {
@@ -7420,6 +7423,27 @@ var existing = (mode) => {
   if (!baseTracks) baseTracks = parseBase().data.tracks ?? [];
   return baseTracks;
 };
+function sideOf(data) {
+  let left = 0, right = 0;
+  const count = (lanes) => {
+    if (lanes?.length !== 2 || lanes[0] === lanes[1]) return;
+    if (lanes[0] === "forward") right++;
+    else left++;
+  };
+  for (const g of data.trackGroups ?? []) if (g.trackLanesType === "parallel" && g.type !== "station") count(g.lanes);
+  if (left === right) count(data.lastLaneDirections?.parallel);
+  return left === right ? null : left > right ? "left" : "right";
+}
+function setSide(plans, side) {
+  let changed = false;
+  if (side) {
+    for (const p of plans) if ((p.options.drivingSide ?? "left") !== side) {
+      p.options.drivingSide = side;
+      changed = true;
+    }
+  }
+  return changed;
+}
 function applyLevels(plans, lv) {
   for (const p of plans) for (const f of p.features) {
     if (f.kind === "crossing") continue;
@@ -7458,7 +7482,7 @@ self.onmessage = async (ev) => {
         baseTracks = null;
         const s = parseBase();
         const d = s.data;
-        result = { name: s.name, city: s.cityCode, stations: d.stations?.length ?? 0, tracks: d.tracks?.length ?? 0, routes: d.routes?.length ?? 0, viewport: s._bundle?.mainSave?.viewport ?? null };
+        result = { name: s.name, city: s.cityCode, stations: d.stations?.length ?? 0, tracks: d.tracks?.length ?? 0, routes: d.routes?.length ?? 0, viewport: s._bundle?.mainSave?.viewport ?? null, drivingSide: sideOf(d) };
         break;
       }
       case "stops": {
@@ -7497,6 +7521,7 @@ self.onmessage = async (ev) => {
       }
       case "generateAll": {
         if (!net) throw new Error("Plan every line first.");
+        setSide(net.corridors.map((c) => c.plan), m.drivingSide);
         const np = structuredClone(net);
         netGen = generateNetwork(np, existing(m.mode), progress(id));
         result = { ...light(netGen), warnings: np.warnings };
@@ -7504,6 +7529,8 @@ self.onmessage = async (ev) => {
       }
       case "write": {
         progress(id)("Building track", 0, 1);
+        if (m.plan) setSide([m.plan], m.drivingSide);
+        else if (net && setSide(net.corridors.map((c) => c.plan), m.drivingSide)) netGen = null;
         let g;
         if (m.plan) {
           g = generate(m.plan);

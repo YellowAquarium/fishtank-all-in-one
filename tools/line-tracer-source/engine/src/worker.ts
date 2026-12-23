@@ -30,6 +30,21 @@ const existing = (mode: string) => {
   if (!baseTracks) baseTracks = parseBase().data.tracks ?? [];
   return baseTracks!;
 };
+/** Which side trains run on in a save: from its double track, or else the direction it last built with. */
+function sideOf(data: any): 'left' | 'right' | null {
+  let left = 0, right = 0;
+  const count = (lanes: any) => { if (lanes?.length !== 2 || lanes[0] === lanes[1]) return; if (lanes[0] === 'forward') right++; else left++; };
+  // station track is stored the same way whichever side trains run on
+  for (const g of data.trackGroups ?? []) if (g.trackLanesType === 'parallel' && g.type !== 'station') count(g.lanes);
+  if (left === right) count(data.lastLaneDirections?.parallel);
+  return left === right ? null : left > right ? 'left' : 'right';
+}
+/** The side can change after planning: nothing but the direction of the built track depends on it. */
+function setSide(plans: Plan[], side: Options['drivingSide']) {
+  let changed = false;
+  if (side) for (const p of plans) if ((p.options.drivingSide ?? 'left') !== side) { p.options.drivingSide = side; changed = true; }
+  return changed;
+}
 /** Bridge and tunnel levels for every stretch: at grade, or from the OSM tags above a minimum length. */
 function applyLevels(plans: Plan[], lv: { mode: 'grade' | 'tags'; minLength: number; bridge: number; tunnel: number }) {
   for (const p of plans) for (const f of p.features) {
@@ -62,7 +77,7 @@ self.onmessage = async (ev: MessageEvent) => {
       case 'loadBase': {
         baseBytes = new Uint8Array(m.bytes); baseTracks = null;
         const s = parseBase(); const d = s.data;
-        result = { name: s.name, city: s.cityCode, stations: d.stations?.length ?? 0, tracks: d.tracks?.length ?? 0, routes: d.routes?.length ?? 0, viewport: s._bundle?.mainSave?.viewport ?? null };
+        result = { name: s.name, city: s.cityCode, stations: d.stations?.length ?? 0, tracks: d.tracks?.length ?? 0, routes: d.routes?.length ?? 0, viewport: s._bundle?.mainSave?.viewport ?? null, drivingSide: sideOf(d) };
         break;
       }
       case 'stops': {
@@ -97,6 +112,7 @@ self.onmessage = async (ev: MessageEvent) => {
       }
       case 'generateAll': {
         if (!net) throw new Error('Plan every line first.');
+        setSide(net.corridors.map(c => c.plan), m.drivingSide);
         const np = structuredClone(net);
         netGen = generateNetwork(np, existing(m.mode), progress(id));
         result = { ...light(netGen), warnings: np.warnings };
@@ -104,6 +120,8 @@ self.onmessage = async (ev: MessageEvent) => {
       }
       case 'write': {
         progress(id)('Building track', 0, 1);
+        if (m.plan) setSide([m.plan as Plan], m.drivingSide);
+        else if (net && setSide(net.corridors.map(c => c.plan), m.drivingSide)) netGen = null;
         let g: Generated;
         if (m.plan) {
           g = generate(m.plan as Plan);

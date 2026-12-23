@@ -1,5 +1,11 @@
-LINE TRACER 1.7.0
-Builds real railway lines from OpenStreetMap into Subway Builder saves.
+LINE TRACER 1.8.0
+Builds a quick baseline of real railway lines from OpenStreetMap in Subway Builder saves.
+
+WHAT IT IS FOR
+Line Tracer is a quick way to get a baseline of an existing system: the track, stations and
+names, roughly where they are in real life, for you to finish by hand in the game. It isn't
+meant to give a finished 1:1 recreation, or to replace hand-drawn maps. OpenStreetMap data
+only goes so far, so expect to redraw parts of it, big stations and junctions above all.
 
 FILES
 Keep these together in one folder:
@@ -32,6 +38,12 @@ HOW TO USE
 3. Line and stations: choose "One line" or "Every line in the data".
    One line: pick the route, then the first and last station.
    Every line: tick the routes to build (all are ticked at first). See EVERY LINE below.
+   "Trains run on the: Left / Right" sets which track trains use, seen in their direction of
+   travel. It is set from your save when you open it (from its track, or else the direction
+   last built with); change it if the line runs on the other side. It can be changed after
+   planning, right up to "Save as...". One choice covers everything in one go: for a city
+   with both, build one side first, then open the new save and add the rest with
+   "Add the line to this save".
    "Track and station settings" holds the track type, maximum grade and so on.
    Press "Plan line".
 
@@ -132,7 +144,7 @@ allows) and any bridge or tunnel that cannot reach its level.
 
 WHAT IT BUILDS
 - Double track: single track in real life is doubled, with the track type's spacing
-  and left-hand running.
+  and left-hand or right-hand running, whichever you choose.
 - Side platform stations, curved where the real platforms curve, with the length taken
   from the real platforms (or the default length when there is no platform data).
 - A scissors crossover beside the first and last station so trains can turn back.
@@ -152,6 +164,8 @@ Downloads from Overpass are saved to a temporary file (in the Windows temp folde
 line-tracer) and read from there; each new download replaces the last one.
 
 LIMITS
+- Every station has two tracks and two side platforms at the game's narrowest width (4 m).
+  For wider platforms, an island platform or more tracks, redraw the station in game.
 - No routes or trains are created; draw the route in game.
 - Level crossing signals with roads are added by the game the next time you build.
 - The download needs internet access; Overpass is sometimes busy, then wait a minute
@@ -160,6 +174,12 @@ LIMITS
   "Check these".
 
 CHANGES
+1.8.0
+- Right-hand running: choose which side trains run on in section 3. Until now every line was
+  built for left-hand running.
+- The side is set from your save when you open it, so new track matches what is there.
+- Update: replace Line Tracer.exe, engine\engine.mjs and this file. engine\node.exe is
+  the same as in 1.7.0.
 1.7.0
 - Multi-track corridors: new planner. Shared track comes from the mapped track instead of a
   7 m guess, and all parallel lines are spaced together. On the full Kanto export, track

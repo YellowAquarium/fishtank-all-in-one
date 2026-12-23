@@ -43,7 +43,7 @@ test('--game-pid: the proxy stops by itself after the game process exits', async
   const game = spawn(process.execPath, ['-e', 'setTimeout(() => {}, 60000)'], { stdio: 'ignore' });
   const proxy = startProxy(18911, ['--game-pid', String(game.pid)]);
   try {
-    await waitFor(() => proxy.output().includes('listening'), 5000);
+    await waitFor(() => proxy.output().includes('stops by itself when the game closes'), 5000);
     assert.match(proxy.output(), /stops by itself when the game closes/);
     // Still running while the game runs.
     await new Promise((resolve) => setTimeout(resolve, 600));
@@ -177,12 +177,12 @@ test('an auto-started proxy takes over from an older version still running', asy
       res.end();
     }
   });
-  await new Promise<void>((resolve) => old.listen(18925, '127.0.0.1', resolve));
-  const proxy = startProxy(18925, ['--with-game']);
+  await new Promise<void>((resolve) => old.listen(18941, '127.0.0.1', resolve));
+  const proxy = startProxy(18941, ['--with-game']);
   try {
     await waitFor(() => proxy.output().includes('listening at'), 8000);
     assert.match(proxy.output(), /older proxy \(v0\.0\.1\) is running; asking it to stop/);
-    const health = await (await fetch('http://127.0.0.1:18925/health')).json();
+    const health = await (await fetch('http://127.0.0.1:18941/health')).json();
     assert.notEqual(health.version, '0.0.1');
   } finally {
     proxy.child.kill();

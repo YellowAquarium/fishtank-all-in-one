@@ -1,6 +1,8 @@
 # Line Tracer
 
-Line Tracer is a Windows app that builds real railway lines from OpenStreetMap data into Subway Builder saves (.metro files).
+Line Tracer is a Windows app that builds a quick baseline of real railway lines from OpenStreetMap data in Subway Builder saves (.metro files).
+
+**It is a starting point, not a finished recreation.** It puts the track, stations and names of an existing system roughly where they are in real life, for you to finish by hand in the game. It isn't meant to give a 1:1 copy or to replace hand-drawn maps: OpenStreetMap data only goes so far, so expect to redraw parts of it, big stations and junctions above all.
 
 How to use the app, and the full list of changes, is in README.txt (the file shipped with each release).
 

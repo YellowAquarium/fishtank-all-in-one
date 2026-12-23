@@ -22,6 +22,8 @@ export interface StationPlan {
   lateral: number; platformSource: string; level: number;
 }
 export interface Options {
+  /** Which track trains run on, seen in their direction of travel. Left when missing (plans from before 1.8.0). */
+  drivingSide?: 'left' | 'right';
   routeId: number; fromStop: number; toStop: number;
   trackType: string;          // 'auto' or a vanilla track type id
   spacing: number;            // centre to centre (m), set from the track type
@@ -790,6 +792,13 @@ export function generate(plan: Plan): Generated {
     return t;
   };
 
+  // Group order is always the right-hand lane, then the left-hand lane, seen along the centre line. With left-hand
+  // running the left lane goes forward; with right-hand running both turn round, as the game stores them.
+  const rightHand = o.drivingSide === 'right';
+  const lanes = () => (rightHand ? ['forward', 'backward'] : ['backward', 'forward']);
+  const lanePair = (R: LngLat[], L: LngLat[], z0: number, z1: number) => (rightHand
+    ? [track(R, z0, z1), track([...L].reverse(), z1, z0)]
+    : [track([...R].reverse(), z1, z0), track(L, z0, z1)]);
   const tracks: any[] = [], groups: any[] = [], stationsOut: any[] = [], stNodes: any[] = [], signals: any[] = [], sgroups: any[] = [];
   const byStart = new Map(elems.map(e => [idx(e.a), e]));
   const splitAt = (coords: LngLat[], mid: LngLat): [LngLat[], LngLat[]] => {
@@ -827,14 +836,14 @@ export function generate(plan: Plan): Generated {
     }
     if (e && idx(e.b) === i1 && e.kind === 'scissors') {
       const lvl = e.level, gid = uuid();
-      const R = laneCoords(i0, i1, -1, 20).reverse(), L = laneCoords(i0, i1, 1, 20);
+      const R = laneCoords(i0, i1, -1, 20), L = laneCoords(i0, i1, 1, 20);
       const diag = (from: number, to: number) => Array.from({ length: 7 }, (_, j) => { const f = j / 6; const s = grid[i0] + f * (grid[i1] - grid[i0]); const wgt = (1 - Math.cos(Math.PI * f)) / 2; return rnd(F, lane(s, 1, (from + (to - from) * wgt) * HALF)); });
       const d1 = diag(-1, 1), d2 = diag(1, -1);
-      d1[0] = R[R.length - 1]; d1[6] = L[L.length - 1]; d2[0] = L[0]; d2[6] = R[0];
-      const tr = [track(R, lvl, lvl), track(L, lvl, lvl), track(d1, lvl, lvl, 'scissors-crossover', true), track(d2, lvl, lvl, 'scissors-crossover', true)];
+      d1[0] = R[0]; d1[6] = L[L.length - 1]; d2[0] = L[0]; d2[6] = R[R.length - 1];
+      const tr = [...lanePair(R, L, lvl, lvl), track(d1, lvl, lvl, 'scissors-crossover', true), track(d2, lvl, lvl, 'scissors-crossover', true)];
       tracks.push(...tr);
       const c = centreLine(i0, i1, 20);
-      groups.push({ id: gid, trackIds: tr.map(t => t.id), trackLanesType: 'parallel', lanes: ['backward', 'forward'], centerLine: c, type: 'scissors-crossover', trackType: o.trackType });
+      groups.push({ id: gid, trackIds: tr.map(t => t.id), trackLanesType: 'parallel', lanes: lanes(), centerLine: c, type: 'scissors-crossover', trackType: o.trackType });
       signals.push({ id: uuid(), coords: c[Math.floor(c.length / 2)], status: { occupations: [], reservedBy: null }, signalTracks: [tr[0], tr[2], tr[3]].map(t => ({ trackId: t.id, areaCovered: 'all' })), type: 'scissors-crossover', buildType: 'constructed' });
       continue;
     }
@@ -842,9 +851,9 @@ export function generate(plan: Plan): Generated {
     const Rc = laneCoords(i0, i1, -1), Lc = laneCoords(i0, i1, 1);
     if (i0 === 0 && plan.attachStart) { Rc[0] = plan.attachStart.right; Lc[0] = plan.attachStart.left; }
     if (i1 === N - 1 && plan.attachEnd) { Rc[Rc.length - 1] = plan.attachEnd.right; Lc[Lc.length - 1] = plan.attachEnd.left; }
-    const tr = [track(Rc.reverse(), z1, z0), track(Lc, z0, z1)];
+    const tr = lanePair(Rc, Lc, z0, z1);
     tracks.push(...tr);
-    groups.push({ id: uuid(), trackIds: tr.map(t => t.id), trackLanesType: 'parallel', lanes: ['backward', 'forward'], centerLine: centreLine(i0, i1), type: null, trackType: o.trackType });
+    groups.push({ id: uuid(), trackIds: tr.map(t => t.id), trackLanesType: 'parallel', lanes: lanes(), centerLine: centreLine(i0, i1), type: null, trackType: o.trackType });
   }
 
   // ---- report
